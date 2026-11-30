@@ -1,2 +1,2 @@
-Eksport af lange film bruger langt mindre hukommelse, også med greenscreen, overlejringer og kamerabevægelser.
-Mislykkes en eksport, prøver FrameFold igen med sikre indstillinger. Et beskadiget billede erstattes af det nærmeste.
+Nyt i løgskind: »Vis næste trin« viser i rav, hvor din figur bevæger sig hen i næste billede. Du vælger tempoet: jævnt, langsommere eller hurtigere.
+Folteskabeloner: et lille kort i søgeren viser det flade ark med den fold, der står for tur.

@@ -1,17 +1,17 @@
-# FrameFold in der Schule – Datenschutz-Steckbrief
+# FrameFold in der Schule: Datenschutz-Steckbrief
 
-Eine Seite für Schulleitung, Schulträger und Datenschutzbeauftragte. Stand: Version 2.12, November 2026.
+Eine Seite für Schulleitung, Schulträger und Datenschutzbeauftragte. Stand: Version 2.13 (iPhone, iPad) und 2.14 (Mac), November 2026.
 
 ## Auf einen Blick
 
 | | |
 |---|---|
-| App | FrameFold – Stop-Motion-App für iPhone, iPad, Mac und Apple Watch |
+| App | FrameFold, Stop-Motion-App für iPhone, iPad, Mac und Apple Watch |
 | Anbieter | Rainer Bracharz, Bracharz Consulting, Wilhelmsburg, Österreich ([Impressum](https://www.bracharz.com/impressum/)) |
 | Preis | kostenlos, ohne In-App-Käufe, ohne Abo, ohne Werbung, ohne Wasserzeichen |
-| Konto | keines – weder für Lehrkräfte noch für Schülerinnen und Schüler |
-| Internet | nicht nötig; die App baut keine Verbindung ins Internet auf. Nur zwei Studio-Funktionen für Profi-Sets verbinden sich – und nur, wenn man sie einschaltet: Licht (Art-Net, lokales Netz) und Motion Control (Bluetooth) |
-| Datenverarbeitung durch den Anbieter | keine – es gibt keinen Server, keine Analyse, kein Tracking |
+| Konto | keines, weder für Lehrkräfte noch für Schülerinnen und Schüler |
+| Internet | nicht nötig; die App baut keine Verbindung ins Internet auf. Nur zwei Studio-Funktionen für Profi-Sets verbinden sich, und nur, wenn man sie einschaltet: Licht (Art-Net, lokales Netz) und Motion Control (Bluetooth) |
+| Datenverarbeitung durch den Anbieter | keine; es gibt keinen Server, keine Analyse, kein Tracking |
 | App-Store-Angabe | „Keine Daten erfasst“, Altersfreigabe 4+ |
 | Datenschutzerklärung | [bracharz.com/framefold-datenschutz](https://www.bracharz.com/framefold-datenschutz/) |
 

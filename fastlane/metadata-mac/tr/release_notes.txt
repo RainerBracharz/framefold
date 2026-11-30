@@ -1,2 +1,2 @@
-Uzun filmlerin dışa aktarımı, yeşil ekran, katmanlar ve kamera hareketleriyle de çok daha az bellek kullanır.
-Bir dışa aktarma başarısız olursa FrameFold güvenli ayarlarla yeniden dener. Hasarlı bir kare en yakın kareyle değiştirilir.
+Soğan kabuğunda yeni: “Sonraki adımı göster”, figürünün bir sonraki karede nereye gideceğini kehribar renginde gösterir. Hızı sen seçersin: aynı, daha yavaş veya daha hızlı.
+Katlama şablonları: vizördeki küçük bir harita, düz kâğıdı sıradaki katla birlikte gösterir.

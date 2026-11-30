@@ -1,2 +1,2 @@
-L’export de longs films demande beaucoup moins de mémoire, y compris avec fond vert, incrustations et mouvements de caméra.
-Si un export échoue, FrameFold réessaie avec des réglages sûrs. Une image endommagée est remplacée par la plus proche.
+Nouveau dans la pelure d’oignon : « Montrer l’étape suivante » indique en ambre où ta figurine se déplace à l’image suivante. Tu choisis le rythme : égal, plus lent ou plus rapide.
+Modèles de pliage : une petite carte dans le viseur montre la feuille à plat avec le pli à faire maintenant.

@@ -1,4 +1,4 @@
-# FrameFold – text for education directories
+# FrameFold: text for education directories
 
 Ready to paste into ISTE EdTech Index and EdTech Impact. Facts as of version 2.7.
 

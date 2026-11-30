@@ -1,4 +1,2 @@
-Export av långa filmer kräver mycket mindre minne, även med greenscreen, överlägg och kamerarörelser.
-Upplösningen ”Original” exporterar med högst 4096 pixlar på den långa sidan.
-Lämnar du appen under en export pausas den och fortsätter när du kommer tillbaka. Skärmen förblir på under tiden.
-Om en export misslyckas försöker FrameFold igen med säkra inställningar. En skadad bildruta ersätts av den närmaste.
+Nytt i lökskal: ”Visa nästa steg” visar i bärnsten vart din figur rör sig i nästa bildruta. Du väljer tempot: jämnt, långsammare eller snabbare.
+Vikmallar: en liten karta i sökaren visar det platta arket med vecket som står på tur.

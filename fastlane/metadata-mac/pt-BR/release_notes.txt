@@ -1,2 +1,2 @@
-Exportar filmes longos usa muito menos memória, também com tela verde, sobreposições e movimentos de câmera.
-Se uma exportação falhar, o FrameFold tenta de novo com ajustes seguros. Um quadro danificado é substituído pelo mais próximo.
+Novo no papel cebola: “Mostrar o próximo passo” indica em âmbar para onde sua figura se move no próximo quadro. Você escolhe o ritmo: igual, mais lento ou mais rápido.
+Modelos de dobra: um pequeno mapa no visor mostra a folha plana com a dobra da vez.

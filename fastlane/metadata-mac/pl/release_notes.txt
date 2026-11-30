@@ -1,2 +1,2 @@
-Eksport długich filmów zużywa znacznie mniej pamięci, także z green screenem, nakładkami i ruchami kamery.
-Jeśli eksport się nie powiedzie, FrameFold spróbuje ponownie z bezpiecznymi ustawieniami. Uszkodzona klatka zostanie zastąpiona najbliższą.
+Nowość w skórce cebuli: „Pokaż następny krok” pokazuje na bursztynowo, dokąd przesunie się twoja figurka w następnej klatce. Tempo wybierasz sam: równe, wolniejsze lub szybsze.
+Szablony składania: mała mapka w wizjerze pokazuje płaski arkusz z zagięciem, które jest teraz do zrobienia.

@@ -1,4 +1,2 @@
-Exportar películas largas necesita mucha menos memoria, también con croma, superposiciones y movimientos de cámara.
-La resolución «Original» exporta hasta 4096 píxeles en el lado largo.
-Si sales de la app durante una exportación, se pausa y continúa cuando vuelves. La pantalla permanece encendida mientras tanto.
-Si una exportación falla, FrameFold lo intenta de nuevo con ajustes seguros. Un fotograma dañado se sustituye por el más cercano.
+Novedad en papel cebolla: «Mostrar el siguiente paso» indica en ámbar hacia dónde se mueve tu figura en el siguiente fotograma. Tú eliges el ritmo: igual, más lento o más rápido.
+Plantillas de plegado: un pequeño mapa en el visor muestra la hoja plana con el pliegue que toca.

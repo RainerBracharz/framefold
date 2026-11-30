@@ -1,4 +1,2 @@
-L’esportazione di film lunghi richiede molta meno memoria, anche con green screen, sovrapposizioni e movimenti di camera.
-La risoluzione «Originale» esporta fino a 4096 pixel sul lato lungo.
-Se lasci l’app durante un’esportazione, si mette in pausa e riprende quando torni. Lo schermo resta acceso nel frattempo.
-Se un’esportazione non riesce, FrameFold riprova con impostazioni sicure. Un fotogramma danneggiato viene sostituito dal più vicino.
+Novità nell’onion skin: «Mostra il passo successivo» indica in ambra dove si sposta la tua figura nel fotogramma successivo. Scegli tu il ritmo: uguale, più lento o più veloce.
+Modelli di piegatura: una piccola mappa nel mirino mostra il foglio piatto con la piega da fare ora.

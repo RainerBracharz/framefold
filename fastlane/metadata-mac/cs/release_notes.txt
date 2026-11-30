@@ -1,2 +1,2 @@
-Export dlouhých filmů potřebuje mnohem méně paměti, i se zeleným pozadím, překryvy a pohyby kamery.
-Pokud export selže, FrameFold to zkusí znovu s bezpečným nastavením. Poškozený snímek se nahradí nejbližším.
+Novinka v cibulové slupce: „Ukázat další krok“ jantarově ukáže, kam se tvoje figurka v dalším snímku posune. Tempo volíš sám: stejné, pomalejší nebo rychlejší.
+Šablony skládání: malá mapka v hledáčku ukazuje rozložený list s přehybem, který je právě na řadě.

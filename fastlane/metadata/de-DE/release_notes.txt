@@ -1,4 +1,2 @@
-Der Export langer Filme braucht viel weniger Arbeitsspeicher, auch mit Greenscreen, Einblendungen und Kamerafahrt.
-Die Auflösung „Original“ exportiert mit höchstens 4096 Pixeln an der langen Kante.
-Verlässt du die App während des Exports, hält er an und läuft weiter, sobald du zurückkommst. Der Bildschirm bleibt dabei an.
-Scheitert ein Export, versucht FrameFold es mit sicheren Einstellungen noch einmal. Ein beschädigtes Bild wird durch das nächste ersetzt.
+Neu in der Zwiebelhaut: „Nächsten Schritt zeigen“ blendet in Bernstein ein, wohin sich deine Figur beim nächsten Bild bewegt. Das Tempo wählst du: gleich, langsamer oder schneller.
+Faltvorlagen: Eine kleine Karte im Sucher zeigt das flache Blatt mit der Falte, die gerade dran ist.

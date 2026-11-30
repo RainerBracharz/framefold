@@ -1,4 +1,2 @@
-Eksport af lange film bruger langt mindre hukommelse, også med greenscreen, overlejringer og kamerabevægelser.
-Opløsningen “Original” eksporterer med højst 4096 pixels på den lange kant.
-Forlader du appen under en eksport, holder den pause og fortsætter, når du kommer tilbage. Skærmen forbliver tændt imens.
-Mislykkes en eksport, prøver FrameFold igen med sikre indstillinger. Et beskadiget billede erstattes af det nærmeste.
+Nyt i løgskind: »Vis næste trin« viser i rav, hvor din figur bevæger sig hen i næste billede. Du vælger tempoet: jævnt, langsommere eller hurtigere.
+Folteskabeloner: et lille kort i søgeren viser det flade ark med den fold, der står for tur.

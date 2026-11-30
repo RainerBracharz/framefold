@@ -1,4 +1,4 @@
-# FrameFold – Pressemappe
+# FrameFold: Pressemappe
 
 **Die Stop-Motion-App, die von selbst auslöst, sobald deine Hände aus dem Bild sind.**
 Für iPhone, iPad, Mac und Apple Watch. Kostenlos, ohne Abo, ohne Werbung, ohne Konto, ohne Internet.
@@ -31,14 +31,14 @@ Alles läuft auf dem Gerät, ohne Konto und ohne Datenübertragung.
 | Sprachen | App in 17 Sprachen: Deutsch, Englisch, Französisch, Spanisch, Italienisch, Niederländisch, Portugiesisch (Brasilien), Schwedisch, Dänisch, Polnisch, Tschechisch, Russisch, Ukrainisch, Türkisch, Japanisch, Koreanisch, Chinesisch (vereinfacht) |
 | Entwickler | Rainer Bracharz, Bracharz Consulting |
 | Erste Version | 24. August 2026 |
-| Aktuelle Version | 2.12 (November 2026): geführte Faltfolgen für Brief, Hundekopf und Becher, fünf Befehle für Siri und die App „Kurzbefehle“, Kontaktbogen im Format der Bilder |
+| Aktuelle Version | iPhone und iPad 2.13, Mac 2.14 (November 2026): lange Filme exportieren mit viel weniger Arbeitsspeicher; verlässt man die App, hält der Export an und läuft danach weiter. Davor in 2.12: geführte Faltfolgen für Brief, Hundekopf und Becher, fünf Befehle für Siri und die App „Kurzbefehle“ |
 
 ## Was FrameFold anders macht
 
 - **Auslöser per Hand-Erkennung:** Unter rund 50 geprüften Stop-Motion-Apps für iOS, Android und macOS beschreibt keine einen Auslöser, der auf die Hände im Bild reagiert. Die anderen lösen per Fingertipp, Intervall, Klatschen, Stimme oder Fernbedienung aus.
 - **Schärfe-Tor und Flimmerschutz:** Ein unscharfes Bild kommt gar nicht erst ins Werk. Die Belichtungszeit rastet auf die Netzfrequenz ein, damit Kunstlicht nicht flackert. Beim Export gleicht FrameFold Helligkeitssprünge aus.
 - **Studio auf Mac und iPad:** Zeitleiste, Umschalten zwischen Live-Bild und Aufnahme, Formatmasken, Lupe, Referenzebene mit Chroma-Key, Kamera-Ordner für Spiegelreflex- und Systemkameras (auch RAW), Tonspuren mit Wellenform, Stimme aufnehmen, X-Sheet mit Mundformen nach Preston Blair, Wörter erkennen auf dem Gerät, ProRes und Bildsequenz.
-- **Ton ohne Aufpreis:** mehrere Tonspuren, Stimme aufnehmen, zehn im Code erzeugte Geräusche und Sprachausgabe als Tonspur – alles auf dem Gerät.
+- **Ton ohne Aufpreis:** mehrere Tonspuren, Stimme aufnehmen, zehn im Code erzeugte Geräusche und Sprachausgabe als Tonspur, alles auf dem Gerät.
 - **Vom Film zurück zum Objekt:** Jedes Werk wird auf Knopfdruck zum druckfertigen Daumenkino.
 - **Für Schulen:** kein Konto, keine Daten, Einfach-Modus für Kinder, Unterrichtsentwurf unter CC BY 4.0: [docs/unterricht](../unterricht/README.md), Datenschutz-Steckbrief für Schulträger: [docs/schule](../schule/README.md).
 
@@ -58,7 +58,7 @@ Rainer Bracharz · rainer@bracharz.com · [bracharz.com](https://www.bracharz.co
 
 ---
 
-# FrameFold – Press kit (English)
+# FrameFold: press kit (English)
 
 **The stop-motion app that shoots by itself the moment your hands leave the frame.**
 For iPhone, iPad, Mac and Apple Watch. Free, no subscription, no ads, no account, no internet.
@@ -68,6 +68,6 @@ FrameFold takes the shooting off your hands. The camera sees your hands and fire
 On top, it brings tools usually found only in professional software: a workspace with timeline and multi-frame onion skin, difference and exposure views, green screen, multiple audio tracks and an X-sheet with mouth shapes, ProRes export. Sound, sound effects, text to speech, green screen, titles, text, drawing and export up to 4K are all free, with no watermark.
 Everything runs on the device, without an account or data transfer.
 
-Facts: iPhone, iPad (iOS 17+), Mac, Apple Watch remote. Free, no in-app purchases. No data collected; microphone only on request, speech recognition and text to speech on the device. App in 17 languages, among them German, English, French, Spanish, Italian, Japanese, Korean and Simplified Chinese. Developer: Rainer Bracharz, Bracharz Consulting. First release 24 August 2026, current version 2.12 (November 2026): guided fold sequences for a letter, a dog face and a cup, five commands for Siri and the Shortcuts app, and a contact sheet that shows every frame in its own format.
+Facts: iPhone, iPad (iOS 17+), Mac, Apple Watch remote. Free, no in-app purchases. No data collected; microphone only on request, speech recognition and text to speech on the device. App in 17 languages, among them German, English, French, Spanish, Italian, Japanese, Korean and Simplified Chinese. Developer: Rainer Bracharz, Bracharz Consulting. First release 24 August 2026, current version 2.13 on iPhone and iPad, 2.14 on Mac (November 2026): long films export with much less memory, and an export pauses when you leave the app and continues when you return. Version 2.12 added guided fold sequences for a letter, a dog face and a cup, and five commands for Siri and the Shortcuts app.
 
 Contact: Rainer Bracharz · rainer@bracharz.com

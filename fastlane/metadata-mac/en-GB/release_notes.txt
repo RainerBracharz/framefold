@@ -1,2 +1,2 @@
-Exporting long films needs much less memory, also with green screen, overlays and camera moves.
-If an export fails, FrameFold tries again with safe settings. A damaged frame is replaced by the nearest one.
+New in onion skin: “Show next step” shows in amber where your figure moves in the next frame. You choose the pace: even, slower or faster.
+Folding templates: a small map in the viewfinder shows the flat sheet with the fold that comes next.
