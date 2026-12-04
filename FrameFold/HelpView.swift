@@ -112,6 +112,7 @@ struct HelpView: View {
                 }
                 .listRowBackground(Theme.paperShade.opacity(0.5))
             }
+            .safeAreaInset(edge: .bottom) { FeedbackButton() }
             .scrollContentBackground(.hidden)
             .background(Theme.paper)
             .navigationBarTitleDisplayMode(.inline)
@@ -139,5 +140,66 @@ struct HelpButton: View {
         }
         .buttonStyle(.plain)
         .sheet(isPresented: $shown) { HelpView() }
+    }
+}
+
+/// Rückmeldung an den Entwickler: öffnet eine Mail mit App-Version, Gerät und
+/// System, damit Probleme nicht nur als Sterne ohne Text ankommen. Ohne
+/// eingerichtete Mail öffnet sich die Support-Seite. Die Bewertungsfrage
+/// bleibt davon unberührt (keine Umleitung Unzufriedener).
+struct FeedbackButton: View {
+    @Environment(\.openURL) private var openURL
+
+    static let address = "rainer@bracharz.com"
+    /// Deutsche Support-Seite für Deutsch, sonst die englische.
+    static var supportPage: URL {
+        let german = Locale.preferredLanguages.first?.hasPrefix("de") == true
+        return URL(string: german ? "https://www.bracharz.com/framefold-support/"
+                                  : "https://www.bracharz.com/en/framefold-support/")!
+    }
+
+    static var deviceLine: String {
+        var info = utsname()
+        uname(&info)
+        let machine = withUnsafeBytes(of: &info.machine) { raw in
+            String(decoding: raw.prefix(while: { $0 != 0 }), as: UTF8.self)
+        }
+        let os = ProcessInfo.processInfo.operatingSystemVersionString
+        let v = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "?"
+        let b = Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "?"
+        return "FrameFold \(v) (\(b)) · \(machine) · \(os)"
+    }
+
+    static var mailURL: URL? {
+        var c = URLComponents()
+        c.scheme = "mailto"
+        c.path = address
+        c.queryItems = [
+            URLQueryItem(name: "subject", value: "FrameFold"),
+            URLQueryItem(name: "body", value: "\n\n\n" + deviceLine),
+        ]
+        return c.url
+    }
+
+    var body: some View {
+        VStack(spacing: 4) {
+            Button {
+                guard let mail = Self.mailURL else { openURL(Self.supportPage); return }
+                openURL(mail) { accepted in
+                    if !accepted { openURL(Self.supportPage) }
+                }
+            } label: {
+                Label("Problem melden oder Idee schicken", systemImage: "envelope")
+                    .lineLimit(2).minimumScaleFactor(0.75)
+                    .multilineTextAlignment(.center)
+                    .frame(maxWidth: .infinity)
+            }
+            .buttonStyle(InkButtonStyle())
+            Text("Öffnet eine Mail an den Entwickler. App-Version und Gerät stehen schon drin.")
+                .font(Theme.caption(10)).foregroundStyle(Theme.graphite)
+                .multilineTextAlignment(.center)
+        }
+        .padding(.horizontal, 20).padding(.vertical, 10)
+        .background(Theme.paper)
     }
 }
