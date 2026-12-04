@@ -457,7 +457,7 @@ struct LiveCaptureView: View {
                 guard !Task.isCancelled else { return }
                 await MainActor.run {
                     resultURL = url; isAssembling = false
-                    if ReviewPrompt.noteFinishedFilm() { requestReview() }
+                    if ReviewPrompt.noteFinishedFilm(frames: urls.count) { requestReview() }
                 }
             } catch is CancellationError {
             } catch {

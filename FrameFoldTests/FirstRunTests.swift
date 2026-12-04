@@ -22,6 +22,20 @@ final class FirstRunTests: XCTestCase {
         XCTAssertEqual(next.enumerated().filter(\.element).map { $0.offset + 13 }, [15])
     }
 
+    func testReviewPromptAsksOnFullFilmOncePerVersion() throws {
+        let suite = "ff-review24-\(UUID().uuidString)"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        // erster Film (Meilenstein) fragt, kurze Filme danach nicht
+        XCTAssertTrue(ReviewPrompt.noteFinishedFilm(frames: 8, defaults: defaults, version: "2.15"))
+        XCTAssertFalse(ReviewPrompt.noteFinishedFilm(frames: 30, defaults: defaults, version: "2.15"),
+                       "in derselben Version nur einmal")
+        // neue Version: kurzer Film fragt nicht, der erste ab 24 Bildern schon, dann Ruhe
+        XCTAssertFalse(ReviewPrompt.noteFinishedFilm(frames: 23, defaults: defaults, version: "2.16"))
+        XCTAssertTrue(ReviewPrompt.noteFinishedFilm(frames: 24, defaults: defaults, version: "2.16"))
+        XCTAssertFalse(ReviewPrompt.noteFinishedFilm(frames: 40, defaults: defaults, version: "2.16"))
+    }
+
     @MainActor
     func testSampleWorkIsCreatedOnceAndOnlyWhenEmpty() async throws {
         let root = FileManager.default.temporaryDirectory.appendingPathComponent("ff-sample-\(UUID().uuidString)")

@@ -1,2 +1,2 @@
-Soğan kabuğunda yeni: “Sonraki adımı göster”, figürünün bir sonraki karede nereye gideceğini kehribar renginde gösterir. Hızı sen seçersin: aynı, daha yavaş veya daha hızlı.
-Katlama şablonları: vizördeki küçük bir harita, düz kâğıdı sıradaki katla birlikte gösterir.
+Arka planda küçük iyileştirmeler.
+FrameFold’u beğendiniz mi? App Store’daki bir değerlendirme, başkalarının uygulamayı bulmasına yardımcı olur.

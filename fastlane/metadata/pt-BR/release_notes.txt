@@ -1,2 +1,2 @@
-Novo no papel cebola: “Mostrar o próximo passo” indica em âmbar para onde sua figura se move no próximo quadro. Você escolhe o ritmo: igual, mais lento ou mais rápido.
-Modelos de dobra: um pequeno mapa no visor mostra a folha plana com a dobra da vez.
+Pequenas melhorias internas.
+Gostando do FrameFold? Uma avaliação na App Store ajuda outras pessoas a encontrá-lo.

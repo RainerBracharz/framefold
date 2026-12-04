@@ -1316,7 +1316,7 @@ struct ProjectDetailView: View {
                 await MainActor.run {
                     exportURL = url
                     exportNotice = ExportSafety.notice(for: outcome)
-                    if ReviewPrompt.noteFinishedFilm() { requestReview() }
+                    if ReviewPrompt.noteFinishedFilm(frames: urls.count) { requestReview() }
                     isExporting = false
                     // Kein automatisches Teilen-Sheet mehr: das Ergebnis läuft
                     // jetzt direkt als Vorschau – teilen entscheidet der Nutzer.

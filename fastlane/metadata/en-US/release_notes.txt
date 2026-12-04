@@ -1,2 +1,2 @@
-New in onion skin: “Show next step” shows in amber where your figure moves in the next frame. You choose the pace: even, slower or faster.
-Folding templates: a small map in the viewfinder shows the flat sheet with the fold that comes next.
+Smaller improvements under the hood.
+Enjoying FrameFold? A rating in the App Store helps other people find it.

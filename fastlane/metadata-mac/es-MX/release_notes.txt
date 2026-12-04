@@ -1,2 +1,2 @@
-Novedad en papel cebolla: «Mostrar el siguiente paso» indica en ámbar hacia dónde se mueve tu figura en el siguiente cuadro. Tú eliges el ritmo: igual, más lento o más rápido.
-Plantillas de doblado: un pequeño mapa en el visor muestra la hoja plana con el doblez que sigue.
+Pequeñas mejoras internas.
+¿Te gusta FrameFold? Una calificación en el App Store ayuda a que otras personas la encuentren.
