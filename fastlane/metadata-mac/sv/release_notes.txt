@@ -1,2 +1,2 @@
-Mindre förbättringar bakom kulisserna.
-Gillar du FrameFold? Ett betyg i App Store hjälper andra att hitta appen.
+Din första film: vid första starten guidar FrameFold dig genom sex bilder till en kort film. Ställ något i bilden, flytta det en bit, ta bort händerna, klart.
+Nytt i hjälpen: ”Rapportera ett problem eller skicka en idé” öppnar ett mejl med version och enhet.

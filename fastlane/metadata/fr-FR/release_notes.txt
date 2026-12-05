@@ -1,2 +1,2 @@
-Petites améliorations en coulisses.
-Vous aimez FrameFold ? Une note dans l’App Store aide d’autres personnes à découvrir l’app.
+Ton premier film : au premier lancement, FrameFold te guide en six images vers un petit film. Place un objet dans l’image, déplace-le un peu, retire tes mains, c’est fait.
+Nouveau dans l’aide : « Signaler un problème ou envoyer une idée » ouvre un e-mail avec la version et l’appareil.

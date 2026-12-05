@@ -1,2 +1,2 @@
-Smaller improvements under the hood.
-Enjoying FrameFold? A rating in the App Store helps other people find it.
+Your first film: on first launch, FrameFold guides you through six frames to a short film. Put something in the picture, move it a little, hands out, done.
+New in Help: “Report a problem or send an idea” opens an email with your version and device.

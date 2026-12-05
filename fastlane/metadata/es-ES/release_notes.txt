@@ -1,2 +1,2 @@
-Pequeñas mejoras internas.
-¿Te gusta FrameFold? Una valoración en el App Store ayuda a que otras personas la encuentren.
+Tu primera película: al abrir FrameFold por primera vez, te guía en seis imágenes hasta una película corta. Pon algo en la imagen, muévelo un poco, saca las manos y listo.
+Novedad en la ayuda: «Informar de un problema o enviar una idea» abre un correo con la versión y el dispositivo.
