@@ -1,6 +1,6 @@
 # FrameFold in der Schule: Datenschutz-Steckbrief
 
-Eine Seite für Schulleitung, Schulträger und Datenschutzbeauftragte. Stand: Version 2.16 (iPhone, iPad) und 2.15 (Mac), Dezember 2026.
+Eine Seite für Schulleitung, Schulträger und Datenschutzbeauftragte. Stand: Version 2.16 (iPhone, iPad, Mac), Dezember 2026.
 
 ## Auf einen Blick
 
