@@ -393,7 +393,12 @@ struct FrameFoldApp: App {
             .preferredColorScheme(selectedTab == 1 && didOnboard ? .dark : .light)
             .overlay {
                 if !didOnboard {
-                    OnboardingView { didOnboard = true }
+                    OnboardingView {
+                        didOnboard = true
+                        // Gleich in die Kamera: Dort entsteht der erste Film.
+                        // Am Mac fehlt oft noch die Kamera über dem Tisch.
+                        if !Platform.isMac { selectedTab = 1 }
+                    }
                         .transition(.opacity)
                 }
             }

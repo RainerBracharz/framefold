@@ -79282,6 +79282,506 @@
           }
         }
       }
+    },
+    "Mein erster Film": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My first film"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mon premier film"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mi primera película"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il mio primo film"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mijn eerste film"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meu primeiro filme"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Min första film"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Min første film"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mój pierwszy film"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Můj první film"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İlk filmim"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мой первый фильм"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мій перший фільм"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "はじめての映画"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "나의 첫 영화"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我的第一部影片"
+          }
+        }
+      }
+    },
+    "Ersten Film drehen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make your first film"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tourner ton premier film"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz tu primera película"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gira il tuo primo film"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maak je eerste film"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faça seu primeiro filme"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gör din första film"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lav din første film"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nakręć pierwszy film"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Natoč první film"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İlk filmini çek"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Снять первый фильм"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зняти перший фільм"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "はじめての映画を撮る"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "첫 영화 만들기"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拍第一部影片"
+          }
+        }
+      }
+    },
+    "Dein erster Film: Stell etwas Kleines ins Bild, etwa eine Tasse. Nimm die Hände heraus, dann fotografiert FrameFold von selbst.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your first film: put something small in the picture, like a cup. Take your hands out, and FrameFold takes the photo by itself."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton premier film : place un petit objet dans l'image, par exemple une tasse. Retire tes mains, et FrameFold prend la photo tout seul."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu primera película: pon algo pequeño en la imagen, por ejemplo una taza. Saca las manos y FrameFold hace la foto solo."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tuo primo film: metti qualcosa di piccolo nell'inquadratura, per esempio una tazza. Togli le mani e FrameFold scatta da solo."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je eerste film: zet iets kleins in beeld, bijvoorbeeld een kopje. Haal je handen weg, dan maakt FrameFold zelf de foto."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seu primeiro filme: coloque algo pequeno na imagem, como uma xícara. Tire as mãos e o FrameFold tira a foto sozinho."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Din första film: ställ något litet i bilden, till exempel en kopp. Ta bort händerna, så tar FrameFold bilden själv."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Din første film: stil noget lille i billedet, fx en kop. Tag hænderne væk, så tager FrameFold selv billedet."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twój pierwszy film: postaw w kadrze coś małego, na przykład kubek. Zabierz ręce, a FrameFold sam zrobi zdjęcie."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tvůj první film: dej do záběru něco malého, třeba hrnek. Dej ruce pryč a FrameFold vyfotí sám."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İlk filmin: kadraja küçük bir şey koy, örneğin bir fincan. Ellerini çek, FrameFold fotoğrafı kendisi çeker."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Твой первый фильм: поставь в кадр что-нибудь маленькое, например чашку. Убери руки, и FrameFold сам сделает снимок."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Твій перший фільм: постав у кадр щось маленьке, наприклад чашку. Прибери руки, і FrameFold сам зробить знімок."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "はじめての映画：カップなど小さな物を画面に置きます。手を外に出すと、FrameFoldが自動で撮影します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "첫 영화: 컵처럼 작은 물건을 화면에 놓으세요. 손을 빼면 FrameFold가 알아서 사진을 찍습니다."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的第一部影片：在画面里放一个小东西，比如杯子。把手移开，FrameFold 会自动拍照。"
+          }
+        }
+      }
+    },
+    "Bild %lld von %lld. Schieb es ein kleines Stück weiter und nimm die Hände heraus.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frame %lld of %lld. Move it a little further and take your hands out."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image %lld sur %lld. Déplace-le un peu plus loin et retire tes mains."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imagen %lld de %lld. Muévelo un poco más y saca las manos."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotogramma %lld di %lld. Spostalo ancora un po' e togli le mani."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beeld %lld van %lld. Schuif het een klein stukje verder en haal je handen weg."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quadro %lld de %lld. Mova um pouco mais e tire as mãos."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bild %lld av %lld. Flytta den en liten bit till och ta bort händerna."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Billede %lld af %lld. Flyt det et lille stykke videre, og tag hænderne væk."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klatka %lld z %lld. Przesuń to odrobinę dalej i zabierz ręce."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snímek %lld z %lld. Posuň ho kousek dál a dej ruce pryč."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kare %lld / %lld. Biraz daha ilerlet ve ellerini çek."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кадр %lld из %lld. Сдвинь предмет чуть дальше и убери руки."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кадр %lld з %lld. Посунь предмет трохи далі й прибери руки."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / %lld コマ。少しだけ動かして、手を外に出してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / %lld 프레임. 조금만 더 옮기고 손을 빼세요."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %lld / %lld 帧。把它再挪一点，然后把手移开。"
+          }
+        }
+      }
+    },
+    "Geschafft. Tippe auf „Fertig“ und sieh dir deinen ersten Film an.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done! Tap “Done” and watch your first film."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bravo ! Touche « Terminé » et regarde ton premier film."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¡Lo lograste! Toca «Listo» y mira tu primera película."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fatto! Tocca «Fine» e guarda il tuo primo film."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gelukt! Tik op ‘Klaar’ en bekijk je eerste film."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronto! Toque em “Concluído” e veja seu primeiro filme."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klart! Tryck på ”Klar” och titta på din första film."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sådan! Tryk på »Færdig«, og se din første film."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Udało się! Stuknij „Gotowe” i obejrzyj swój pierwszy film."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hotovo! Klepni na „Hotovo“ a podívej se na svůj první film."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başardın! “Bitti”ye dokun ve ilk filmini izle."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Получилось! Нажми «Готово» и посмотри свой первый фильм."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вийшло! Натисни «Готово» й подивися свій перший фільм."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "できました！「完了」をタップして、はじめての映画を見てみましょう。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "완성! ‘완료’를 탭하고 첫 영화를 보세요."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "成功了！点按“完成”，看看你的第一部影片。"
+          }
+        }
+      }
     }
   },
   "version": "1.3"

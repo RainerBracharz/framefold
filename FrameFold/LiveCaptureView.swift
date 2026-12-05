@@ -28,6 +28,10 @@ struct LiveCaptureView: View {
     /// iPhone: Studio-Arbeitsfläche statt des einfachen Suchers (ab „Erweitert“)
     @AppStorage("iPhoneStudio") private var iPhoneStudio = false
     @AppStorage("didSeeCameraTip") private var didSeeCameraTip = false
+    /// Fertige Filme (zählt `ReviewPrompt`). Solange es keinen gibt, führt
+    /// ein kleiner Begleiter durch den ersten Film: Laut App-Analyse 12/2026
+    /// löschte rund die Hälfte die App wieder, wohl bevor ein Film entstand.
+    @AppStorage("finishedFilms") private var finishedFilms = 0
     /// Live-Loop im Sucher groß oder klein
     @State private var loopLarge = false
     @AppStorage("liveOnionOpacity") private var onionOpacity: Double = 0.35
@@ -397,14 +401,62 @@ struct LiveCaptureView: View {
     }
 
     private var newWorkButton: some View {
-        Button {
-            showNewProject = true
-        } label: {
-            Label("Neues Werk", systemImage: "plus")
+        VStack(spacing: 10) {
+            // Erster Start: ohne Namensfrage direkt in den Sucher
+            if showsFirstFilmCoach {
+                Button {
+                    targetProject = store.createProject(name: String(localized: "Mein erster Film"))
+                } label: {
+                    Label("Ersten Film drehen", systemImage: "sparkles")
+                }
+                .buttonStyle(DarkPrimaryButtonStyle())
+            }
+            Button {
+                showNewProject = true
+            } label: {
+                Label("Neues Werk", systemImage: "plus")
+            }
+            .buttonStyle(DarkPrimaryButtonStyle())
         }
-        .buttonStyle(DarkPrimaryButtonStyle())
         .padding(.horizontal, 24)
         .padding(.top, 16)
+    }
+
+    // MARK: Erster Film
+
+    /// So viele Bilder braucht der erste Film: genug, dass sich etwas sichtbar
+    /// bewegt, wenig genug für eine Minute.
+    static let firstFilmFrames = 6
+
+    private var showsFirstFilmCoach: Bool {
+        finishedFilms == 0 && !Platform.autostart
+    }
+
+    /// Begleiter für den ersten Film: sagt bei jedem Bild, was als Nächstes zu tun ist.
+    private var firstFilmCoach: some View {
+        let count = controller.capturedCount
+        let goal = Self.firstFilmFrames
+        let text: String = count == 0
+            ? String(localized: "Dein erster Film: Stell etwas Kleines ins Bild, etwa eine Tasse. Nimm die Hände heraus, dann fotografiert FrameFold von selbst.")
+            : count < goal
+            ? String(localized: "Bild \(count) von \(goal). Schieb es ein kleines Stück weiter und nimm die Hände heraus.")
+            : String(localized: "Geschafft. Tippe auf „Fertig“ und sieh dir deinen ersten Film an.")
+        return HStack(alignment: .top, spacing: 10) {
+            Image(systemName: count >= goal ? "checkmark.circle.fill" : "hand.point.up.left")
+                .font(.system(size: 16))
+            Text(verbatim: text)
+                .font(Theme.mono(11))
+                .multilineTextAlignment(.leading)
+                .lineSpacing(2)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .foregroundStyle(Theme.darkroom)
+        .padding(.horizontal, 16)
+        .padding(.vertical, 12)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Theme.paperOnDark)
+        .accessibilityElement(children: .combine)
+        .animation(.snappy(duration: 0.2), value: count)
     }
 
     // MARK: Sofort-Ergebnis
@@ -969,6 +1021,10 @@ struct LiveCaptureView: View {
                 }
             }
             .fixedSize(horizontal: false, vertical: true)
+
+            if showsFirstFilmCoach, controller.hint == nil, retake == nil {
+                firstFilmCoach
+            }
 
             if let focusHint = controller.focusHint {
                 Text(focusHint)
