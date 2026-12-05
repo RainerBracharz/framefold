@@ -1,0 +1,450 @@
+2026-12-05 15:59:57.389183+0000 FrameFold[10791:33072] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.426277+0000 FrameFold[10791:33110] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.428556+0000 FrameFold[10791:33071] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.429407+0000 FrameFold[10791:33112] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.431951+0000 FrameFold[10791:33113] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.480469+0000 FrameFold[10791:33113] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.436240+0000 FrameFold[10791:33114] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.480705+0000 FrameFold[10791:33114] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service na2026-12-05 15:59:57.440535+0000 FrameFold[10791:33116] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.480814+0000 FrameFold[10791:33116] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.452994+0000 FrameFold[10791:33112] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.453045+0000 FrameFold[10791:33072] [Application] Error register2026-12-05 15:59:57.454126+0000 FrameFold[10791:33120] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.481472+0000 FrameFold[10791:33120] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.455066+0000 FrameFold[10791:33122] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.481590+0000 FrameFold[10791:33122] [Connection] Unable to re-register wit2026-12-05 15:59:57.467621+0000 FrameFold[10791:33127] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.483450+0000 FrameFold[10791:33127] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.472833+0000 FrameFold[10791:33129] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.483481+0000 FrameFold[10791:33129] [Connection] Unable to re-register wit2026-12-05 15:59:57.453086+0000 FrameFold[10791:33071] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.453102+0000 FrameFold[10791:33110] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.453110+0000 FrameFold[10791:33118] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.483892+0000 FrameFold[10791:33118] [Connection] Unable to re-re2026-12-05 15:59:57.462648+0000 FrameFold[10791:33125] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.484056+0000 FrameFold[10791:33125] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.464843+0000 FrameFold[10791:33126] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.484078+0000 FrameFold[10791:33126] [Connection] Unable to re-register wit2026-12-05 15:59:57.438575+0000 FrameFold[10791:33117] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.484259+0000 FrameFold[10791:33117] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+gister with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connh Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.466651+0000 FrameFold[10791:33123] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.486320+0000 FrameFold[10791:33123] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+h Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.436782+0000 FrameFold[10791:33115] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+h Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.456385+0000 FrameFold[10791:33121] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.460546+0000 FrameFold[10791:33124] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.489446+0000 FrameFold[10791:33124] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.489112+0000 FrameFold[10791:33115] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.489483+0000 FrameFold[10791:33121] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.497403+0000 FrameFold[10791:33130] [Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+2026-12-05 15:59:57.497610+0000 FrameFold[10791:33130] [Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.autoShortcut" UserInfo={NSDebugDescription=connection to service named com.apple.linkd.autoShortcut}
+Test Case '-[FrameFoldTests.ArtNetTests testCuesStepAndFade]' started.
+Test Case '-[FrameFoldTests.ArtNetTests testCuesStepAndFade]' passed (0.005 seconds).
+Test Case '-[FrameFoldTests.ArtNetTests testDMXPacketLayout]' started.
+Test Case '-[FrameFoldTests.ArtNetTests testDMXPacketLayout]' passed (0.001 seconds).
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.006 (0.008) seconds
+Test Case '-[FrameFoldTests.AssemblerTests testAlignerLeavesUnrelatedImageAlone]' started.
+Test Case '-[FrameFoldTests.AssemblerTests testAlignerLeavesUnrelatedImageAlone]' passed (1.075 seconds).
+Test Case '-[FrameFoldTests.AssemblerTests testAlignmentLeavesNoBlackEdge]' started.
+Test Case '-[FrameFoldTests.AssemblerTests testAlignmentLeavesNoBlackEdge]' passed (2.511 seconds).
+Test Case '-[FrameFoldTests.AssemblerTests testAudioTrackIsAddedAndTrimmed]' started.
+Test Case '-[FrameFoldTests.AssemblerTests testAudioTrackIsAddedAndTrimmed]' passed (0.754 seconds).
+Test Case '-[FrameFoldTests.AssemblerTests testBlendFramesAreAligned]' started.
+Test Case '-[FrameFoldTests.AssemblerTests testBlendFramesAreAligned]' passed (0.453 seconds).
+Test Case '-[FrameFoldTests.AssemblerTests testDeflickerEvensOutBrightnessJump]' started.
+Test Case '-[FrameFoldTests.AssemblerTests testDeflickerEvensOutBrightnessJump]' passed (0.540 seconds).
+Test Case '-[FrameFoldTests.AssemblerTests testExportHonoursOrientationTag]' started.
+Test Case '-[FrameFoldTests.AssemblerTests testExportHonoursOrientationTag]' passed (0.256 seconds).
+Test Case '-[FrameFoldTests.AssemblerTests testGIFFromFilm]' started.
+Test Case '-[FrameFoldTests.AssemblerTests testGIFFromFilm]' passed (0.947 seconds).
+Test Case '-[FrameFoldTests.AssemblerTests testImageOfDifferentSizeFillsFrame]' started.
+Test Case '-[FrameFoldTests.AssemblerTests testImageOfDifferentSizeFillsFrame]' passed (0.425 seconds).
+Test Case '-[FrameFoldTests.AssemblerTests testProjectSoundtrackIsUnderlaid]' started.
+Test Case '-[FrameFoldTests.AssemblerTests testProjectSoundtrackIsUnderlaid]' passed (0.339 seconds).
+Test Case '-[FrameFoldTests.AssemblerTests testVideoKeyframesWithDeflickerAndManyFrames]' started.
+Test Case '-[FrameFoldTests.AssemblerTests testVideoKeyframesWithDeflickerAndManyFrames]' passed (3.547 seconds).
+	 Executed 10 tests, with 0 failures (0 unexpected) in 10.847 (10.855) seconds
+Test Case '-[FrameFoldTests.AutoShutterTests testNoCaptureWhileMoving]' started.
+Test Case '-[FrameFoldTests.AutoShutterTests testNoCaptureWhileMoving]' passed (10.435 seconds).
+Test Case '-[FrameFoldTests.AutoShutterTests testOneCapturePerStillPhase]' started.
+Test Case '-[FrameFoldTests.AutoShutterTests testOneCapturePerStillPhase]' passed (29.564 seconds).
+Test Case '-[FrameFoldTests.AutoShutterTests testStillSceneCapturesAtMostOnce]' started.
+Test Case '-[FrameFoldTests.AutoShutterTests testStillSceneCapturesAtMostOnce]' passed (11.347 seconds).
+	 Executed 3 tests, with 0 failures (0 unexpected) in 51.346 (51.353) seconds
+Test Case '-[FrameFoldTests.CameraMoveTests testApplyCropsTheRightRegion]' started.
+Test Case '-[FrameFoldTests.CameraMoveTests testApplyCropsTheRightRegion]' passed (0.004 seconds).
+Test Case '-[FrameFoldTests.CameraMoveTests testMoveInterpolatesAndHolds]' started.
+Test Case '-[FrameFoldTests.CameraMoveTests testMoveInterpolatesAndHolds]' passed (0.004 seconds).
+Test Case '-[FrameFoldTests.CameraMoveTests testRectStaysInsideImage]' started.
+Test Case '-[FrameFoldTests.CameraMoveTests testRectStaysInsideImage]' passed (0.004 seconds).
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.012 (0.015) seconds
+Test Case '-[FrameFoldTests.CameraShiftTests testNoWarningWhenOnlyTheWorkChanges]' started.
+Test Case '-[FrameFoldTests.CameraShiftTests testNoWarningWhenOnlyTheWorkChanges]' passed (31.658 seconds).
+Test Case '-[FrameFoldTests.CameraShiftTests testWarnsWhenCameraIsBumped]' started.
+Test Case '-[FrameFoldTests.CameraShiftTests testWarnsWhenCameraIsBumped]' passed (29.903 seconds).
+	 Executed 2 tests, with 0 failures (0 unexpected) in 61.561 (61.566) seconds
+Test Case '-[FrameFoldTests.DialogueAudioTests testCombinedWaveformAppliesOffsetAndVolume]' started.
+Test Case '-[FrameFoldTests.DialogueAudioTests testCombinedWaveformAppliesOffsetAndVolume]' passed (0.037 seconds).
+Test Case '-[FrameFoldTests.DialogueAudioTests testCurrentEntryHoldsUntilNextChange]' started.
+Test Case '-[FrameFoldTests.DialogueAudioTests testCurrentEntryHoldsUntilNextChange]' passed (0.002 seconds).
+Test Case '-[FrameFoldTests.DialogueAudioTests testLegacyTrackPromotionIsIdempotent]' started.
+Test Case '-[FrameFoldTests.DialogueAudioTests testLegacyTrackPromotionIsIdempotent]' passed (0.064 seconds).
+Test Case '-[FrameFoldTests.DialogueAudioTests testMixPlacesTracksAtTheirStart]' started.
+Test Case '-[FrameFoldTests.DialogueAudioTests testMixPlacesTracksAtTheirStart]' passed (0.080 seconds).
+Test Case '-[FrameFoldTests.DialogueAudioTests testMixWithoutSourcesFails]' started.
+Test Case '-[FrameFoldTests.DialogueAudioTests testMixWithoutSourcesFails]' passed (0.003 seconds).
+Test Case '-[FrameFoldTests.DialogueAudioTests testOffsetShiftsEntries]' started.
+Test Case '-[FrameFoldTests.DialogueAudioTests testOffsetShiftsEntries]' passed (0.012 seconds).
+Test Case '-[FrameFoldTests.DialogueAudioTests testPhonemeGuessCoversBasicSounds]' started.
+Test Case '-[FrameFoldTests.DialogueAudioTests testPhonemeGuessCoversBasicSounds]' passed (0.005 seconds).
+Test Case '-[FrameFoldTests.DialogueAudioTests testSpreadFillsAllFrames]' started.
+Test Case '-[FrameFoldTests.DialogueAudioTests testSpreadFillsAllFrames]' passed (0.002 seconds).
+Test Case '-[FrameFoldTests.DialogueAudioTests testStoppedSessionDropsPendingAveragedCapture]' started.
+Test Case '-[FrameFoldTests.DialogueAudioTests testStoppedSessionDropsPendingAveragedCapture]' passed (1.669 seconds).
+Test Case '-[FrameFoldTests.DialogueAudioTests testTracksAndDialogueInStore]' started.
+Test Case '-[FrameFoldTests.DialogueAudioTests testTracksAndDialogueInStore]' passed (0.047 seconds).
+Test Case '-[FrameFoldTests.DialogueAudioTests testWordsBecomeFrameEntriesWithRests]' started.
+Test Case '-[FrameFoldTests.DialogueAudioTests testWordsBecomeFrameEntriesWithRests]' passed (0.002 seconds).
+	 Executed 11 tests, with 0 failures (0 unexpected) in 1.922 (1.927) seconds
+Test Case '-[FrameFoldTests.ExportMatrixTests testAlignmentLeavesUnrelatedRealScenesAlone]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testAlignmentLeavesUnrelatedRealScenesAlone]' passed (26.020 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testAlignmentStillSteadiesRealShake]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testAlignmentStillSteadiesRealShake]' passed (4.497 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testDumpContactSheetsForReview]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testDumpContactSheetsForReview]' skipped (0.112 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testEdgeCheckTellsDarkContentFromBlackBar]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testEdgeCheckTellsDarkContentFromBlackBar]' passed (3.831 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testEveryFixtureDecodesUpright]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testEveryFixtureDecodesUpright]' passed (2.058 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testFrameCountAndDuration]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testFrameCountAndDuration]' passed (41.297 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testGIFKeepsOrientationAndCount]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testGIFKeepsOrientationAndCount]' passed (8.607 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testLooksAndEffectsKeepGeometry]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testLooksAndEffectsKeepGeometry]' passed (13.479 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testMixedSizesFillFrameUpright]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testMixedSizesFillFrameUpright]' passed (33.724 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testOddDimensionsLeaveNoBlackLine]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testOddDimensionsLeaveNoBlackLine]' passed (7.327 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testPhotoImportIntoWorkIsUpright]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testPhotoImportIntoWorkIsUpright]' passed (4.332 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testPhotoMatrixOrientationShapeAspectAlignDeflicker]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testPhotoMatrixOrientationShapeAspectAlignDeflicker]' passed (68.219 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testPresetsOnEveryPhotoSet]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testPresetsOnEveryPhotoSet]' passed (28.959 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testSequenceExportShowsIntendedView]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testSequenceExportShowsIntendedView]' passed (0.938 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testSettingsMatrixLoopCodecResolution]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testSettingsMatrixLoopCodecResolution]' passed (32.953 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testTitleAndCreditsKeepFormat]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testTitleAndCreditsKeepFormat]' passed (13.942 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testTransitionsKeepOrientationInEveryFrame]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testTransitionsKeepOrientationInEveryFrame]' passed (24.474 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testVideoImportIntoWorkIsUpright]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testVideoImportIntoWorkIsUpright]' passed (11.680 seconds).
+Test Case '-[FrameFoldTests.ExportMatrixTests testVideoKeyframesRespectTrackRotation]' started.
+Test Case '-[FrameFoldTests.ExportMatrixTests testVideoKeyframesRespectTrackRotation]' passed (52.521 seconds).
+	 Executed 19 tests, with 1 test skipped and 0 failures (0 unexpected) in 378.969 (378.986) seconds
+Test Case '-[FrameFoldTests.ExportTortureTests testAllFramesUnreadableFailsCleanly]' started.
+Test Case '-[FrameFoldTests.ExportTortureTests testAllFramesUnreadableFailsCleanly]' passed (0.036 seconds).
+Test Case '-[FrameFoldTests.ExportTortureTests testCancellationIsNotRetried]' started.
+Test Case '-[FrameFoldTests.ExportTortureTests testCancellationIsNotRetried]' passed (0.015 seconds).
+Test Case '-[FrameFoldTests.ExportTortureTests testCorruptAndMissingFramesAreReplaced]' started.
+Test Case '-[FrameFoldTests.ExportTortureTests testCorruptAndMissingFramesAreReplaced]' passed (3.297 seconds).
+Test Case '-[FrameFoldTests.ExportTortureTests testEveryCodecAndResolutionWithTitlesAndSound]' started.
+Test Case '-[FrameFoldTests.ExportTortureTests testEveryCodecAndResolutionWithTitlesAndSound]' skipped (0.324 seconds).
+Test Case '-[FrameFoldTests.ExportTortureTests testEverythingAtOnce]' started.
+Test Case '-[FrameFoldTests.ExportTortureTests testEverythingAtOnce]' skipped (0.335 seconds).
+Test Case '-[FrameFoldTests.ExportTortureTests testExportPausesInBackgroundAndFinishes]' started.
+Test Case '-[FrameFoldTests.ExportTortureTests testExportPausesInBackgroundAndFinishes]' passed (5.979 seconds).
+Test Case '-[FrameFoldTests.ExportTortureTests testFailedExportIsRetriedWithSafeSettings]' started.
+Test Case '-[FrameFoldTests.ExportTortureTests testFailedExportIsRetriedWithSafeSettings]' passed (0.650 seconds).
+Test Case '-[FrameFoldTests.ExportTortureTests testFrameCountsAndRates]' started.
+Test Case '-[FrameFoldTests.ExportTortureTests testFrameCountsAndRates]' skipped (0.315 seconds).
+Test Case '-[FrameFoldTests.ExportTortureTests testGIFSequenceAndExhibition]' started.
+Test Case '-[FrameFoldTests.ExportTortureTests testGIFSequenceAndExhibition]' skipped (0.320 seconds).
+Test Case '-[FrameFoldTests.ExportTortureTests testInterruptedExportIsDetectedAndUsesSafeSettings]' started.
+Test Case '-[FrameFoldTests.ExportTortureTests testInterruptedExportIsDetectedAndUsesSafeSettings]' passed (0.430 seconds).
+Test Case '-[FrameFoldTests.ExportTortureTests testLowMemoryStartsSmaller]' started.
+Test Case '-[FrameFoldTests.ExportTortureTests testLowMemoryStartsSmaller]' passed (0.107 seconds).
+Test Case '-[FrameFoldTests.ExportTortureTests testMarkerIsClearedAfterEveryExport]' started.
+Test Case '-[FrameFoldTests.ExportTortureTests testMarkerIsClearedAfterEveryExport]' passed (0.515 seconds).
+Test Case '-[FrameFoldTests.ExportTortureTests testMixedSourcesInOneWork]' started.
+Test Case '-[FrameFoldTests.ExportTortureTests testMixedSourcesInOneWork]' skipped (0.312 seconds).
+	 Executed 13 tests, with 5 tests skipped and 0 failures (0 unexpected) in 12.634 (12.643) seconds
+Test Case '-[FrameFoldTests.FilmExtrasTests testCardsHaveRequestedSize]' started.
+Test Case '-[FrameFoldTests.FilmExtrasTests testCardsHaveRequestedSize]' passed (0.116 seconds).
+Test Case '-[FrameFoldTests.FilmExtrasTests testClapNeedsLoudTransientAboveRoom]' started.
+Test Case '-[FrameFoldTests.FilmExtrasTests testClapNeedsLoudTransientAboveRoom]' passed (0.002 seconds).
+Test Case '-[FrameFoldTests.FilmExtrasTests testFourKExportLimitsLongEdge]' started.
+Test Case '-[FrameFoldTests.FilmExtrasTests testFourKExportLimitsLongEdge]' passed (0.002 seconds).
+Test Case '-[FrameFoldTests.FilmExtrasTests testGreenIsReplacedByBackgroundAndRestStays]' started.
+Test Case '-[FrameFoldTests.FilmExtrasTests testGreenIsReplacedByBackgroundAndRestStays]' passed (0.171 seconds).
+Test Case '-[FrameFoldTests.FilmExtrasTests testLooksShiftColourAsNamed]' started.
+Test Case '-[FrameFoldTests.FilmExtrasTests testLooksShiftColourAsNamed]' passed (0.145 seconds).
+Test Case '-[FrameFoldTests.FilmExtrasTests testOverlaysAppearOnlyOnTheirFrames]' started.
+Test Case '-[FrameFoldTests.FilmExtrasTests testOverlaysAppearOnlyOnTheirFrames]' passed (0.015 seconds).
+Test Case '-[FrameFoldTests.FilmExtrasTests testOverlayStoreUpsertAndRemove]' started.
+Test Case '-[FrameFoldTests.FilmExtrasTests testOverlayStoreUpsertAndRemove]' passed (0.011 seconds).
+Test Case '-[FrameFoldTests.FilmExtrasTests testStoreKeepsGreenScreenAndTitles]' started.
+Test Case '-[FrameFoldTests.FilmExtrasTests testStoreKeepsGreenScreenAndTitles]' passed (0.017 seconds).
+Test Case '-[FrameFoldTests.FilmExtrasTests testTitleAndCreditsWrapTheFilm]' started.
+Test Case '-[FrameFoldTests.FilmExtrasTests testTitleAndCreditsWrapTheFilm]' passed (0.682 seconds).
+	 Executed 9 tests, with 0 failures (0 unexpected) in 1.162 (1.167) seconds
+Test Case '-[FrameFoldTests.FirstRunTests testReviewAsksAtFirstFilmOncePerVersion]' started.
+Test Case '-[FrameFoldTests.FirstRunTests testReviewAsksAtFirstFilmOncePerVersion]' passed (0.013 seconds).
+Test Case '-[FrameFoldTests.FirstRunTests testReviewPromptAsksOnFullFilmOncePerVersion]' started.
+Test Case '-[FrameFoldTests.FirstRunTests testReviewPromptAsksOnFullFilmOncePerVersion]' passed (0.006 seconds).
+Test Case '-[FrameFoldTests.FirstRunTests testSampleWorkIsCreatedOnceAndOnlyWhenEmpty]' started.
+Test Case '-[FrameFoldTests.FirstRunTests testSampleWorkIsCreatedOnceAndOnlyWhenEmpty]' passed (0.166 seconds).
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.185 (0.186) seconds
+Test Case '-[FrameFoldTests.FoldPatternTests testAllPatternsStayInsideTheSquare]' started.
+Test Case '-[FrameFoldTests.FoldPatternTests testAllPatternsStayInsideTheSquare]' passed (0.002 seconds).
+Test Case '-[FrameFoldTests.FoldPatternTests testCircularPleatCutsOuterAndInnerRing]' started.
+Test Case '-[FrameFoldTests.FoldPatternTests testCircularPleatCutsOuterAndInnerRing]' passed (0.001 seconds).
+Test Case '-[FrameFoldTests.FoldPatternTests testFoldGuideMapsToPatternsAndSurvivesSettingsRoundTrip]' started.
+Test Case '-[FrameFoldTests.FoldPatternTests testFoldGuideMapsToPatternsAndSurvivesSettingsRoundTrip]' passed (0.002 seconds).
+Test Case '-[FrameFoldTests.FoldPatternTests testFoldStepsFollowTheFoldingOrder]' started.
+Test Case '-[FrameFoldTests.FoldPatternTests testFoldStepsFollowTheFoldingOrder]' passed (0.005 seconds).
+Test Case '-[FrameFoldTests.FoldPatternTests testHyparHasSevenPleatPairsOfSquares]' started.
+Test Case '-[FrameFoldTests.FoldPatternTests testHyparHasSevenPleatPairsOfSquares]' passed (0.005 seconds).
+Test Case '-[FrameFoldTests.FoldPatternTests testMiuraInteriorVerticesSatisfyMaekawa]' started.
+Test Case '-[FrameFoldTests.FoldPatternTests testMiuraInteriorVerticesSatisfyMaekawa]' passed (0.002 seconds).
+Test Case '-[FrameFoldTests.FoldPatternTests testOverlayPlacesFittedAndFilledImages]' started.
+Test Case '-[FrameFoldTests.FoldPatternTests testOverlayPlacesFittedAndFilledImages]' passed (0.002 seconds).
+Test Case '-[FrameFoldTests.FoldPatternTests testPaperDetectorFindsASheetOnTheTable]' started.
+Test Case '-[FrameFoldTests.FoldPatternTests testPaperDetectorFindsASheetOnTheTable]' passed (0.063 seconds).
+Test Case '-[FrameFoldTests.FoldPatternTests testPatternsWithMountainsAndValleys]' started.
+Test Case '-[FrameFoldTests.FoldPatternTests testPatternsWithMountainsAndValleys]' passed (0.001 seconds).
+Test Case '-[FrameFoldTests.FoldPatternTests testQuadMapSendsUnitCornersToQuadAndKeepsLinesStraight]' started.
+Test Case '-[FrameFoldTests.FoldPatternTests testQuadMapSendsUnitCornersToQuadAndKeepsLinesStraight]' passed (0.001 seconds).
+Test Case '-[FrameFoldTests.FoldPatternTests testRendererWritesAPdfForEveryPattern]' started.
+Test Case '-[FrameFoldTests.FoldPatternTests testRendererWritesAPdfForEveryPattern]' passed (0.063 seconds).
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.147 (0.152) seconds
+Test Case '-[FrameFoldTests.FoldSequenceTests testCameraOutlineFollowsTheFoldedPaper]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testCameraOutlineFollowsTheFoldedPaper]' passed (0.048 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testCupFlapsEndOnTheOppositeEdges]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testCupFlapsEndOnTheOppositeEdges]' passed (0.060 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testCupFlapsLandOnDifferentHalves]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testCupFlapsLandOnDifferentHalves]' passed (0.002 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testDiagonalFoldHalvesTheOutline]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testDiagonalFoldHalvesTheOutline]' passed (0.016 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testDogFirstCreaseIsTheDiagonal]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testDogFirstCreaseIsTheDiagonal]' passed (0.001 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testEverySequenceIsConfirmedStepByStepFromThePicture]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testEverySequenceIsConfirmedStepByStepFromThePicture]' passed (0.805 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testEveryStepOfLetterAndDogIsVerifiable]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testEveryStepOfLetterAndDogIsVerifiable]' passed (0.119 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testFlatSheetCoversOneSheetArea]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testFlatSheetCoversOneSheetArea]' passed (0.012 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testFoldingKeepsTheSheetMapping]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testFoldingKeepsTheSheetMapping]' passed (0.002 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testFrontFlapDoesNotChangeTheOutlineButTheBackFlapDoes]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testFrontFlapDoesNotChangeTheOutlineButTheBackFlapDoes]' passed (0.131 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testLetterFoldsToAThird]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testLetterFoldsToAThird]' passed (0.040 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testLetterLeavesTwoHorizontalCreases]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testLetterLeavesTwoHorizontalCreases]' passed (0.002 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testObservedOutlineConfirmsOnlyTheFoldedStep]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testObservedOutlineConfirmsOnlyTheFoldedStep]' passed (0.079 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testPaperInTableColourGivesNoReference]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testPaperInTableColourGivesNoReference]' passed (0.003 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testPaperIsNeitherCreatedNorLost]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testPaperIsNeitherCreatedNorLost]' passed (0.001 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testSlightlyShiftedPaperStillMatches]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testSlightlyShiftedPaperStillMatches]' passed (0.021 seconds).
+Test Case '-[FrameFoldTests.FoldSequenceTests testStepLabelSaysWhenTheCameraDoesNotCheck]' started.
+Test Case '-[FrameFoldTests.FoldSequenceTests testStepLabelSaysWhenTheCameraDoesNotCheck]' passed (0.002 seconds).
+	 Executed 17 tests, with 0 failures (0 unexpected) in 1.344 (1.351) seconds
+Test Case '-[FrameFoldTests.HoldAndClipTests testHoldInsertsCopiesRightAfterFrame]' started.
+Test Case '-[FrameFoldTests.HoldAndClipTests testHoldInsertsCopiesRightAfterFrame]' passed (0.230 seconds).
+Test Case '-[FrameFoldTests.HoldAndClipTests testOldTrackWithoutClipFieldsStillDecodes]' started.
+Test Case '-[FrameFoldTests.HoldAndClipTests testOldTrackWithoutClipFieldsStillDecodes]' passed (0.219 seconds).
+Test Case '-[FrameFoldTests.HoldAndClipTests testShapedClipHasLengthAndFades]' started.
+Test Case '-[FrameFoldTests.HoldAndClipTests testShapedClipHasLengthAndFades]' passed (0.135 seconds).
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.584 (0.586) seconds
+Test Case '-[FrameFoldTests.ImageLayerTests testImageLayerIsStoredDrawnAndTravels]' started.
+Test Case '-[FrameFoldTests.ImageLayerTests testImageLayerIsStoredDrawnAndTravels]' passed (0.245 seconds).
+Test Case '-[FrameFoldTests.ImageLayerTests testPaperHidesPhotoForRotoscoping]' started.
+Test Case '-[FrameFoldTests.ImageLayerTests testPaperHidesPhotoForRotoscoping]' passed (0.210 seconds).
+Test Case '-[FrameFoldTests.ImageLayerTests testVideoFramesAtFixedRate]' started.
+Test Case '-[FrameFoldTests.ImageLayerTests testVideoFramesAtFixedRate]' passed (0.432 seconds).
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.887 (0.889) seconds
+Test Case '-[FrameFoldTests.ImportIntoExistingWorkTests testVideoFramesAppendToExistingWork]' started.
+Test Case '-[FrameFoldTests.ImportIntoExistingWorkTests testVideoFramesAppendToExistingWork]' passed (0.225 seconds).
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.225 (0.226) seconds
+Test Case '-[FrameFoldTests.LongExportDiagnosis testEverythingProgress]' started.
+Test Case '-[FrameFoldTests.LongExportDiagnosis testEverythingProgress]' skipped (0.105 seconds).
+Test Case '-[FrameFoldTests.LongExportDiagnosis testRealBackgroundSwitch]' started.
+Test Case '-[FrameFoldTests.LongExportDiagnosis testRealBackgroundSwitch]' skipped (0.106 seconds).
+Test Case '-[FrameFoldTests.LongExportDiagnosis testRepeatedExportsDoNotAccumulate]' started.
+Test Case '-[FrameFoldTests.LongExportDiagnosis testRepeatedExportsDoNotAccumulate]' skipped (0.105 seconds).
+Test Case '-[FrameFoldTests.LongExportDiagnosis testWhichStageCosts]' started.
+Test Case '-[FrameFoldTests.LongExportDiagnosis testWhichStageCosts]' skipped (0.107 seconds).
+	 Executed 4 tests, with 4 tests skipped and 0 failures (0 unexpected) in 0.423 (0.426) seconds
+Test Case '-[FrameFoldTests.LongExportTests test83FramesDefaultSettings]' started.
+Test Case '-[FrameFoldTests.LongExportTests test83FramesDefaultSettings]' passed (16.055 seconds).
+Test Case '-[FrameFoldTests.LongExportTests test83FramesEveryResolution]' started.
+Test Case '-[FrameFoldTests.LongExportTests test83FramesEveryResolution]' skipped (0.109 seconds).
+Test Case '-[FrameFoldTests.LongExportTests test83FramesFrom48MegapixelPhotos]' started.
+Test Case '-[FrameFoldTests.LongExportTests test83FramesFrom48MegapixelPhotos]' skipped (0.115 seconds).
+Test Case '-[FrameFoldTests.LongExportTests test83FramesWithEffectsAndHold]' started.
+Test Case '-[FrameFoldTests.LongExportTests test83FramesWithEffectsAndHold]' skipped (0.113 seconds).
+Test Case '-[FrameFoldTests.LongExportTests testFootprintDoesNotGrowWithFrameCount]' started.
+Test Case '-[FrameFoldTests.LongExportTests testFootprintDoesNotGrowWithFrameCount]' skipped (0.109 seconds).
+	 Executed 5 tests, with 4 tests skipped and 0 failures (0 unexpected) in 16.501 (16.504) seconds
+Test Case '-[FrameFoldTests.MotionControlTests testPathBetweenKeys]' started.
+Test Case '-[FrameFoldTests.MotionControlTests testPathBetweenKeys]' passed (0.005 seconds).
+Test Case '-[FrameFoldTests.MotionControlTests testProtocolLines]' started.
+Test Case '-[FrameFoldTests.MotionControlTests testProtocolLines]' passed (0.003 seconds).
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.008 (0.010) seconds
+Test Case '-[FrameFoldTests.PoseForecastTests testBoxBlurKeepsAverageAndEdges]' started.
+Test Case '-[FrameFoldTests.PoseForecastTests testBoxBlurKeepsAverageAndEdges]' passed (0.004 seconds).
+Test Case '-[FrameFoldTests.PoseForecastTests testBrightnessChangeIsNotMotion]' started.
+Test Case '-[FrameFoldTests.PoseForecastTests testBrightnessChangeIsNotMotion]' passed (0.031 seconds).
+Test Case '-[FrameFoldTests.PoseForecastTests testFindsTheStepOfAMovingObject]' started.
+Test Case '-[FrameFoldTests.PoseForecastTests testFindsTheStepOfAMovingObject]' passed (0.071 seconds).
+Test Case '-[FrameFoldTests.PoseForecastTests testForecastFromImagesEndToEnd]' started.
+Test Case '-[FrameFoldTests.PoseForecastTests testForecastFromImagesEndToEnd]' passed (0.254 seconds).
+Test Case '-[FrameFoldTests.PoseForecastTests testGhostOnSimulatedCameraLandsOnNextStep]' started.
+Test Case '-[FrameFoldTests.PoseForecastTests testGhostOnSimulatedCameraLandsOnNextStep]' passed (0.505 seconds).
+Test Case '-[FrameFoldTests.PoseForecastTests testGhostSitsOneStepAhead]' started.
+Test Case '-[FrameFoldTests.PoseForecastTests testGhostSitsOneStepAhead]' passed (0.105 seconds).
+Test Case '-[FrameFoldTests.PoseForecastTests testSceneCutIsNotMotion]' started.
+Test Case '-[FrameFoldTests.PoseForecastTests testSceneCutIsNotMotion]' passed (0.020 seconds).
+Test Case '-[FrameFoldTests.PoseForecastTests testSmallStepNeedsNoInbetweens]' started.
+Test Case '-[FrameFoldTests.PoseForecastTests testSmallStepNeedsNoInbetweens]' passed (0.081 seconds).
+Test Case '-[FrameFoldTests.PoseForecastTests testStillFramesHaveNoMotion]' started.
+Test Case '-[FrameFoldTests.PoseForecastTests testStillFramesHaveNoMotion]' passed (0.037 seconds).
+	 Executed 9 tests, with 0 failures (0 unexpected) in 1.107 (1.112) seconds
+Test Case '-[FrameFoldTests.ProjectStoreTests testAppendFramePersistsAcrossReload]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testAppendFramePersistsAcrossReload]' passed (0.237 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testAudioIsCopiedReplacedAndRemoved]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testAudioIsCopiedReplacedAndRemoved]' passed (0.228 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testDeferredChangesReachTheDisk]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testDeferredChangesReachTheDisk]' passed (0.218 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testDeleteRemovesWholeProject]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testDeleteRemovesWholeProject]' passed (0.216 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testDuplicateInsertsCopyBehindOriginal]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testDuplicateInsertsCopyBehindOriginal]' passed (0.224 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testEmptyNameGetsNumberedName]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testEmptyNameGetsNumberedName]' passed (0.214 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testFrameNumbersDoNotCollideAfterRemoval]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testFrameNumbersDoNotCollideAfterRemoval]' passed (0.227 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testFrameRanges]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testFrameRanges]' passed (0.209 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testLegacyTrashIsStampedOnceBeforePurge]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testLegacyTrashIsStampedOnceBeforePurge]' passed (0.221 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testMissingManifestIsRecoveredFromImages]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testMissingManifestIsRecoveredFromImages]' passed (0.232 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testMoveFrameClampsAtEnds]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testMoveFrameClampsAtEnds]' passed (0.223 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testOverlayFollowsItsFrame]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testOverlayFollowsItsFrame]' passed (0.229 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testPurgeRemovesOnlyTrashOlderThan30Days]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testPurgeRemovesOnlyTrashOlderThan30Days]' passed (0.217 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testRemoveFramesNamedIgnoresUnknownNames]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testRemoveFramesNamedIgnoresUnknownNames]' passed (0.223 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testRemoveFramesNamedTouchesOnlyThoseFrames]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testRemoveFramesNamedTouchesOnlyThoseFrames]' passed (0.224 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testReplaceFrameKeepsPosition]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testReplaceFrameKeepsPosition]' passed (0.238 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testRestoreTrashAfterSeparateRemovals]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testRestoreTrashAfterSeparateRemovals]' passed (0.229 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testRestoreTrashKeepsCaptureOrder]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testRestoreTrashKeepsCaptureOrder]' passed (0.234 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testRestoreTrashKeepsOwnOrder]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testRestoreTrashKeepsOwnOrder]' passed (0.224 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testTemporaryCleanupRemovesOnlyOldOwnFiles]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testTemporaryCleanupRemovesOnlyOldOwnFiles]' passed (0.211 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testTrashedFrameGetsFreshTimestamp]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testTrashedFrameGetsFreshTimestamp]' passed (0.224 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testTruncatedManifestIsRecoveredFromImages]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testTruncatedManifestIsRecoveredFromImages]' passed (0.200 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testUndoKeepsLaterTitle]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testUndoKeepsLaterTitle]' passed (0.229 seconds).
+Test Case '-[FrameFoldTests.ProjectStoreTests testUnreadableManifestIsKept]' started.
+Test Case '-[FrameFoldTests.ProjectStoreTests testUnreadableManifestIsKept]' passed (0.232 seconds).
+	 Executed 24 tests, with 0 failures (0 unexpected) in 5.364 (5.377) seconds
+Test Case '-[FrameFoldTests.SiriIntentsTests testCaptureCommandsRefuseWithoutRunningCapture]' started.
+Test Case '-[FrameFoldTests.SiriIntentsTests testCaptureCommandsRefuseWithoutRunningCapture]' passed (0.533 seconds).
+Test Case '-[FrameFoldTests.SiriIntentsTests testExportRefusesAnEmptyWork]' started.
+Test Case '-[FrameFoldTests.SiriIntentsTests testExportRefusesAnEmptyWork]' passed (0.332 seconds).
+Test Case '-[FrameFoldTests.SiriIntentsTests testStartCaptureContinuesTheNamedWork]' started.
+Test Case '-[FrameFoldTests.SiriIntentsTests testStartCaptureContinuesTheNamedWork]' passed (0.525 seconds).
+Test Case '-[FrameFoldTests.SiriIntentsTests testStartCaptureWithoutWorkCreatesOneAndHandsItToTheCamera]' started.
+Test Case '-[FrameFoldTests.SiriIntentsTests testStartCaptureWithoutWorkCreatesOneAndHandsItToTheCamera]' passed (0.124 seconds).
+Test Case '-[FrameFoldTests.SiriIntentsTests testWorkQueryFindsWorksByName]' started.
+Test Case '-[FrameFoldTests.SiriIntentsTests testWorkQueryFindsWorksByName]' passed (0.319 seconds).
+	 Executed 5 tests, with 0 failures (0 unexpected) in 1.833 (1.836) seconds
+Test Case '-[FrameFoldTests.SoundLibraryTests testEveryEffectIsAudibleAndNormalized]' started.
+Test Case '-[FrameFoldTests.SoundLibraryTests testEveryEffectIsAudibleAndNormalized]' passed (0.345 seconds).
+Test Case '-[FrameFoldTests.SoundLibraryTests testFileIsReadable]' started.
+Test Case '-[FrameFoldTests.SoundLibraryTests testFileIsReadable]' passed (0.124 seconds).
+Test Case '-[FrameFoldTests.SoundLibraryTests testMusicFileIsReadable]' started.
+Test Case '-[FrameFoldTests.SoundLibraryTests testMusicFileIsReadable]' passed (0.378 seconds).
+Test Case '-[FrameFoldTests.SoundLibraryTests testMusicHasRequestedLengthAndLevel]' started.
+Test Case '-[FrameFoldTests.SoundLibraryTests testMusicHasRequestedLengthAndLevel]' passed (2.460 seconds).
+Test Case '-[FrameFoldTests.SoundLibraryTests testRenderIsDeterministic]' started.
+Test Case '-[FrameFoldTests.SoundLibraryTests testRenderIsDeterministic]' passed (0.155 seconds).
+Test Case '-[FrameFoldTests.SoundLibraryTests testVoiceEffectsKeepLengthAndSound]' started.
+Test Case '-[FrameFoldTests.SoundLibraryTests testVoiceEffectsKeepLengthAndSound]' passed (0.427 seconds).
+	 Executed 6 tests, with 0 failures (0 unexpected) in 3.887 (3.891) seconds
+Test Case '-[FrameFoldTests.StudioTests testAverageOfFrames]' started.
+Test Case '-[FrameFoldTests.StudioTests testAverageOfFrames]' passed (0.012 seconds).
+Test Case '-[FrameFoldTests.StudioTests testCommitWithOriginalDataDeliversThoseBytes]' started.
+Test Case '-[FrameFoldTests.StudioTests testCommitWithOriginalDataDeliversThoseBytes]' passed (0.015 seconds).
+Test Case '-[FrameFoldTests.StudioTests testImageSequenceWritesNumberedFiles]' started.
+Test Case '-[FrameFoldTests.StudioTests testImageSequenceWritesNumberedFiles]' passed (0.034 seconds).
+Test Case '-[FrameFoldTests.StudioTests testIntervalLimits]' started.
+Test Case '-[FrameFoldTests.StudioTests testIntervalLimits]' passed (0.004 seconds).
+Test Case '-[FrameFoldTests.StudioTests testLoupeRectZoomsAndStaysInside]' started.
+Test Case '-[FrameFoldTests.StudioTests testLoupeRectZoomsAndStaysInside]' passed (0.004 seconds).
+Test Case '-[FrameFoldTests.StudioTests testMaskRectIsCentredAndKeepsRatio]' started.
+Test Case '-[FrameFoldTests.StudioTests testMaskRectIsCentredAndKeepsRatio]' passed (0.115 seconds).
+Test Case '-[FrameFoldTests.StudioTests testNotesAreStoredPerFrameNumber]' started.
+Test Case '-[FrameFoldTests.StudioTests testNotesAreStoredPerFrameNumber]' passed (0.015 seconds).
+Test Case '-[FrameFoldTests.StudioTests testPlaybackFollowsTheClock]' started.
+Test Case '-[FrameFoldTests.StudioTests testPlaybackFollowsTheClock]' passed (0.003 seconds).
+Test Case '-[FrameFoldTests.StudioTests testPlaybackRangeRespectsLoopMarks]' started.
+Test Case '-[FrameFoldTests.StudioTests testPlaybackRangeRespectsLoopMarks]' passed (0.002 seconds).
+Test Case '-[FrameFoldTests.StudioTests testProResExportIsQuickTime]' started.
+Test Case '-[FrameFoldTests.StudioTests testProResExportIsQuickTime]' passed (0.105 seconds).
+Test Case '-[FrameFoldTests.StudioTests testSettingsSurviveMissingKeys]' started.
+Test Case '-[FrameFoldTests.StudioTests testSettingsSurviveMissingKeys]' passed (0.003 seconds).
+Test Case '-[FrameFoldTests.StudioTests testShortPlayTakesLastFrames]' started.
+Test Case '-[FrameFoldTests.StudioTests testShortPlayTakesLastFrames]' passed (0.107 seconds).
+Test Case '-[FrameFoldTests.StudioTests testShutterLabel]' started.
+Test Case '-[FrameFoldTests.StudioTests testShutterLabel]' passed (0.004 seconds).
+Test Case '-[FrameFoldTests.StudioTests testStepEndsAtLiveAndStopsAtFirst]' started.
+Test Case '-[FrameFoldTests.StudioTests testStepEndsAtLiveAndStopsAtFirst]' passed (0.003 seconds).
+Test Case '-[FrameFoldTests.StudioTests testWatchFolderKeepsJPEGPixelsDropsGPSAndConvertsOthers]' started.
+Test Case '-[FrameFoldTests.StudioTests testWatchFolderKeepsJPEGPixelsDropsGPSAndConvertsOthers]' passed (0.032 seconds).
+Test Case '-[FrameFoldTests.StudioTests testWatchFolderListsImagesInCameraOrder]' started.
+Test Case '-[FrameFoldTests.StudioTests testWatchFolderListsImagesInCameraOrder]' passed (0.011 seconds).
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.469 (0.480) seconds
+Test Case '-[FrameFoldTests.TetherTests testTakePictureExistsAtRuntimeOnMac]' started.
+Test Case '-[FrameFoldTests.TetherTests testTakePictureExistsAtRuntimeOnMac]' passed (0.003 seconds).
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.003 (0.005) seconds
+Test Case '-[FrameFoldTests.UndoTests testUndoRedoOfRemoveMoveAndOverlay]' started.
+Test Case '-[FrameFoldTests.UndoTests testUndoRedoOfRemoveMoveAndOverlay]' passed (0.033 seconds).
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.033 (0.035) seconds
+Test Case '-[FrameFoldTests.WorkPackageTests testFilenameIsSafe]' started.
+Test Case '-[FrameFoldTests.WorkPackageTests testFilenameIsSafe]' passed (0.110 seconds).
+Test Case '-[FrameFoldTests.WorkPackageTests testImportClampsNumbersAndDropsBadMedia]' started.
+Test Case '-[FrameFoldTests.WorkPackageTests testImportClampsNumbersAndDropsBadMedia]' passed (0.229 seconds).
+Test Case '-[FrameFoldTests.WorkPackageTests testManifestCannotReferenceOutsideFiles]' started.
+Test Case '-[FrameFoldTests.WorkPackageTests testManifestCannotReferenceOutsideFiles]' passed (0.235 seconds).
+Test Case '-[FrameFoldTests.WorkPackageTests testPackageRejectsDuplicatesAndTrashName]' started.
+Test Case '-[FrameFoldTests.WorkPackageTests testPackageRejectsDuplicatesAndTrashName]' passed (0.216 seconds).
+Test Case '-[FrameFoldTests.WorkPackageTests testRejectsForeignAndTruncatedFiles]' started.
+Test Case '-[FrameFoldTests.WorkPackageTests testRejectsForeignAndTruncatedFiles]' passed (0.224 seconds).
+Test Case '-[FrameFoldTests.WorkPackageTests testRejectsPathTraversal]' started.
+Test Case '-[FrameFoldTests.WorkPackageTests testRejectsPathTraversal]' passed (0.209 seconds).
+Test Case '-[FrameFoldTests.WorkPackageTests testRoundTripCreatesIndependentCopyWithoutTrash]' started.
+Test Case '-[FrameFoldTests.WorkPackageTests testRoundTripCreatesIndependentCopyWithoutTrash]' passed (0.245 seconds).
+Test Case '-[FrameFoldTests.WorkPackageTests testSafeNames]' started.
+Test Case '-[FrameFoldTests.WorkPackageTests testSafeNames]' passed (0.182 seconds).
+Test Case '-[FrameFoldTests.WorkPackageTests testUndoRestoresRemovedTrackFile]' started.
+Test Case '-[FrameFoldTests.WorkPackageTests testUndoRestoresRemovedTrackFile]' passed (0.227 seconds).
+	 Executed 9 tests, with 0 failures (0 unexpected) in 1.876 (1.881) seconds
+	 Executed 192 tests, with 14 tests skipped and 0 failures (0 unexpected) in 553.336 (553.481) seconds
+	 Executed 192 tests, with 14 tests skipped and 0 failures (0 unexpected) in 553.336 (553.483) seconds
+** TEST SUCCEEDED **
