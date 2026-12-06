@@ -45,7 +45,7 @@ TEXT = {
 
 # Schnittliste: (Ereignis, Versatz s, Länge s, Textnummer) – wie die
 # gerahmte Fassung, aber ohne Schlussbild.
-CUTS = [("camera", 1.5, 6.0, 0),
+CUTS = [("camera", 9.0, 6.0, 0),
         ("loop-large", -0.3, 4.0, 1),
         ("finish", -5.0, 5.0, 1),
         ("result", 3.0, 3.0, 2),            # nur solange der fertige Film läuft
