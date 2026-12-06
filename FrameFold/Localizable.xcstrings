@@ -79782,6 +79782,506 @@
           }
         }
       }
+    },
+    "Schlusskarte anhängen?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add an end card?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter un carton de fin ?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Añadir una tarjeta final?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungere un cartello finale?"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eindkaart toevoegen?"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エンドカードを付けますか？"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar um cartão final?"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Přidat závěrečnou kartu?"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dodać planszę końcową?"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Додати фінальну заставку?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Добавить финальную заставку?"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapanış kartı eklensin mi?"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "엔딩 카드를 넣을까요?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要加上片尾卡吗？"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilføj et slutkort?"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lägga till ett slutkort?"
+          }
+        }
+      }
+    },
+    "Mit Schlusskarte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With end card"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avec carton de fin"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con tarjeta final"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con cartello finale"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Met eindkaart"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "付ける"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Com cartão final"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se závěrečnou kartou"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Z planszą końcową"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Із заставкою"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "С заставкой"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapanış kartıyla"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "엔딩 카드 넣기"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加上片尾卡"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Med slutkort"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Med slutkort"
+          }
+        }
+      }
+    },
+    "Ohne Schlusskarte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Without end card"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sans carton de fin"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin tarjeta final"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senza cartello finale"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zonder eindkaart"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "付けない"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem cartão final"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez závěrečné karty"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bez planszy końcowej"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Без заставки"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Без заставки"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapanış kartı olmadan"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "엔딩 카드 없이"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不加片尾卡"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uden slutkort"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utan slutkort"
+          }
+        }
+      }
+    },
+    "FrameFold ist kostenlos und ohne Werbung. Eine kurze Karte „Gemacht mit FrameFold“ am Ende deines Films hilft anderen, die App zu finden. Du kannst sie jederzeit in der Werkansicht ausschalten.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold is free and has no ads. A short card saying “Made with FrameFold” at the end of your film helps others find the app. You can turn it off at any time in the work view."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold est gratuit et sans publicité. Un court carton « Réalisé avec FrameFold » à la fin de ton film aide d’autres personnes à trouver l’app. Tu peux le désactiver à tout moment dans la vue de l’œuvre."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold es gratis y no tiene anuncios. Una tarjeta breve «Hecho con FrameFold» al final de tu película ayuda a otras personas a encontrar la app. Puedes desactivarla cuando quieras en la vista de la obra."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold è gratuito e senza pubblicità. Un breve cartello «Creato con FrameFold» alla fine del tuo film aiuta altre persone a trovare l’app. Puoi disattivarlo in qualsiasi momento nella vista dell’opera."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold is gratis en zonder reclame. Een korte kaart ‘Gemaakt met FrameFold’ aan het einde van je film helpt anderen de app te vinden. Je kunt hem altijd uitzetten in de werkweergave."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold は無料で、広告もありません。作品の最後に「FrameFold で作成」という短いカードを入れると、ほかの人がこのアプリを見つけやすくなります。作品画面でいつでもオフにできます。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O FrameFold é gratuito e não tem anúncios. Um cartão curto “Feito com FrameFold” no fim do seu filme ajuda outras pessoas a encontrar o app. Você pode desativá-lo quando quiser na tela da obra."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold je zdarma a bez reklam. Krátká karta „Vytvořeno ve FrameFoldu“ na konci tvého filmu pomůže ostatním aplikaci najít. Kdykoli ji můžeš vypnout v zobrazení díla."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold jest darmowy i bez reklam. Krótka plansza „Zrobione w FrameFold” na końcu twojego filmu pomaga innym znaleźć aplikację. W każdej chwili możesz ją wyłączyć w widoku pracy."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold безкоштовний і без реклами. Коротка заставка «Зроблено у FrameFold» наприкінці твого фільму допомагає іншим знайти застосунок. Її можна будь-коли вимкнути в перегляді роботи."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold бесплатный и без рекламы. Короткая заставка «Сделано в FrameFold» в конце твоего фильма помогает другим найти приложение. Её можно в любой момент отключить в просмотре работы."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold ücretsiz ve reklamsızdır. Filminin sonundaki kısa “FrameFold ile yapıldı” kartı, başkalarının uygulamayı bulmasına yardımcı olur. İstediğin zaman eser görünümünden kapatabilirsin."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold는 무료이고 광고가 없어요. 영상 끝에 ‘FrameFold로 만들었어요’라는 짧은 카드를 넣으면 다른 사람들이 이 앱을 찾는 데 도움이 돼요. 작품 화면에서 언제든지 끌 수 있어요."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold 免费且没有广告。在影片结尾加一张简短的“用 FrameFold 制作”卡片，可以帮助其他人找到这个 App。你随时可以在作品页面关闭它。"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold er gratis og uden reklamer. Et kort slutkort med “Lavet med FrameFold” i slutningen af din film hjælper andre med at finde appen. Du kan altid slå det fra i værkvisningen."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FrameFold är gratis och utan reklam. Ett kort slutkort med ”Gjord med FrameFold” i slutet av din film hjälper andra att hitta appen. Du kan när som helst stänga av det i verkvyn."
+          }
+        }
+      }
+    },
+    "Dieses Werk öffnest du mit FrameFold, der kostenlosen Stop-Motion-Kamera für iPhone, iPad und Mac: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open this work with FrameFold, the free stop-motion camera for iPhone, iPad and Mac: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvre cette œuvre avec FrameFold, la caméra stop motion gratuite pour iPhone, iPad et Mac : %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre esta obra con FrameFold, la cámara de stop motion gratuita para iPhone, iPad y Mac: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri quest’opera con FrameFold, la fotocamera stop motion gratuita per iPhone, iPad e Mac: %@"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open dit werk met FrameFold, de gratis stop-motioncamera voor iPhone, iPad en Mac: %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この作品は FrameFold で開けます。iPhone、iPad、Mac 用の無料コマ撮りカメラです：%@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra esta obra com o FrameFold, a câmera de stop motion gratuita para iPhone, iPad e Mac: %@"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toto dílo otevřeš ve FrameFoldu, bezplatné stop-motion kameře pro iPhone, iPad a Mac: %@"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tę pracę otworzysz w FrameFold, darmowej kamerze poklatkowej na iPhone’a, iPada i Maca: %@"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Цю роботу можна відкрити у FrameFold, безкоштовній стоп-моушн камері для iPhone, iPad і Mac: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Эту работу можно открыть в FrameFold, бесплатной стоп-моушн камере для iPhone, iPad и Mac: %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu eseri FrameFold ile açabilirsin; iPhone, iPad ve Mac için ücretsiz stop motion kamerası: %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 작품은 FrameFold로 열 수 있어요. iPhone, iPad, Mac용 무료 스톱모션 카메라예요: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这个作品可以用 FrameFold 打开，它是适用于 iPhone、iPad 和 Mac 的免费定格动画相机：%@"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Åbn dette værk med FrameFold, det gratis stop-motion-kamera til iPhone, iPad og Mac: %@"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öppna det här verket med FrameFold, den kostnadsfria stop motion-kameran för iPhone, iPad och Mac: %@"
+          }
+        }
+      }
     }
   },
   "version": "1.3"

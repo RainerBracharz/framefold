@@ -182,7 +182,7 @@ struct ProjectsView: View {
                 ExhibitionSheet()
             }
             .sheet(item: $workShare) { item in
-                ActivityView(items: [item.url])
+                ActivityView(items: [item.url, WorkInvite()])
             }
             .fileImporter(isPresented: $showWorkImporter, allowedContentTypes: [.frameFoldWork]) { result in
                 guard case .success(let url) = result else { return }
@@ -306,6 +306,9 @@ struct ProjectDetailView: View {
     /// Kurze Schlusskarte „Gemacht mit FrameFold“ am Filmende. Aus, bis jemand sie in der
     /// Werkansicht einschaltet: der Store verspricht Filme ohne Wasserzeichen.
     @AppStorage("brandCard") private var brandCard = false
+    /// Einmal vor dem ersten Export fragen, ob die Schlusskarte dazu soll.
+    @AppStorage("askedBrandCard") private var askedBrandCard = false
+    @State private var showBrandQuestion = false
     @State private var sequenceFolder: ShareItem?
     @State private var isExportingSequence = false
     @AppStorage("appMode") private var modeRaw: Int = AppMode.basic.rawValue
@@ -508,6 +511,20 @@ struct ProjectDetailView: View {
                 dismiss()
             }
             Button("Abbrechen", role: .cancel) { }
+        }
+        .alert("Schlusskarte anhängen?", isPresented: $showBrandQuestion) {
+            Button("Mit Schlusskarte") {
+                askedBrandCard = true
+                brandCard = true
+                export()
+            }
+            .keyboardShortcut(.defaultAction)
+            Button("Ohne Schlusskarte") {
+                askedBrandCard = true
+                export()
+            }
+        } message: {
+            Text("FrameFold ist kostenlos und ohne Werbung. Eine kurze Karte „Gemacht mit FrameFold“ am Ende deines Films hilft anderen, die App zu finden. Du kannst sie jederzeit in der Werkansicht ausschalten.")
         }
         .sheet(item: $shareItem) { item in
             ActivityView(items: [item.url])
@@ -1051,7 +1068,9 @@ struct ProjectDetailView: View {
                 // Frames, verfällt das Video ohnehin und der Export-Knopf
                 // kehrt von selbst zurück.
             } else {
-                Button("Stop-Motion exportieren") { export() }
+                Button("Stop-Motion exportieren") {
+                    if askedBrandCard || brandCard { export() } else { showBrandQuestion = true }
+                }
                     .buttonStyle(InkButtonStyle())
                     .disabled(currentProject.frameCount == 0)
             }
@@ -1746,6 +1765,21 @@ struct GIFShareButton: View {
 struct ShareItem: Identifiable {
     let id = UUID()
     let url: URL
+}
+
+/// Begleittext zu einer Werk-Datei: Wer sie per Mail oder Nachricht bekommt und FrameFold
+/// nicht hat, erfährt, womit sie sich öffnen lässt. Nur dort – AirDrop und „Dateien“
+/// sollen die Datei allein tragen, ohne zweite Textdatei.
+final class WorkInvite: NSObject, UIActivityItemSource {
+    static let storeLink = "https://apps.apple.com/app/id6801045603"
+
+    func activityViewControllerPlaceholderItem(_ controller: UIActivityViewController) -> Any { "" }
+
+    func activityViewController(_ controller: UIActivityViewController,
+                                itemForActivityType activityType: UIActivity.ActivityType?) -> Any? {
+        guard activityType == .mail || activityType == .message else { return nil }
+        return String(localized: "Dieses Werk öffnest du mit FrameFold, der kostenlosen Stop-Motion-Kamera für iPhone, iPad und Mac: \(Self.storeLink)")
+    }
 }
 
 struct ActivityView: UIViewControllerRepresentable {
