@@ -72,6 +72,8 @@ final class FrameFoldUITests: XCTestCase {
         // App-Vorschau: Simulator-Kamera spielt die vorbereitete Faltung ab
         if let frames = env["FF_SIM_FRAMES"], !frames.isEmpty {
             app.launchEnvironment["FF_SIM_FRAMES"] = frames
+            // Ohne den Begleiter „Dein erster Film“: Die Vorschau zeigt den Sucher allein
+            app.launchArguments += ["-finishedFilms", "1"]
         }
         // Direkt in den Sucher (Neu-aufnehmen-Test)
         if env["FF_AUTOSTART"] == "1" { app.launchEnvironment["FF_AUTOSTART"] = "1" }
@@ -408,7 +410,7 @@ final class FrameFoldUITests: XCTestCase {
         guard ProcessInfo.processInfo.environment["FF_SIM_FRAMES"] != nil else {
             throw XCTSkip("Nur für die App-Vorschau (FF_SIM_FRAMES fehlt)")
         }
-        let name = ["de": "Faltung", "fr": "Pliage"][lang] ?? "Fold"
+        let name = ["de": "Steinlauf", "fr": "Marche brique"][lang] ?? "Brick walk"
         mark("launch")
         tap(["Next", "Weiter", "Suivant"])
         usleep(400_000)
@@ -450,8 +452,12 @@ final class FrameFoldUITests: XCTestCase {
         let doneButton = app.buttons.matching(NSPredicate(
             format: "label ==[c] 'Done' OR label ==[c] 'Fertig' OR label ==[c] 'Terminé'")).firstMatch
         _ = doneButton.waitForExistence(timeout: 30)
+        // „Fertig“ steht schon während der Montage da. Der Film läuft erst, wenn „Teilen“ erscheint.
+        let shareButton = app.buttons.matching(NSPredicate(
+            format: "label ==[c] 'Share' OR label ==[c] 'Teilen' OR label ==[c] 'Partager'")).firstMatch
+        _ = shareButton.waitForExistence(timeout: 30)
         mark("result")
-        sleep(5)
+        sleep(7)
         tap(["Done", "Fertig", "Terminé"], timeout: 10)
         sleep(1)
         tap(["Works", "Werke", "Œuvres"])

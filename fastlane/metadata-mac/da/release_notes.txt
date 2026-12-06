@@ -1,2 +1,2 @@
-Din første film: ved første start guider FrameFold dig gennem seks billeder til en kort film. Stil noget i billedet, flyt det lidt, hænderne væk, færdig.
-Nyt i hjælpen: »Rapportér et problem eller send en idé« åbner en mail med version og enhed.
+Før din første eksport spørger FrameFold én gang, om der skal et kort slutkort med “Lavet med FrameFold” på. Du bestemmer, og du kan altid ændre det.
+Når du sender et værk som fil via mail eller besked, følger linket til appen med.

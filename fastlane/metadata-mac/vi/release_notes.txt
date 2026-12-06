@@ -1,0 +1,2 @@
+Trước lần xuất phim đầu tiên, FrameFold hỏi một lần xem bạn có muốn thêm thẻ kết ngắn “Made with FrameFold” không. Bạn quyết định và có thể đổi bất cứ lúc nào.
+Khi bạn gửi tác phẩm dưới dạng tệp qua email hoặc tin nhắn, liên kết tới ứng dụng sẽ được gửi kèm.

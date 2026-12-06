@@ -1,0 +1,2 @@
+Înainte de primul export, FrameFold întreabă o singură dată dacă vrei un scurt cadru final „Made with FrameFold”. Tu decizi și poți schimba oricând.
+Când trimiți o lucrare ca fișier prin e-mail sau mesaj, linkul către aplicație pleacă împreună cu ea.

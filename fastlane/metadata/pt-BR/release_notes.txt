@@ -1,2 +1,2 @@
-Seu primeiro filme: na primeira abertura, o FrameFold guia você em seis quadros até um filme curto. Coloque algo na imagem, mova um pouco, tire as mãos, pronto.
-Novidade na ajuda: “Relatar um problema ou enviar uma ideia” abre um e-mail com a versão e o aparelho.
+Antes da sua primeira exportação, o FrameFold pergunta uma vez se você quer adicionar um cartão final curto “Feito com FrameFold”. Você decide e pode mudar quando quiser.
+Ao enviar uma obra como arquivo por e-mail ou mensagem, o link do app vai junto.

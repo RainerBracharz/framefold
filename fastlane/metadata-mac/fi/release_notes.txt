@@ -1,0 +1,2 @@
+Ennen ensimmäistä vientiä FrameFold kysyy kerran, lisätäänkö loppuun lyhyt ”Made with FrameFold” -kortti. Sinä päätät, ja voit muuttaa valintaa milloin tahansa.
+Kun lähetät teoksen tiedostona sähköpostilla tai viestillä, linkki sovellukseen lähtee mukana.

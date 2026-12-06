@@ -1,0 +1,2 @@
+Az első exportálás előtt a FrameFold egyszer megkérdezi, kerüljön-e a film végére egy rövid „Made with FrameFold” zárókártya. Te döntesz, és bármikor megváltoztathatod.
+Ha egy művet fájlként küldesz e-mailben vagy üzenetben, az app linkje is megy vele.

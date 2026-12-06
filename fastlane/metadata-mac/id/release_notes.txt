@@ -1,0 +1,2 @@
+Sebelum ekspor pertamamu, FrameFold bertanya satu kali apakah ingin menambahkan kartu penutup singkat “Made with FrameFold”. Kamu yang memutuskan, dan bisa mengubahnya kapan saja.
+Saat kamu mengirim karya sebagai file lewat email atau pesan, tautan ke aplikasi ikut terkirim.

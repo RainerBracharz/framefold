@@ -1,2 +1,2 @@
-Your first film: on first launch, FrameFold guides you through six frames to a short film. Put something in the picture, move it a little, hands out, done.
-New in Help: “Report a problem or send an idea” opens an email with your version and device.
+Before your first export, FrameFold asks once whether to add a short end card saying “Made with FrameFold”. You decide, and you can change it at any time.
+When you send a work as a file by mail or message, the link to the app goes along with it.

@@ -48,7 +48,7 @@ TEXT = {
 CUTS = [("camera", 1.5, 6.0, 0),
         ("loop-large", -0.3, 4.0, 1),
         ("finish", -5.0, 5.0, 1),
-        ("result", 4.9, 1.9, 2),            # nur solange der fertige Film läuft
+        ("result", 3.0, 3.0, 2),            # nur solange der fertige Film läuft
         ("detail", 0.6, 4.2, 3)]                 # Kontaktbogen; kein Teilen-Fenster des Systems
 
 

@@ -1,2 +1,2 @@
-Twój pierwszy film: przy pierwszym uruchomieniu FrameFold prowadzi cię przez sześć klatek do krótkiego filmu. Postaw coś w kadrze, przesuń odrobinę, zabierz ręce, gotowe.
-Nowość w pomocy: „Zgłoś problem lub wyślij pomysł” otwiera e-mail z wersją i urządzeniem.
+Przed pierwszym eksportem FrameFold pyta raz, czy dodać krótką planszę końcową „Zrobione w FrameFold”. Decydujesz ty i w każdej chwili możesz to zmienić.
+Gdy wysyłasz pracę jako plik mailem lub w wiadomości, link do aplikacji jest dołączany.
