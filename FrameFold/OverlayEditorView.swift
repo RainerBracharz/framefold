@@ -102,6 +102,8 @@ struct OverlayEditorView: View {
                 .gesture(DragGesture(minimumDistance: 0)
                     .onChanged { value in dragChanged(value, rect: rect) }
                     .onEnded { value in dragEnded(value, rect: rect) })
+                // Verschieben: Hand; Zeichnen und Platzieren: Fadenkreuz
+                .macCursor(tool == .select ? .openHand : .crosshair, enabled: tool != .image)
             }
             .background(Color.black)
             inspector

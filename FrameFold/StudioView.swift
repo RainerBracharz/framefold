@@ -372,6 +372,7 @@ struct StudioView: View {
                     controller.focus(atDevicePoint: CGPoint(x: settings.loupeX, y: settings.loupeY))
                 }
             }, including: settings.loupe ? .all : .subviews)
+            .macCursor(.crosshair, enabled: settings.loupe && showsLive)
             .position(x: geo.size.width / 2, y: geo.size.height / 2)
         }
         .background(Color(white: 0.08))
@@ -727,6 +728,7 @@ struct StudioView: View {
             Button { loopOut = index } label: { Label("Als Schleifenende", systemImage: "chevron.right.to.line") }
             Button(role: .destructive) { delete(index) } label: { Label("Bild entfernen", systemImage: "trash") }
         }
+        .macCursor(.openHand)
         .draggable(url.lastPathComponent) {
             FrameThumbnail(url: url).frame(width: 80, height: 45)
         }

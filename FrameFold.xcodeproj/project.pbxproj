@@ -42,6 +42,7 @@
 		181BB47A40DDC1C5392E0DE1 /* ArtNet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C796AF5D4B8B45B3F064314 /* ArtNet.swift */; };
 		B5D9187BC7A510BB471452A4 /* TetherCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0AFD836334A15D79B7EC5B2 /* TetherCamera.swift */; };
 		1FB1C66CF6AE801F7114AAA9 /* CameraMoveEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E61D7FD31DD14C4FD178DFF /* CameraMoveEditor.swift */; };
+		5C0A5C0A5C0A5C0A5C0A0002 /* MacCursor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C0A5C0A5C0A5C0A5C0A0001 /* MacCursor.swift */; };
 		51A1C0DE51A1C0DE51A1C002 /* SiriIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51A1C0DE51A1C0DE51A1C001 /* SiriIntents.swift */; };
 		51A1C0DE51A1C0DE51A1C004 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 51A1C0DE51A1C0DE51A1C003 /* AppShortcuts.xcstrings */; };
 		320918D380AA48FFFE331C8D /* CameraMove.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFAC36CEF7EF184D8D1873D2 /* CameraMove.swift */; };
@@ -150,6 +151,7 @@
 		1C796AF5D4B8B45B3F064314 /* ArtNet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtNet.swift; sourceTree = "<group>"; };
 		A0AFD836334A15D79B7EC5B2 /* TetherCamera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TetherCamera.swift; sourceTree = "<group>"; };
 		1E61D7FD31DD14C4FD178DFF /* CameraMoveEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraMoveEditor.swift; sourceTree = "<group>"; };
+		5C0A5C0A5C0A5C0A5C0A0001 /* MacCursor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacCursor.swift; sourceTree = "<group>"; };
 		51A1C0DE51A1C0DE51A1C001 /* SiriIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriIntents.swift; sourceTree = "<group>"; };
 		51A1C0DE51A1C0DE51A1C003 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
 		CFAC36CEF7EF184D8D1873D2 /* CameraMove.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraMove.swift; sourceTree = "<group>"; };
@@ -279,6 +281,7 @@
 				1C796AF5D4B8B45B3F064314 /* ArtNet.swift */,
 				A0AFD836334A15D79B7EC5B2 /* TetherCamera.swift */,
 				1E61D7FD31DD14C4FD178DFF /* CameraMoveEditor.swift */,
+				5C0A5C0A5C0A5C0A5C0A0001 /* MacCursor.swift */,
 				51A1C0DE51A1C0DE51A1C001 /* SiriIntents.swift */,
 				51A1C0DE51A1C0DE51A1C003 /* AppShortcuts.xcstrings */,
 				CFAC36CEF7EF184D8D1873D2 /* CameraMove.swift */,
@@ -535,6 +538,7 @@
 				181BB47A40DDC1C5392E0DE1 /* ArtNet.swift in Sources */,
 				B5D9187BC7A510BB471452A4 /* TetherCamera.swift in Sources */,
 				1FB1C66CF6AE801F7114AAA9 /* CameraMoveEditor.swift in Sources */,
+				5C0A5C0A5C0A5C0A5C0A0002 /* MacCursor.swift in Sources */,
 				51A1C0DE51A1C0DE51A1C002 /* SiriIntents.swift in Sources */,
 				320918D380AA48FFFE331C8D /* CameraMove.swift in Sources */,
 				34E1DD2C18DC913C65DABB1E /* MusicLibrary.swift in Sources */,

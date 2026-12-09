@@ -416,6 +416,7 @@ struct ProjectDetailView: View {
                             }
                         }
                         // Umordnen per Ziehen: Bild auf eine andere Zelle legen
+                        .macCursor(.openHand)
                         .draggable(url.lastPathComponent) {
                             FrameThumbnail(url: url).frame(width: 80, height: 80)
                         }
@@ -1621,6 +1622,8 @@ struct LoopingVideoPreview: View {
                     }
                     .onEnded { _ in isScrubbing = false }
             )
+            // Seitlich ziehen blättert: Doppelpfeil
+            .macCursor(.resizeLeftRight)
         }
         .aspectRatio(aspect, contentMode: .fit)
         // Über die Breite begrenzt: So schrumpft auch der Rahmen mit, statt

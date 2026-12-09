@@ -165,6 +165,8 @@ private struct FramingPicker: View {
                     moved.y = min(max(0, value.location.y / size.height), 1)
                     framing = moved
                 })
+                // Klick oder Ziehen setzt die Bildmitte: Fadenkreuz
+                .macCursor(.crosshair)
             }
             .aspectRatio(aspect, contentMode: .fit)
             HStack {
