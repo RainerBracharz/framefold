@@ -219,6 +219,18 @@ struct OnboardingView: View {
     }
 }
 
+/// Am Mac: dunkles Schema nur für den Kamera-Inhalt, nicht fürs Fenster.
+private struct MacDarkroom: ViewModifier {
+    let active: Bool
+    func body(content: Content) -> some View {
+        if Platform.isMac && active {
+            content.environment(\.colorScheme, .dark)
+        } else {
+            content
+        }
+    }
+}
+
 @main
 struct FrameFoldApp: App {
     @StateObject private var projectStore: ProjectStore
@@ -302,6 +314,7 @@ struct FrameFoldApp: App {
                     .tabItem { Label("Video", image: "tab-video") }
                     .tag(0)
                 LiveCaptureView()
+                    .modifier(MacDarkroom(active: didOnboard))
                     .tabItem { Label("Kamera", image: "tab-kamera") }
                     .tag(1)
                 ProjectsView()
@@ -378,6 +391,15 @@ struct FrameFoldApp: App {
                 }
                 #endif
             }
+            #if targetEnvironment(macCatalyst)
+            // Das Fenster bleibt am Mac hell (siehe unten); über der dunklen
+            // Kamera stünde der Fenstertitel dunkel auf dunkel. Dort ausblenden.
+            .onChange(of: selectedTab, initial: true) { _, tab in
+                for case let scene as UIWindowScene in UIApplication.shared.connectedScenes {
+                    scene.titlebar?.titleVisibility = (tab == 1 && didOnboard) ? .hidden : .visible
+                }
+            }
+            #endif
             // Die Tab-Leiste steht IMMER auf Papier – die schwebende Leiste
             // passt sich sonst dem Inhalt an (dunkel in der Dunkelkammer,
             // hell überm Kamerabild), und keine einzelne Akzentfarbe bleibt
@@ -390,7 +412,11 @@ struct FrameFoldApp: App {
             // Dort brauchen Uhrzeit und Akku in der Statusleiste helle Schrift,
             // sonst stehen sie dunkel auf dunkel. Sheets und Dialoge setzen
             // für sich wieder hell (siehe LiveCaptureView).
-            .preferredColorScheme(selectedTab == 1 && didOnboard ? .dark : .light)
+            // Am Mac bleibt das Fenster hell: Ein einmal dunkles Fenster behält
+            // seine dunkle Titelleiste auch nach dem Wechsel zu den Werken
+            // (weißer Titel auf Papier). Die Kamera bekommt ihr dunkles Schema
+            // dort nur für ihren Inhalt (siehe LiveCaptureView-Tab unten).
+            .preferredColorScheme(Platform.isMac ? .light : (selectedTab == 1 && didOnboard ? .dark : .light))
             .overlay {
                 if !didOnboard {
                     OnboardingView {

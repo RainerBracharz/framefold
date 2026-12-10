@@ -1,2 +1,5 @@
+Ton premier film : au premier lancement, FrameFold te guide en six images vers un petit film. Place un objet dans l’image, déplace-le un peu, retire tes mains, c’est fait.
+Nouveau dans l’aide : « Signaler un problème ou envoyer une idée » ouvre un e-mail avec la version et l’appareil.
 Avant ton premier export, FrameFold demande une fois s’il faut ajouter un court carton de fin « Réalisé avec FrameFold ». C’est toi qui décides, et tu peux changer d’avis à tout moment.
 Quand tu envoies une œuvre en fichier par e-mail ou par message, le lien vers l’app part avec.
+Le pointeur montre désormais ce qui est possible : une main sur les images à faire glisser, une croix pour dessiner et pour la loupe, une double flèche pour parcourir un film.

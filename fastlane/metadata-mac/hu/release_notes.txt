@@ -1,2 +1,5 @@
+Az első filmed: első indításkor a FrameFold hat képkockán át elvezet egy kis filmig. Tegyél valamit a képbe, mozdítsd egy kicsit, kezeket ki, kész.
+Új a Súgóban: a „Hiba bejelentése vagy ötlet küldése” e-mailt nyit a verzióval és az eszközzel.
 Az első exportálás előtt a FrameFold egyszer megkérdezi, kerüljön-e a film végére egy rövid „Made with FrameFold” zárókártya. Te döntesz, és bármikor megváltoztathatod.
 Ha egy művet fájlként küldesz e-mailben vagy üzenetben, az app linkje is megy vele.
+A mutató most megmutatja, mit tehetsz: kéz a húzható képkockák fölött, célkereszt rajzoláskor és a nagyítónál, kettős nyíl a film léptetésekor.

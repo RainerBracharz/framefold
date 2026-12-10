@@ -1,2 +1,5 @@
+Tu primera película: al abrir FrameFold por primera vez, te guía en seis imágenes hasta una película corta. Pon algo en la imagen, muévelo un poco, saca las manos y listo.
+Nuevo en la ayuda: «Informar de un problema o enviar una idea» abre un correo con la versión y el dispositivo.
 Antes de tu primera exportación, FrameFold pregunta una vez si quieres añadir una tarjeta final breve «Hecho con FrameFold». Tú decides, y puedes cambiarlo cuando quieras.
 Si envías una obra como archivo por correo o mensaje, el enlace a la app va incluido.
+El puntero ahora muestra lo que puedes hacer: una mano sobre las imágenes que puedes arrastrar, una cruz para dibujar y con la lupa, una doble flecha al recorrer una película.

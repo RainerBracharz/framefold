@@ -1,2 +1,5 @@
+İlk filmin: ilk açılışta FrameFold seni altı karede kısa bir filme götürür. Kadraja bir şey koy, biraz kaydır, ellerini çek, bitti.
+Yardımda yeni: “Sorun bildir veya fikir gönder” sürüm ve cihaz bilgisiyle bir e-posta açar.
 İlk dışa aktarmadan önce FrameFold, sona kısa bir “FrameFold ile yapıldı” kapanış kartı eklensin mi diye bir kez sorar. Karar senin, istediğin zaman değiştirebilirsin.
 Bir eseri dosya olarak e-posta ya da mesajla gönderdiğinde uygulamanın bağlantısı da birlikte gider.
+İşaretçi artık ne yapabileceğini gösteriyor: sürüklenebilir karelerin üzerinde bir el, çizerken ve büyüteçte bir artı imi, filmde gezinirken çift ok.

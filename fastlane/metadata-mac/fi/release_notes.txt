@@ -1,2 +1,5 @@
+Ensimmäinen elokuvasi: ensimmäisellä käynnistyskerralla FrameFold opastaa sinut kuuden kuvan kautta pieneen elokuvaan. Laita jotain kuvaan, siirrä sitä vähän, kädet pois, valmis.
+Uutta ohjeissa: ”Ilmoita ongelmasta tai lähetä idea” avaa sähköpostin, jossa on versio ja laite.
 Ennen ensimmäistä vientiä FrameFold kysyy kerran, lisätäänkö loppuun lyhyt ”Made with FrameFold” -kortti. Sinä päätät, ja voit muuttaa valintaa milloin tahansa.
 Kun lähetät teoksen tiedostona sähköpostilla tai viestillä, linkki sovellukseen lähtee mukana.
+Osoitin näyttää nyt, mitä voit tehdä: käsi raahattavien kuvien päällä, tähtäin piirtäessä ja suurennuslasissa, kaksoisnuoli elokuvaa selatessa.

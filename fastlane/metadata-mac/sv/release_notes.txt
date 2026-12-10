@@ -1,2 +1,5 @@
+Din första film: vid första starten guidar FrameFold dig genom sex bilder till en kort film. Ställ något i bilden, flytta det en bit, ta bort händerna, klart.
+Nytt i hjälpen: ”Rapportera ett problem eller skicka en idé” öppnar ett mejl med version och enhet.
 Före din första export frågar FrameFold en gång om ett kort slutkort med ”Gjord med FrameFold” ska läggas till. Du bestämmer, och du kan ändra det när som helst.
 När du skickar ett verk som fil via mejl eller meddelande följer länken till appen med.
+Pekaren visar nu vad du kan göra: en hand över bilder du kan dra, ett hårkors när du ritar och med luppen, en dubbelpil när du bläddrar i en film.
