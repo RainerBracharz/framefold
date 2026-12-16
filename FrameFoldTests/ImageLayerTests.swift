@@ -68,6 +68,47 @@ final class ImageLayerTests: XCTestCase {
         XCTAssertTrue(FileManager.default.fileExists(atPath: folder.appendingPathComponent("trash").appendingPathComponent(file.lastPathComponent).path))
     }
 
+    /// Retusche: Das leere Bild erscheint nur unter den Strichen, wandert mit
+    /// dem Werk-Paket mit und geht beim Entfernen in den Papierkorb.
+    func testRetouchShowsEmptyFrameUnderStrokes() async throws {
+        let store = ProjectStore(root: root, defaults: UserDefaults(suiteName: suite)!)
+        let project = store.createProject(name: "Retusche")
+        // Bild 1: leerer Tisch (rot), Bild 2: mit Halterung (blau)
+        for color in [UIColor.red, UIColor.blue] {
+            _ = store.appendFrame(jpegData: UIImage(data: png(color, size: CGSize(width: 100, height: 100)))!.jpegData(compressionQuality: 0.95)!,
+                                  to: store.projects[0])
+        }
+        let plate = try XCTUnwrap(store.makeRetouchPlate(fromFrame: 0, in: project.id))
+        // Senkrechter Strich durch die Mitte, 20 % der Bildhöhe breit
+        let stroke = OverlayStroke(points: [CGPoint(x: 0.5, y: 0.1), CGPoint(x: 0.5, y: 0.9)], width: 0.2, color: .amber)
+        let overlay = FrameOverlay(kind: .drawing, firstFrame: 1, lastFrame: 1, strokes: [stroke], plateFilename: plate)
+        store.upsertOverlay(overlay, in: project.id)
+        XCTAssertTrue(overlay.isRetouch)
+
+        let folder = store.folderURL(for: store.projects[0])
+        let base = try XCTUnwrap(UIImage(data: png(.blue, size: CGSize(width: 100, height: 100)))?.cgImage)
+        let drawn = try XCTUnwrap(OverlayRenderer.apply([overlay], frame: 1, to: base, folder: folder))
+        XCTAssertGreaterThan(try color(drawn, x: 50, y: 50).r, 220, "unter dem Strich: leeres Bild")
+        XCTAssertLessThan(try color(drawn, x: 10, y: 50).r, 30, "daneben: das Foto bleibt")
+        XCTAssertNil(OverlayRenderer.apply([overlay], frame: 0, to: base, folder: folder), "nur auf Bild 2")
+
+        // Leeres Bild bleibt, auch wenn Bild 1 aus dem Film entfernt wird
+        let plateFile = folder.appendingPathComponent(plate)
+        XCTAssertTrue(FileManager.default.fileExists(atPath: plateFile.path))
+
+        // Reist mit dem Werk-Paket mit
+        let pkg = try await store.exportPackage(of: store.projects[0])
+        let copy = try await store.importPackage(from: pkg)
+        let copied = try XCTUnwrap(copy.overlays?.first)
+        XCTAssertTrue(copied.isRetouch)
+        XCTAssertTrue(FileManager.default.fileExists(
+            atPath: store.folderURL(for: copy).appendingPathComponent(try XCTUnwrap(copied.plateFilename)).path))
+
+        // Entfernen legt das leere Bild in den Papierkorb
+        store.removeOverlay(id: overlay.id, in: project.id)
+        XCTAssertFalse(FileManager.default.fileExists(atPath: plateFile.path))
+    }
+
     private func color(_ image: CGImage, x: Int, y: Int) throws -> (r: Double, g: Double) {
         var data = [UInt8](repeating: 0, count: 4)
         let ctx = try XCTUnwrap(CGContext(data: &data, width: 1, height: 1, bitsPerComponent: 8, bytesPerRow: 4,

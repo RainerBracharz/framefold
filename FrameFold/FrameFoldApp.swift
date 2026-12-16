@@ -429,7 +429,20 @@ struct FrameFoldApp: App {
                 }
             }
         }
-        .commands { menuCommands }
+        .commands {
+            menuCommands
+            #if targetEnvironment(macCatalyst)
+            MonitorCommands()
+            #endif
+        }
+
+        #if targetEnvironment(macCatalyst)
+        // Vollbild-Vorschau für einen zweiten Bildschirm: nur das Bild,
+        // ohne Bedienelemente (öffnet sich über Darstellung → Vorschau …)
+        WindowGroup("Vorschau", id: MonitorCommands.windowID) {
+            StudioMonitorView(isMacWindow: true)
+        }
+        #endif
     }
 
     /// Menüleiste und Tastenkürzel (am Mac, an iPad-/iPhone-Tastaturen).
@@ -530,3 +543,18 @@ private struct UndoBridge: View {
             .onChange(of: undoManager) { _, manager in store.undoManager = manager }
     }
 }
+
+#if targetEnvironment(macCatalyst)
+/// Menüpunkt für das Vorschaufenster (Mac).
+private struct MonitorCommands: Commands {
+    static let windowID = "monitor"
+    @Environment(\.openWindow) private var openWindow
+
+    var body: some Commands {
+        CommandGroup(after: .toolbar) {
+            Button("Vorschau auf zweitem Bildschirm") { openWindow(id: Self.windowID) }
+                .keyboardShortcut("f", modifiers: [.command, .shift])
+        }
+    }
+}
+#endif

@@ -203,7 +203,11 @@ struct StudioView: View {
             }
             .onChange(of: controller.blackoutActive) { _, on in StudioBlackout.set(on) }
             .onChange(of: urls.count) { _, _ in referenceFollow(); refreshForecast() }
-            .onChange(of: frameOnViewer) { _, _ in referenceFollow() }   // auch beim Abspielen und Umschalten
+            .onChange(of: frameOnViewer, initial: true) { _, index in
+                referenceFollow()   // auch beim Abspielen und Umschalten
+                // Vorschau auf dem zweiten Bildschirm zeigt dasselbe Bild
+                StudioMonitorHub.shared.studioFrameURL = index.flatMap { urls.indices.contains($0) ? urls[$0] : nil }
+            }
             .onChange(of: selected) { _, _ in referenceFollow() }
             .onChange(of: project?.allAudioTracks) { _, _ in reloadAudio() }
             .onChange(of: shapes.revision) { _, _ in reloadAudio() }
@@ -1600,6 +1604,7 @@ struct StudioView: View {
 
     private func deactivate() {
         hub.isActive = false
+        StudioMonitorHub.shared.studioFrameURL = nil
         folderWatch.stop()
         tether.stop()
         lights.disconnect()

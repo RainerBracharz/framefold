@@ -28,6 +28,9 @@ Der automatische Auslöser (Hände weg, Szene ruhig) läuft wie gewohnt weiter u
 - **Lupe** (Z, stärker mit ⇧Z): Ein Ausschnitt des Live-Bilds steht 2-, 4- oder 8-fach vergrößert oben rechts, aus dem vollen Kamerabild, nicht hochgerechnet.
   Ein Klick oder Ziehen im Bild setzt die Lupe und stellt dort scharf.
 - **Notizen**: Eine Notiz zu Bild n erscheint, wenn genau dieses Bild als Nächstes aufgenommen wird.
+- **Vorschau auf zweitem Bildschirm** (Mac, ⌘⇧F oder Menü Darstellung): ein eigenes Fenster nur mit dem Bild, ohne Bedienelemente.
+  Hängt ein zweiter Bildschirm am Mac, wandert es dorthin und geht auf Vollbild.
+  Es zeigt dasselbe wie der Betrachter: das Live-Bild oder das gerade gewählte Bild, auch beim Abspielen.
 
 ## Zeitleiste
 
@@ -84,6 +87,10 @@ Mit „Ordner beobachten“ wird jede Kamera nutzbar, die FrameFold nicht selbst
 ## Greenscreen, Titel und Abspann
 
 - **Text, Sprechblasen, Zeichnen**: Im Kontextmenü eines Bilds (Zeitleiste oder Kontaktbogen) „Text & Zeichnen …“. Ins Bild tippen setzt Text oder Sprechblase, die für einen wählbaren Bereich von Bildern gilt; der Stift zeichnet auf genau dieses Bild (Rotoskopie). Im Studio-Betrachter erscheint alles live, im Export wird es eingebrannt.
+- **Halterung entfernen**: Im selben Editor das Pflaster-Werkzeug wählen.
+  Zuerst ein Bild ohne Halterung als leeres Bild übernehmen; es wird kopiert und darf danach aus dem Film.
+  Dann über Halterung oder Draht malen: Dort zeigt der Film das leere Bild.
+  „Maske vom vorigen Bild“ übernimmt die Fläche vom Bild davor, meist muss man nur nachbessern.
 
 - **Greenscreen**: Im Studio-Inspektor oder in der Werkansicht (ab Erweitert) Grün oder Blau wählen und einen Hintergrund setzen, ein Bild oder einen Film.
   Ein Hintergrundfilm läuft Bild für Bild mit.
@@ -128,4 +135,5 @@ Sie sind nur aktiv, solange die Arbeitsfläche offen ist, damit einfache Tasten 
 | Z / ⇧Z | Lupe an/aus / stärker |
 | ⌘⏎ | Fertig |
 | ⌘⌫ | Letztes Bild zurücknehmen |
+| ⌘⇧F | Vorschau auf zweitem Bildschirm (Mac) |
 | Bild ab / Bild auf | Auslösen / zurücknehmen (Präsentations-Fernbedienung) |

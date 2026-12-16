@@ -12,7 +12,7 @@ struct OverlayEditorView: View {
     let onClose: () -> Void
 
     private enum Tool: String, CaseIterable, Identifiable {
-        case select, text, bubble, pen, image
+        case select, text, bubble, pen, retouch, image
         var id: String { rawValue }
         var symbol: String {
             switch self {
@@ -20,6 +20,7 @@ struct OverlayEditorView: View {
             case .text: return "textformat"
             case .bubble: return "bubble.left"
             case .pen: return "pencil.tip"
+            case .retouch: return "bandage"
             case .image: return "photo.badge.plus"
             }
         }
@@ -29,6 +30,7 @@ struct OverlayEditorView: View {
             case .text: return "Text"
             case .bubble: return "Sprechblase"
             case .pen: return "Stift"
+            case .retouch: return "Halterung entfernen"
             case .image: return "Bild-Ebene"
             }
         }
@@ -43,17 +45,25 @@ struct OverlayEditorView: View {
     @State private var dragOffset: CGSize?
     @State private var showPhotoPicker = false
     @State private var photoItem: PhotosPickerItem?
+    /// Retusche: Pinselstärke, gewähltes leeres Bild und Kandidat dafür
+    @State private var retouchWidth = 0.04
+    @State private var plateName: String?
+    @State private var plateCandidate = 1
 
     private var project: Project? { store.projects.first { $0.id == projectID } }
     private var folder: URL? { project.map { store.folderURL(for: $0) } }
     /// Zeichnung genau dieses Bilds (alle Striche liegen in einer)
-    private var drawing: FrameOverlay? {
-        (project?.overlays ?? []).first { $0.kind == .drawing && $0.firstFrame == frameIndex && $0.lastFrame == frameIndex }
+    private var drawing: FrameOverlay? { drawing(at: frameIndex, retouch: false) }
+    /// Retusche genau dieses Bilds
+    private var retouch: FrameOverlay? { drawing(at: frameIndex, retouch: true) }
+    private func drawing(at index: Int, retouch: Bool) -> FrameOverlay? {
+        (project?.overlays ?? []).first {
+            $0.kind == .drawing && $0.isRetouch == retouch && $0.firstFrame == index && $0.lastFrame == index
+        }
     }
     private var previousDrawing: FrameOverlay? {
         guard frameIndex > 0 else { return nil }
-        guard var d = (project?.overlays ?? []).first(where: { $0.kind == .drawing && $0.firstFrame == frameIndex - 1 && $0.lastFrame == frameIndex - 1 })
-        else { return nil }
+        guard var d = drawing(at: frameIndex - 1, retouch: false) else { return nil }
         d.paper = nil
         return d
     }
@@ -83,10 +93,15 @@ struct OverlayEditorView: View {
                             }
                             var shown = overlays
                             if liveStroke.count > 0 {
+                                let isRetouch = tool == .retouch
                                 shown.append(FrameOverlay(kind: .drawing, firstFrame: frameIndex, lastFrame: frameIndex,
-                                                          strokes: [OverlayStroke(points: liveStroke, width: penWidth, color: penColor)]))
+                                                          strokes: [OverlayStroke(points: liveStroke,
+                                                                                  width: isRetouch ? retouchWidth : penWidth,
+                                                                                  color: penColor)],
+                                                          plateFilename: isRetouch ? plateName : nil))
                             }
-                            OverlayRenderer.draw(shown, in: cg, size: rect.size, folder: folder, paperOpacity: 0.6)
+                            OverlayRenderer.draw(shown, in: cg, size: rect.size, folder: folder, paperOpacity: 0.6,
+                                                 showRetouchMask: tool == .retouch)
                             if let selected, selected.kind != .drawing {
                                 let r = OverlayRenderer.frame(of: selected, size: rect.size, folder: folder).insetBy(dx: -6, dy: -6)
                                 cg.setStrokeColor(UIColor.ffAmber.cgColor)
@@ -110,7 +125,14 @@ struct OverlayEditorView: View {
         }
         .sheetMinSize(width: 640, height: 600)
         .darkSheet()
-        .task { loadImage() }
+        .task {
+            loadImage()
+            // Zuletzt verwendetes leeres Bild weiterverwenden
+            plateName = retouch?.plateFilename
+                ?? Self.chosenPlates[projectID]
+                ?? project?.overlays?.last(where: { $0.isRetouch })?.plateFilename
+            plateCandidate = 1
+        }
         .photosPicker(isPresented: $showPhotoPicker, selection: $photoItem, matching: .images)
         .onChange(of: photoItem) { _, item in
             guard let item else { return }
@@ -174,6 +196,8 @@ struct OverlayEditorView: View {
                     Text("Foto im Film durch Papier ersetzen (Rotoskopie)").font(Theme.mono(11))
                 }
                 .disabled(drawing == nil)
+            } else if tool == .retouch {
+                retouchInspector
             } else if let selected {
                 if selected.kind == .image {
                     HStack {
@@ -257,6 +281,9 @@ struct OverlayEditorView: View {
         switch tool {
         case .pen:
             liveStroke.append(p)
+        case .retouch:
+            // Ohne leeres Bild gäbe es nichts, was die Halterung ersetzt
+            if plateName != nil { liveStroke.append(p) }
         case .select:
             if dragOffset == nil {
                 selectedID = hit(normalized(value.startLocation, in: rect), rect: rect)?.id
@@ -281,6 +308,8 @@ struct OverlayEditorView: View {
         switch tool {
         case .pen:
             commitStroke()
+        case .retouch:
+            commitRetouchStroke()
         case .select, .image:
             dragOffset = nil
         case .text, .bubble:
@@ -314,13 +343,88 @@ struct OverlayEditorView: View {
         let stroke = OverlayStroke(points: liveStroke, width: penWidth, color: penColor)
         liveStroke = []
         // Alle Striche dieses Bilds liegen in einer Zeichnung
-        if var drawing = (project?.overlays ?? []).first(where: { $0.kind == .drawing && $0.firstFrame == frameIndex && $0.lastFrame == frameIndex }) {
+        if var drawing = drawing {
             drawing.strokes.append(stroke)
             store.upsertOverlay(drawing, in: projectID)
         } else {
             store.upsertOverlay(FrameOverlay(kind: .drawing, firstFrame: frameIndex, lastFrame: frameIndex, strokes: [stroke]),
                                 in: projectID)
         }
+    }
+
+    // MARK: Retusche (Halterung entfernen)
+
+    @ViewBuilder
+    private var retouchInspector: some View {
+        HStack {
+            Stepper(value: $plateCandidate, in: 1...max(1, frameCount)) {
+                Text("Leeres Bild: Bild \(plateCandidate)").font(Theme.mono(11))
+            }
+            .frame(maxWidth: 240)
+            Button("Übernehmen") { choosePlate() }
+            Spacer()
+            Text(plateName == nil ? "Noch kein leeres Bild" : "Leeres Bild gewählt")
+                .font(Theme.mono(10)).opacity(0.6)
+        }
+        .font(Theme.mono(11))
+        HStack {
+            Text("Pinsel").font(Theme.mono(11))
+            Slider(value: $retouchWidth, in: 0.01...0.15).frame(maxWidth: 160)
+            Spacer()
+            Button("Maske vom vorigen Bild") { copyPreviousRetouch() }
+                .disabled(frameIndex == 0 || drawing(at: frameIndex - 1, retouch: true) == nil)
+            Button("Letzten Strich zurück") { undoStroke() }
+                .disabled(retouch == nil)
+        }
+        .font(Theme.mono(11))
+        Text(plateName == nil
+             ? "Erst ein Bild ohne Halterung wählen (danach darf es aus dem Film)."
+             : "Über Halterung oder Draht malen. Dort zeigt der Film das leere Bild.")
+            .font(Theme.mono(10)).opacity(0.7)
+    }
+
+    /// Zuletzt gewähltes leeres Bild je Werk – gilt auch für das nächste Bild,
+    /// bevor dort gemalt wurde.
+    private static var chosenPlates: [UUID: String] = [:]
+
+    /// Bild als leeres Bild übernehmen (eigene Kopie im Werkordner).
+    private func choosePlate() {
+        guard let name = store.makeRetouchPlate(fromFrame: plateCandidate - 1, in: projectID) else { return }
+        let old = plateName
+        plateName = name
+        Self.chosenPlates[projectID] = name
+        // Die Retusche dieses Bilds zeigt ab jetzt das neue leere Bild
+        if var r = retouch {
+            r.plateFilename = name
+            store.upsertOverlay(r, in: projectID)
+        }
+        if let old { store.releaseRetouchPlate(old, in: projectID) }
+    }
+
+    private func commitRetouchStroke() {
+        guard !liveStroke.isEmpty, let plateName else { liveStroke = []; return }
+        let stroke = OverlayStroke(points: liveStroke, width: retouchWidth, color: .amber)
+        liveStroke = []
+        if var r = retouch {
+            r.strokes.append(stroke)
+            r.plateFilename = plateName
+            store.upsertOverlay(r, in: projectID)
+        } else {
+            store.upsertOverlay(FrameOverlay(kind: .drawing, firstFrame: frameIndex, lastFrame: frameIndex,
+                                             strokes: [stroke], plateFilename: plateName), in: projectID)
+        }
+    }
+
+    /// Die Halterung bewegt sich meist nur wenig: Maske des vorigen Bilds
+    /// übernehmen und höchstens nachbessern.
+    private func copyPreviousRetouch() {
+        guard frameIndex > 0, let previous = drawing(at: frameIndex - 1, retouch: true) else { return }
+        var r = retouch ?? FrameOverlay(kind: .drawing, firstFrame: frameIndex, lastFrame: frameIndex)
+        r.strokes = previous.strokes
+        r.plateFilename = previous.plateFilename
+        plateName = previous.plateFilename
+        Self.chosenPlates[projectID] = previous.plateFilename
+        store.upsertOverlay(r, in: projectID)
     }
 
     private func setPaper(_ on: Bool) {
@@ -330,7 +434,7 @@ struct OverlayEditorView: View {
     }
 
     private func undoStroke() {
-        guard var drawing = (project?.overlays ?? []).first(where: { $0.kind == .drawing && $0.firstFrame == frameIndex && $0.lastFrame == frameIndex }) else { return }
+        guard var drawing = tool == .retouch ? retouch : drawing else { return }
         guard !drawing.strokes.isEmpty else { store.removeOverlay(id: drawing.id, in: projectID); return }
         drawing.strokes.removeLast()
         if drawing.strokes.isEmpty { store.removeOverlay(id: drawing.id, in: projectID) } else { store.upsertOverlay(drawing, in: projectID) }

@@ -333,7 +333,7 @@ final class ProjectStore: ObservableObject {
         // Nur, was das Werk wirklich verwendet – keine verwaisten Dateien
         let used = Set(project.frameFilenames + project.allAudioTracks.map(\.filename)
                        + [project.greenScreen?.backgroundFilename].compactMap { $0 }
-                       + (project.overlays ?? []).compactMap(\.imageFilename))
+                       + (project.overlays ?? []).flatMap(\.fileNames))
         let outDir = FileManager.default.temporaryDirectory
             .appendingPathComponent("ff-werk-\(UUID().uuidString.prefix(8))", isDirectory: true)
         let target = outDir.appendingPathComponent(WorkPackage.filename(for: project.name))
@@ -387,7 +387,7 @@ final class ProjectStore: ObservableObject {
         let target = directory(for: checked)
         let keep = Set(checked.frameFilenames + checked.allAudioTracks.map(\.filename)
                        + [checked.greenScreen?.backgroundFilename].compactMap { $0 }
-                       + (checked.overlays ?? []).compactMap(\.imageFilename))
+                       + (checked.overlays ?? []).flatMap(\.fileNames))
         // Nur Verwendetes übernehmen – keine Füllmengen, kein „trash“
         try await Task.detached(priority: .userInitiated) {
             let fm = FileManager.default
@@ -643,7 +643,7 @@ final class ProjectStore: ObservableObject {
         // Ton- und Hintergrunddateien, die der wiederhergestellte Stand
         // braucht, liegen inzwischen vielleicht im Papierkorb
         let needed = snapshot.allAudioTracks.map(\.filename) + [snapshot.greenScreen?.backgroundFilename].compactMap { $0 }
-            + (snapshot.overlays ?? []).compactMap(\.imageFilename)
+            + (snapshot.overlays ?? []).flatMap(\.fileNames)
         for name in needed where WorkPackage.isSafe(name) && !fm.fileExists(atPath: dir.appendingPathComponent(name).path) {
             try? fm.moveItem(at: trashDir.appendingPathComponent(name), to: dir.appendingPathComponent(name))
         }
@@ -708,7 +708,7 @@ final class ProjectStore: ObservableObject {
         recordUndo(projectID, String(localized: "Text & Zeichnen"))
         updated.overlays?.removeAll { $0.id == id }
         if updated.overlays?.isEmpty == true { updated.overlays = nil }
-        if let name = removed.imageFilename, !(updated.overlays ?? []).contains(where: { $0.imageFilename == name }) {
+        for name in removed.fileNames where !(updated.overlays ?? []).contains(where: { $0.fileNames.contains(name) }) {
             discardFile(name, of: updated)
         }
         save(updated)
@@ -734,6 +734,25 @@ final class ProjectStore: ObservableObject {
                                    x: 0.5, y: 0.5, size: 0.4, imageFilename: filename)
         upsertOverlay(overlay, in: projectID)
         return overlay
+    }
+
+    /// Leeres Bild für die Retusche: Kopie eines Bilds des Werks (ohne Halterung).
+    /// Als eigene Datei, damit das Bild danach aus dem Film entfernt werden kann.
+    func makeRetouchPlate(fromFrame index: Int, in projectID: UUID) -> String? {
+        guard let project = projects.first(where: { $0.id == projectID }) else { return nil }
+        let urls = frameURLs(for: project)
+        guard urls.indices.contains(index) else { return nil }
+        let filename = "leer-\(UUID().uuidString.prefix(8)).jpg"
+        let target = directory(for: project).appendingPathComponent(filename)
+        guard (try? FileManager.default.copyItem(at: urls[index], to: target)) != nil else { return nil }
+        return filename
+    }
+
+    /// Leeres Bild wieder weglegen, wenn keine Retusche es mehr verwendet.
+    func releaseRetouchPlate(_ name: String, in projectID: UUID) {
+        guard let project = projects.first(where: { $0.id == projectID }),
+              !(project.overlays ?? []).contains(where: { $0.fileNames.contains(name) }) else { return }
+        discardFile(name, of: project)
     }
 
     /// Ebene in der Reihenfolge verschieben (1 = nach vorn, −1 = nach hinten).
@@ -867,7 +886,7 @@ final class ProjectStore: ObservableObject {
                 overlay.lastFrame = range.last
                 kept.append(overlay)
             }
-            for name in Set(overlays.compactMap(\.imageFilename)) where !kept.contains(where: { $0.imageFilename == name }) {
+            for name in Set(overlays.flatMap(\.fileNames)) where !kept.contains(where: { $0.fileNames.contains(name) }) {
                 discardFile(name, of: project)
             }
             project.overlays = kept.isEmpty ? nil : kept
@@ -1046,7 +1065,7 @@ final class ProjectStore: ObservableObject {
             // Weggelegte Ton-, Hintergrund- und Bilddateien ohne Eintrag
             let listed = Set(project.trashFilenames ?? [])
             let referenced = Set(project.frameFilenames + project.allAudioTracks.map(\.filename)
-                                 + (project.overlays ?? []).compactMap(\.imageFilename))
+                                 + (project.overlays ?? []).flatMap(\.fileNames))
             for name in (try? FileManager.default.contentsOfDirectory(atPath: trashDir.path)) ?? []
                 where !listed.contains(name) && !referenced.contains(name) && WorkPackage.isSafe(name) {
                 let url = trashDir.appendingPathComponent(name)

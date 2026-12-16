@@ -197,7 +197,9 @@ enum ImportCheck {
         let lastFrame = max(0, p.frameFilenames.count - 1)
         p.overlays = project.overlays?.prefix(10_000).filter { overlay in
             // Bild-Ebenen nur mit einem geprüften Bild aus dem Paket
-            overlay.kind != .image || overlay.imageFilename.map { [.jpeg, .image].contains(files[$0]) } == true
+            (overlay.kind != .image || overlay.imageFilename.map { [.jpeg, .image].contains(files[$0]) } == true)
+            // Retusche nur mit geprüftem leerem Bild
+            && overlay.plateFilename.map { [.jpeg, .image].contains(files[$0]) } != false
         }.map { overlay in
             var o = overlay
             o.firstFrame = min(max(0, o.firstFrame), lastFrame)
@@ -206,7 +208,8 @@ enum ImportCheck {
             o.y = clampUnit(o.y)
             o.size = o.size.isFinite ? min(max(0.01, o.size), o.kind == .image ? 1 : 0.3) : 0.06
             if o.kind != .image { o.imageFilename = nil }
-            if o.kind != .drawing { o.paper = nil }
+            if o.kind != .drawing { o.paper = nil; o.plateFilename = nil }
+            if o.plateFilename != nil { o.paper = nil }
             o.text = String(o.text.prefix(2000))
             o.strokes = o.strokes.prefix(2000).map { stroke in
                 var s = stroke

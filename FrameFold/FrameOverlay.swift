@@ -49,8 +49,17 @@ struct FrameOverlay: Codable, Equatable, Identifiable {
     /// Rotoskopie: Bei einer Zeichnung ersetzt weißes Papier das Foto –
     /// im Film bleibt nur das Gezeichnete
     var paper: Bool? = nil
+    /// Retusche (Halterung entfernen): Bei einer Zeichnung mit leerem Bild
+    /// zeigen die Striche dieses Bild aus dem Werkordner statt einer Farbe –
+    /// gemalt wird über Halterung oder Draht, im Film steht dort der leere Tisch.
+    /// Ältere Fassungen kennen das Feld nicht und zeigen einfach die Striche.
+    var plateFilename: String? = nil
 
     func covers(_ frame: Int) -> Bool { frame >= firstFrame && frame <= lastFrame }
+    /// Zeichnung, die eine Halterung wegretuschiert
+    var isRetouch: Bool { kind == .drawing && plateFilename != nil }
+    /// Dateien im Werkordner, die diese Einblendung braucht
+    var fileNames: [String] { [imageFilename, plateFilename].compactMap { $0 } }
 }
 
 /// Zeichnet Einblendungen – für Export, Betrachter und Editor gleich.
@@ -71,18 +80,24 @@ enum OverlayRenderer {
 
     /// In einen Kontext mit Ursprung oben links zeichnen.
     static func draw(_ overlays: [FrameOverlay], in cg: CGContext, size: CGSize, folder: URL? = nil,
-                     paperOpacity: CGFloat = 1) {
+                     paperOpacity: CGFloat = 1, showRetouchMask: Bool = false) {
         UIGraphicsPushContext(cg)
         defer { UIGraphicsPopContext() }
-        // Papier zuerst – es deckt das Foto ab (im Editor nur halb, zum Durchpausen)
-        if overlays.contains(where: { $0.kind == .drawing && $0.paper == true }) {
+        // Retusche zuerst: Sie ersetzt Teile des Fotos, alles andere liegt darüber
+        for overlay in overlays where overlay.isRetouch {
+            drawRetouch(overlay, in: cg, size: size, folder: folder, showMask: showRetouchMask)
+        }
+        // Papier – es deckt das Foto ab (im Editor nur halb, zum Durchpausen)
+        if overlays.contains(where: { $0.kind == .drawing && !$0.isRetouch && $0.paper == true }) {
             UIColor(white: 0.98, alpha: paperOpacity).setFill()
             UIRectFill(CGRect(origin: .zero, size: size))
         }
         // Ebenen von unten nach oben: Bilder, dann Zeichnungen, Text obenauf.
         // Innerhalb einer Art gilt die Reihenfolge der Liste.
         for overlay in overlays where overlay.kind == .image { drawImage(overlay, size: size, folder: folder) }
-        for overlay in overlays where overlay.kind == .drawing { drawStrokes(overlay.strokes, in: cg, size: size) }
+        for overlay in overlays where overlay.kind == .drawing && !overlay.isRetouch {
+            drawStrokes(overlay.strokes, in: cg, size: size)
+        }
         for overlay in overlays where overlay.kind == .text || overlay.kind == .bubble { drawText(overlay, size: size) }
     }
 
@@ -96,11 +111,56 @@ enum OverlayRenderer {
 
     static func image(for overlay: FrameOverlay, folder: URL?) -> UIImage? {
         guard let name = overlay.imageFilename, let folder else { return nil }
-        let url = folder.appendingPathComponent(name) as NSURL
-        if let cached = imageCache.object(forKey: url) { return cached }
-        guard let image = UIImage.thumbnail(at: url as URL, maxPixelSize: 2048) else { return nil }
-        imageCache.setObject(image, forKey: url, cost: image.cgImage.map { $0.bytesPerRow * $0.height } ?? 0)
+        return cachedImage(folder.appendingPathComponent(name), maxPixelSize: 2048)
+    }
+
+    private static func cachedImage(_ url: URL, maxPixelSize: Int) -> UIImage? {
+        let key = url as NSURL
+        if let cached = imageCache.object(forKey: key) { return cached }
+        guard let image = UIImage.thumbnail(at: url, maxPixelSize: maxPixelSize) else { return nil }
+        imageCache.setObject(image, forKey: key, cost: image.cgImage.map { $0.bytesPerRow * $0.height } ?? 0)
         return image
+    }
+
+    // MARK: Retusche
+
+    /// Fläche der Striche als ein Pfad (in Pixeln)
+    static func retouchPath(_ strokes: [OverlayStroke], size: CGSize) -> CGPath {
+        let path = CGMutablePath()
+        for stroke in strokes where !stroke.points.isEmpty {
+            let line = CGMutablePath()
+            let pts = stroke.points.map { CGPoint(x: $0.x * size.width, y: $0.y * size.height) }
+            line.move(to: pts[0])
+            if pts.count == 1 { line.addLine(to: pts[0]) }
+            for p in pts.dropFirst() { line.addLine(to: p) }
+            path.addPath(line.copy(strokingWithWidth: max(1, stroke.width * size.height),
+                                   lineCap: .round, lineJoin: .round, miterLimit: 10))
+        }
+        return path
+    }
+
+    /// Das leere Bild nur dort zeigen, wo gemalt wurde. Leeres Bild in voller
+    /// Auflösung (bis 4096 px), damit die Stelle im Export nicht weich wird.
+    private static func drawRetouch(_ overlay: FrameOverlay, in cg: CGContext, size: CGSize,
+                                    folder: URL?, showMask: Bool) {
+        let path = retouchPath(overlay.strokes, size: size)
+        guard !path.isEmpty else { return }
+        if let name = overlay.plateFilename, let folder,
+           let plate = cachedImage(folder.appendingPathComponent(name), maxPixelSize: 4096) {
+            cg.saveGState()
+            cg.addPath(path)
+            cg.clip(using: .winding)
+            plate.draw(in: CGRect(origin: .zero, size: size))
+            cg.restoreGState()
+        }
+        // Im Editor: Umriss der Retusche, damit man sieht, wo gemalt wurde
+        if showMask {
+            cg.saveGState()
+            cg.addPath(path)
+            cg.setFillColor(UIColor.ffAmber.withAlphaComponent(0.18).cgColor)
+            cg.fillPath(using: .winding)
+            cg.restoreGState()
+        }
     }
 
     /// Rahmen einer Bild-Ebene: Breite = `size` × Bildbreite, Seitenverhältnis des Bilds.

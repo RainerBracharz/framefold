@@ -19,6 +19,9 @@ final class StudioMonitorHub: ObservableObject {
     @Published var projectName: String?
     /// Ist gerade ein externer Bildschirm verbunden?
     @Published private(set) var isConnected = false
+    /// Studio (Mac): Bild, das der Betrachter gerade zeigt (nil = Live-Bild).
+    /// Die Vorschau auf dem zweiten Bildschirm zeigt dasselbe wie das Studio.
+    @Published var studioFrameURL: URL?
 
     private var windows: [String: UIWindow] = [:]
     private var didActivate = false
@@ -92,16 +95,24 @@ final class StudioMonitorHub: ObservableObject {
 
 struct StudioMonitorView: View {
     @ObservedObject private var hub = StudioMonitorHub.shared
+    /// Mac: eigenes Fenster, das auf den zweiten Bildschirm wandert
+    var isMacWindow = false
 
     var body: some View {
         ZStack {
-            Theme.darkroom.ignoresSafeArea()
-            if let controller = hub.controller {
-                StudioLiveView(controller: controller, projectName: hub.projectName)
+            (isMacWindow ? Color.black : Theme.darkroom).ignoresSafeArea()
+            if isMacWindow, let url = hub.studioFrameURL {
+                // Studio zeigt ein aufgenommenes Bild (Blättern, Abspielen)
+                MonitorFrame(url: url)
+            } else if let controller = hub.controller {
+                StudioLiveView(controller: controller, projectName: hub.projectName, bare: isMacWindow)
             } else {
                 standby
             }
         }
+        #if targetEnvironment(macCatalyst)
+        .background(MonitorWindowPlacer(active: isMacWindow))
+        #endif
     }
 
     /// Galerie-Standby: das Signet atmet leise, mehr nicht.
@@ -122,8 +133,19 @@ struct StudioMonitorView: View {
 private struct StudioLiveView: View {
     @ObservedObject var controller: LiveCaptureController
     let projectName: String?
+    /// Mac-Vorschaufenster: nur das Bild, bildschirmfüllend – wie die
+    /// Vollbild-Vorschau in Studio-Programmen
+    var bare = false
 
     var body: some View {
+        if bare {
+            cameraLayer
+        } else {
+            gallery
+        }
+    }
+
+    private var gallery: some View {
         ZStack(alignment: .bottom) {
             // Ab dem zweiten Bild steht neben dem Kamerabild der Film, der
             // gerade entsteht: links die Hände bei der Arbeit, rechts das
@@ -178,8 +200,16 @@ extension StudioLiveView {
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
         #else
-        MonitorPreview(session: controller.session)
-            .ignoresSafeArea()
+        if Platform.simulatedCamera {
+            // Testläufe am Mac mit Ersatzkamera (FF_SIM_FRAMES)
+            if let preview = controller.simulatedPreview {
+                Image(uiImage: preview).resizable().scaledToFit()
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+            }
+        } else {
+            MonitorPreview(session: controller.session)
+                .ignoresSafeArea()
+        }
         #endif
     }
 }
@@ -195,9 +225,11 @@ private struct MonitorPreview: UIViewRepresentable {
         // Ganzes Bild zeigen (Balken statt Beschnitt) – am Monitor soll
         // nichts vom Werk fehlen.
         view.videoPreviewLayer.videoGravity = .resizeAspect
-        if let conn = view.videoPreviewLayer.connection,
+        // Am iPhone wie im Aufnahmeweg (Hochformat); die Kamera über dem
+        // Mac-Tisch liefert ihr Bild schon richtig herum (Querformat).
+        if !Platform.isMac, let conn = view.videoPreviewLayer.connection,
            conn.isVideoRotationAngleSupported(90) {
-            conn.videoRotationAngle = 90   // wie im Aufnahmeweg (Hochformat)
+            conn.videoRotationAngle = 90
         }
         return view
     }
@@ -209,3 +241,77 @@ private struct MonitorPreview: UIViewRepresentable {
         }
     }
 }
+
+/// Ein aufgenommenes Bild des Werks, bildschirmfüllend.
+private struct MonitorFrame: View {
+    let url: URL
+    @State private var image: UIImage?
+
+    var body: some View {
+        ZStack {
+            if let image {
+                Image(uiImage: image).resizable().scaledToFit()
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+            }
+        }
+        .task(id: url) {
+            let url = url
+            let loaded = await Task.detached(priority: .userInitiated) {
+                UIImage.thumbnail(at: url, maxPixelSize: 3840)
+            }.value
+            if !Task.isCancelled, let loaded { image = loaded }
+        }
+    }
+}
+
+#if targetEnvironment(macCatalyst)
+/// Schiebt das Vorschaufenster auf einen zweiten Bildschirm und schaltet es
+/// dort auf Vollbild. Mac Catalyst kennt keine Bildschirmliste; die kommt
+/// aus AppKit (öffentliche Klassen, zur Laufzeit angesprochen). Gibt es nur
+/// einen Bildschirm, bleibt es ein normales Fenster.
+private struct MonitorWindowPlacer: UIViewRepresentable {
+    let active: Bool
+
+    static let windowTitle = "FrameFold – Vorschau"
+
+    func makeUIView(context: Context) -> UIView {
+        let view = UIView()
+        guard active else { return view }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
+            guard let scene = view.window?.windowScene else { return }
+            scene.title = Self.windowTitle
+            scene.titlebar?.titleVisibility = .hidden
+            guard let target = Self.secondScreenFrame() else { return }
+            scene.requestGeometryUpdate(.Mac(systemFrame: target)) { _ in }
+            // Nach dem Umzug Vollbild (wie der grüne Knopf)
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { Self.toggleFullScreen() }
+        }
+        return view
+    }
+
+    func updateUIView(_ uiView: UIView, context: Context) {}
+
+    /// Rahmen des ersten Bildschirms, der nicht der Hauptbildschirm ist –
+    /// umgerechnet in die Koordinaten von UIKit (Ursprung oben links).
+    private static func secondScreenFrame() -> CGRect? {
+        guard let screenClass = NSClassFromString("NSScreen") as? NSObject.Type,
+              let screens = screenClass.value(forKey: "screens") as? [NSObject],
+              screens.count > 1,
+              let main = (screens[0].value(forKey: "frame") as? NSValue)?.cgRectValue,
+              let other = (screens[1].value(forKey: "frame") as? NSValue)?.cgRectValue
+        else { return nil }
+        let y = main.height - (other.origin.y + other.height)
+        return CGRect(x: other.origin.x, y: y, width: other.width, height: other.height)
+    }
+
+    private static func toggleFullScreen() {
+        guard let appClass = NSClassFromString("NSApplication") as? NSObject.Type,
+              let app = appClass.value(forKey: "sharedApplication") as? NSObject,
+              let windows = app.value(forKey: "windows") as? [NSObject],
+              let window = windows.first(where: { ($0.value(forKey: "title") as? String) == windowTitle })
+        else { return }
+        let selector = NSSelectorFromString("toggleFullScreen:")
+        if window.responds(to: selector) { window.perform(selector, with: nil) }
+    }
+}
+#endif
