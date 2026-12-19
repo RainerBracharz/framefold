@@ -48,5 +48,6 @@ Die Bilderkennung (Hände, Schärfe, Bewegung) und die Sprachausgabe („Spreche
 - iPad und iPhone: über den App Store oder Apple School Manager (kostenlos).
 - Mac: dieselbe App aus dem Mac App Store.
 - Unterrichtsentwurf für zwei Stunden (CC BY 4.0): [docs/unterricht](../unterricht/README.md).
+- Werken mit FrameFold (CC BY 4.0): [docs/unterricht/werken](../unterricht/werken/README.md).
 
 Fragen: rainer@bracharz.com

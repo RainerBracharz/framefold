@@ -71,6 +71,7 @@ Datenschutzerklärung: <https://www.bracharz.com/framefold-datenschutz/>
 ## Weiterführend
 
 - Zweiter Entwurf: [Bauhaus-Hypar falten und als Trickfilm aufnehmen](hypar/README.md), mit Faltvorlagen zum Ausdrucken
+- Dritter Entwurf: [Das Werkstück baut sich selbst](werken/README.md), Werken mit FrameFold neben dem normalen Werkunterricht
 - App Store: <https://apps.apple.com/app/id6801045603>
 - Quellcode (einsehbar): <https://github.com/RainerBracharz/framefold>
 - Anleitung: in der App unter „Hilfe“
