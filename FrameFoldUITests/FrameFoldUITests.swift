@@ -69,6 +69,9 @@ final class FrameFoldUITests: XCTestCase {
             // Erststart herstellen: Onboarding und Kamera-Tipp sollen mit drauf.
             "--ff-fresh-start",
         ]
+        // Im Testmodus zählen fertige Filme nicht mit; dieser Ablauf braucht die
+        // Zählung und läuft deshalb auf einer frisch installierten App.
+        if env["FF_CONTINUE"] == "1" { app.launchArguments.removeAll { $0 == "--ff-fresh-start" } }
         // App-Vorschau: Simulator-Kamera spielt die vorbereitete Faltung ab
         if let frames = env["FF_SIM_FRAMES"], !frames.isEmpty {
             app.launchEnvironment["FF_SIM_FRAMES"] = frames
@@ -77,6 +80,7 @@ final class FrameFoldUITests: XCTestCase {
         }
         // Direkt in den Sucher (Neu-aufnehmen-Test)
         if env["FF_AUTOSTART"] == "1" { app.launchEnvironment["FF_AUTOSTART"] = "1" }
+        if let crash = env["FF_CRASH_JSON"], !crash.isEmpty { app.launchEnvironment["FF_CRASH_JSON"] = crash }
         // Video-Ablauf: dieses Video verarbeitet die App gleich beim Start
         if let video = env["FF_VIDEO"], !video.isEmpty {
             app.launchEnvironment["FF_VIDEO"] = video
@@ -303,6 +307,81 @@ final class FrameFoldUITests: XCTestCase {
 
     // MARK: - Neu aufnehmen
 
+    /// Erster Film, dann der Weg zurück: Aufgabe unter dem Ergebnis, Tafel
+    /// „Weiterdrehen“ auf der Startseite führt in den Sucher desselben Werks,
+    /// das Kreuz blendet die Aufgabe aus. Läuft nur mit FF_CONTINUE=1, deutsch,
+    /// auf frisch installierter App (vorher `simctl uninstall`).
+    @MainActor
+    func testContinueFromHome() throws {
+        guard ProcessInfo.processInfo.environment["FF_CONTINUE"] == "1" else {
+            throw XCTSkip("FF_CONTINUE nicht gesetzt")
+        }
+        tap(["Weiter"]); tap(["Weiter"]); usleep(500_000)
+        tap(["Los geht's"], prefix: true)
+        sleep(1)
+        app.tabBars.buttons["Video"].tap()   // das Onboarding endet in der Kamera
+        let plate = app.buttons["home-continue"]
+        XCTAssertFalse(plate.exists, "Ohne eigenes Werk darf die Tafel nicht „Weiterdrehen“ heißen")
+        shot("home-ohne-werk")
+        tap(["Kamera"])
+        tap(["Verstanden"])
+        XCTAssertTrue(tap(["Ersten Film drehen"]), "Einstieg in den ersten Film fehlt")
+        let shutter = app.buttons.matching(label("Auslöser")).firstMatch
+        XCTAssertTrue(shutter.waitForExistence(timeout: 15), "Sucher erscheint nicht")
+        for _ in 0..<4 { shutter.tap(); usleep(900_000) }
+        let done = app.buttons.matching(NSPredicate(format: "label BEGINSWITH[c] 'Fertig ·'")).firstMatch
+        let again = app.buttons.matching(label("Weiterdrehen")).firstMatch
+        XCTAssertTrue(step(done, until: again, wait: 30), "kein Ergebnis nach der Aufnahme")
+        let task = app.staticTexts.matching(NSPredicate(format: "label CONTAINS[c] 'doppelt so lang'")).firstMatch
+        XCTAssertTrue(task.waitForExistence(timeout: 60), "Aufgabe fehlt unter dem Ergebnis")
+        sleep(2)
+        shot("ergebnis-mit-aufgabe")
+        // Die Bewertungsfrage des Systems liegt beim ersten Film darüber
+        let laterLabel = NSPredicate(format: "label IN {'Später', 'Nicht jetzt', 'Not Now'}")
+        let springboard = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+        for host in [app!, springboard] {
+            let later = host.buttons.matching(laterLabel).firstMatch
+            guard later.waitForExistence(timeout: 6) else { continue }
+            // Während des Einblendens geht ein Tipp ins Leere
+            for _ in 0..<5 where later.exists { sleep(2); if later.exists { later.tap() } }
+            break
+        }
+        shot("ergebnis-nach-bewertungsfrage")
+        app.tabBars.buttons["Video"].tap()
+        XCTAssertTrue(plate.waitForExistence(timeout: 5), "Tafel „Weiterdrehen“ fehlt")
+        shot("home-mit-werk")
+        plate.tap()
+        XCTAssertTrue(shutter.waitForExistence(timeout: 15), "Tafel führt nicht in den Sucher")
+        shot("sucher-nach-tafel")
+        app.tabBars.buttons["Video"].tap()
+        let close = app.buttons["home-next-step-close"]
+        if close.waitForExistence(timeout: 5) {
+            close.tap()
+            XCTAssertTrue(close.waitForNonExistence(timeout: 5), "Aufgabe bleibt nach dem Kreuz stehen")
+        } else { XCTFail("Aufgabe fehlt auf der Startseite") }
+        shot("home-ohne-aufgabe")
+    }
+
+    /// Bericht vom letzten Absturz: einmal gefragt, danach nicht mehr.
+    /// FF_CRASH_JSON zeigt auf einen Beispielbericht.
+    @MainActor
+    func testCrashPrompt() throws {
+        guard ProcessInfo.processInfo.environment["FF_CRASH_JSON"] != nil else {
+            throw XCTSkip("FF_CRASH_JSON nicht gesetzt")
+        }
+        tap(["Weiter"]); tap(["Weiter"]); usleep(500_000)
+        tap(["Los geht's"], prefix: true)
+        let alert = app.alerts.firstMatch
+        XCTAssertTrue(alert.waitForExistence(timeout: 8), "Frage nach dem Bericht fehlt")
+        shot("absturz-frage")
+        alert.buttons["Nicht jetzt"].tap()
+        app.terminate()
+        app.launchEnvironment["FF_CRASH_JSON"] = nil
+        app.launchArguments.removeAll { $0 == "--ff-fresh-start" }
+        app.launch()
+        XCTAssertFalse(app.alerts.firstMatch.waitForExistence(timeout: 5), "Es wird ein zweites Mal gefragt")
+    }
+
     /// Drei Bilder aufnehmen, im Werk Bild 2 lange drücken → „Neu aufnehmen“
     /// → im Sucher steht der Hinweis → auslösen → zurück im Werk, gleiche
     /// Bildzahl. Läuft nur mit FF_AUTOSTART=1, auf Deutsch.
@@ -318,8 +397,8 @@ final class FrameFoldUITests: XCTestCase {
         for _ in 0..<3 { shutter.tap(); usleep(900_000) }
         // Sitzung wirklich beenden: „Fertig · 3“ → Ergebnis → „Fertig“
         let done = app.buttons.matching(NSPredicate(format: "label BEGINSWITH[c] 'Fertig ·'")).firstMatch
-        // „Nochmal“ gibt es nur auf dem Ergebnisbildschirm
-        let again = app.buttons.matching(label("Nochmal")).firstMatch
+        // „Weiterdrehen“ gibt es hier nur auf dem Ergebnisbildschirm
+        let again = app.buttons.matching(label("Weiterdrehen")).firstMatch
         XCTAssertTrue(step(done, until: again, wait: 30), "kein Ergebnis nach der Aufnahme")
         tapLast("Fertig")
         // Erst im Werke-Tab suchen: Die Werkauswahl der Kamera hat auch

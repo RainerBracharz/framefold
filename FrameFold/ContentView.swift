@@ -18,6 +18,11 @@ struct ContentView: View {
     @StateObject private var lightTilt = LightTilt()
     /// Das Faltbild ist ein Spielzeug: antippen faltet es neu.
     @State private var foldNudge: UInt64 = 0
+    /// Nächste kleine Aufgabe: nach dem wievielten Film sie weggeklickt wurde
+    @AppStorage("finishedFilms") private var finishedFilms = 0
+    @AppStorage("dismissedStep") private var dismissedStep = 0
+    @State private var showNewWork = false
+    @State private var newWorkName = ""
     @AppStorage("appMode") private var homeModeRaw: Int = AppMode.basic.rawValue
     private var mode: AppMode { AppMode.current(homeModeRaw) }
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
@@ -79,7 +84,8 @@ struct ContentView: View {
     private var greetingBlock: some View {
         VStack(alignment: .leading, spacing: 10) {
             CatalogLabel(verbatim: greetingLine)
-            Text(mode == .basic ? "Was falten wir\nheute?" : "Woran arbeitest du\nheute?")
+            Text(mode != .basic ? "Woran arbeitest du\nheute?"
+                 : store.continuableProject != nil ? "Weiter an\ndeinem Film?" : "Was falten wir\nheute?")
                 .font(Theme.serifItalic(28))
                 .foregroundStyle(Theme.ink)
                 .lineSpacing(2)
@@ -96,20 +102,14 @@ struct ContentView: View {
             VStack(alignment: .leading, spacing: 0) {
                 if isSpread {
                     HStack(alignment: .top, spacing: 0) {
-                        PhotosPicker(selection: $pickerItem, matching: .videos) {
-                            heroPlate
-                        }
+                        mainPlate
                         .padding(.leading, 24)
                         .padding(.top, 16)
                         .frame(maxWidth: .infinity)
 
                         VStack(alignment: .leading, spacing: 0) {
                             greetingBlock
-                            Button { selectedTab = 1 } label: {
-                                secondaryAction
-                            }
-                            .buttonStyle(.plain)
-                            .padding(.horizontal, 24)
+                            otherWays
                             if Platform.isMac { fileImportLink }
                             if !recentProjects.isEmpty { recentStrip }
                         }
@@ -120,18 +120,12 @@ struct ContentView: View {
                     greetingBlock
 
                     // 2 + 3 – die Werk-Tafel ist der Hauptgriff
-                    PhotosPicker(selection: $pickerItem, matching: .videos) {
-                        heroPlate
-                    }
-                    .padding(.horizontal, 24)
+                    mainPlate
+                        .padding(.horizontal, 24)
 
                     // 4 – Zweitweg, leise
-                    Button { selectedTab = 1 } label: {
-                        secondaryAction
-                    }
-                    .buttonStyle(.plain)
-                    .padding(.horizontal, 24)
-                    .padding(.top, 16)
+                    otherWays
+                        .padding(.top, 16)
                     if Platform.isMac { fileImportLink }
 
                     // 5 – die Werke als gefaltete Kacheln
@@ -241,7 +235,103 @@ struct ContentView: View {
         return greeting
     }
 
-    private var latestProject: Project? { store.projects.first }
+    /// Die Tafel zeigt das Werk, zu dem sie führt; ohne eigenes das neueste.
+    private var latestProject: Project? { store.continuableProject ?? store.projects.first }
+
+    /// Der Hauptgriff: weiter am eigenen Film. Ohne eigenes Werk bleibt es
+    /// bei der Videoauswahl. Früher zeigte die Tafel das letzte Werk und
+    /// öffnete trotzdem die Mediathek.
+    @ViewBuilder private var mainPlate: some View {
+        if let project = store.continuableProject {
+            Button { shoot(project.id) } label: { heroPlate }
+                .buttonStyle(.plain)
+                .accessibilityIdentifier("home-continue")
+        } else {
+            PhotosPicker(selection: $pickerItem, matching: .videos) { heroPlate }
+        }
+    }
+
+    /// Öffnet den Sucher mit diesem Werk.
+    private func shoot(_ id: UUID) {
+        ContinueWork.pending = id
+        selectedTab = 1
+        NotificationCenter.default.post(name: .ffContinueWork, object: id)
+    }
+
+    /// Alles neben dem Hauptgriff, leiser.
+    @ViewBuilder private var otherWays: some View {
+        if let project = store.continuableProject {
+            VStack(spacing: 10) {
+                if mode == .basic, dismissedStep < finishedFilms,
+                   let step = NextStep.after(finishedFilms: finishedFilms, frames: project.frameCount,
+                                             hasSound: !project.allAudioTracks.isEmpty) {
+                    nextStepRow(step, project: project)
+                }
+                PhotosPicker(selection: $pickerItem, matching: .videos) {
+                    actionRow(icon: "film", title: "Video wählen", detail: "Die ruhigen Momente werden gefunden")
+                }
+                .buttonStyle(.plain)
+                Button { showNewWork = true } label: {
+                    actionRow(icon: "plus", title: "Neues Werk",
+                              detail: Platform.isMac ? "Kamera über dem Tisch, automatisch auslösen"
+                                                     : "Kamera aufs Stativ, automatisch auslösen")
+                }
+                .buttonStyle(.plain)
+                .alert("Neues Werk", isPresented: $showNewWork) {
+                    TextField("Name", text: $newWorkName)
+                    Button("Anlegen & starten") {
+                        shoot(store.createProject(name: newWorkName).id)
+                        newWorkName = ""
+                    }
+                    Button("Abbrechen", role: .cancel) { newWorkName = "" }
+                }
+            }
+            .padding(.horizontal, 24)
+        } else {
+            Button { selectedTab = 1 } label: { secondaryAction }
+                .buttonStyle(.plain)
+                .padding(.horizontal, 24)
+        }
+    }
+
+    /// Die offene Aufgabe vom letzten Film: antippen legt los, das Kreuz
+    /// blendet sie aus. Erst der nächste fertige Film bringt eine neue.
+    private func nextStepRow(_ step: NextStep, project: Project) -> some View {
+        HStack(alignment: .center, spacing: 4) {
+            Button {
+                switch step {
+                case .double: shoot(project.id)
+                case .vanish, .fold: shoot(store.createProject(name: "").id)
+                case .sound:
+                    OpenWork.pending = project.id
+                    selectedTab = 2
+                    NotificationCenter.default.post(name: .ffOpenWork, object: project.id)
+                }
+            } label: {
+                Text(verbatim: step.text)
+                    .font(Theme.mono(12))
+                    .foregroundStyle(Theme.ink)
+                    .multilineTextAlignment(.leading)
+                    .lineSpacing(2)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
+                    .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityHint(Text(verbatim: step.actionTitle))
+            .accessibilityIdentifier("home-next-step")
+            Button { dismissedStep = finishedFilms } label: {
+                Image(systemName: "xmark")
+                    .font(.system(size: 12, weight: .medium))
+                    .foregroundStyle(Theme.graphite)
+                    .frame(width: 44, height: 44)
+                    .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Schließen")
+            .accessibilityIdentifier("home-next-step-close")
+        }
+    }
 
     /// Die Werk-Tafel: gefaltetes Papier mit angeschlagener Bildunterschrift –
     /// die ganze Fläche ist der Griff. Ohne Projekt faltet sich ein leeres Blatt.
@@ -257,7 +347,8 @@ struct ContentView: View {
                 .frame(height: Platform.isMac ? 500 : isSpread ? 340 : 248)
                 .overlay {
                     // Antippen faltet neu – ein kleines Spielzeug im Einfach-Modus
-                    if mode == .basic {
+                    // – aber nicht, wenn die Tafel zum eigenen Film führt.
+                    if mode == .basic, store.continuableProject == nil {
                         Color.clear
                             .contentShape(Rectangle())
                             .onTapGesture {
@@ -269,12 +360,20 @@ struct ContentView: View {
 
             HStack(spacing: 14) {
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("Video wählen")
+                    Text(store.continuableProject == nil ? "Video wählen" : "Weiterdrehen")
                         .font(Theme.caption(15)).tracking(1.8).textCase(.uppercase)
                         .foregroundStyle(Theme.paper)
-                    Text("Die ruhigen Momente werden gefunden")
-                        .font(Theme.mono(11))
-                        .foregroundStyle(Theme.paper.opacity(0.70))
+                    Group {
+                        if let project = store.continuableProject {
+                            // Die Bildzahl kommt fertig gebeugt aus dem Katalog
+                            Text("„\(project.name)“, \(String(localized: "\(project.frameCount) Bilder"))")
+                        } else {
+                            Text("Die ruhigen Momente werden gefunden")
+                        }
+                    }
+                    .font(Theme.mono(11))
+                    .foregroundStyle(Theme.paper.opacity(0.70))
+                    .lineLimit(1)
                 }
                 Spacer()
                 Image(systemName: "arrow.right")
@@ -293,6 +392,8 @@ struct ContentView: View {
                 .stroke(Theme.crease, lineWidth: 2.2)
             }
         }
+        // Das Faltbild selbst fängt keine Tipps – die ganze Tafel soll es aber
+        .contentShape(Rectangle())
         .overlay(Rectangle().stroke(Theme.ink, lineWidth: 1))
         .hung()   // hängt als Abzug an der Galeriewand
     }
@@ -355,16 +456,22 @@ struct ContentView: View {
 
     /// Sekundäraktion: klar untergeordnet, Kamera-Icon (wie der Kamera-Tab).
     private var secondaryAction: some View {
+        actionRow(icon: "camera", title: "Direkt aufnehmen",
+                  detail: Platform.isMac ? "Kamera über dem Tisch, automatisch auslösen"
+                                         : "Kamera aufs Stativ, automatisch auslösen")
+    }
+
+    private func actionRow(icon: String, title: LocalizedStringKey, detail: LocalizedStringKey) -> some View {
         HStack(spacing: 16) {
-            Image(systemName: "camera")
+            Image(systemName: icon)
                 .font(.system(size: 19))
                 .foregroundStyle(Theme.ink)
                 .frame(width: 30)
             VStack(alignment: .leading, spacing: 3) {
-                Text("Direkt aufnehmen")
+                Text(title)
                     .font(Theme.caption(13)).tracking(1.6).textCase(.uppercase)
                     .foregroundStyle(Theme.ink)
-                Text(Platform.isMac ? "Kamera über dem Tisch, automatisch auslösen" : "Kamera aufs Stativ, automatisch auslösen")
+                Text(detail)
                     .font(Theme.mono(10)).foregroundStyle(Theme.graphite)
             }
             Spacer()

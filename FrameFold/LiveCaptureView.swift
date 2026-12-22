@@ -571,6 +571,10 @@ struct LiveCaptureView: View {
                     .frame(maxHeight: .infinity)
             }
 
+            if resultURL != nil, let step = nextStep(for: project) {
+                nextStepLine(step, project: project)
+            }
+
             VStack(spacing: 10) {
                 if let resultURL {
                     Button("Teilen") { resultShare = ShareItem(url: resultURL) }
@@ -583,7 +587,7 @@ struct LiveCaptureView: View {
                     }
 
                     // Weiter aufnehmen = die produktive Aktion → gefüllt
-                    Button(mode == .basic ? "Nochmal" : "Weiter aufnehmen") {
+                    Button(mode == .basic ? "Weiterdrehen" : "Weiter aufnehmen") {
                         finishedProject = nil
                         targetProject = project
                     }
@@ -603,6 +607,48 @@ struct LiveCaptureView: View {
             .padding(.bottom, 24)
         }
         .sheet(item: $resultShare) { item in ActivityView(items: [item.url]) }
+    }
+
+    /// Kleine nächste Aufgabe unter dem fertigen Film (nur Modus Einfach).
+    private func nextStep(for project: Project) -> NextStep? {
+        guard mode == .basic, !Platform.autostart else { return nil }
+        let current = store.projects.first(where: { $0.id == project.id })
+        return NextStep.after(finishedFilms: finishedFilms, frames: current?.frameCount,
+                              hasSound: !(current?.allAudioTracks.isEmpty ?? true))
+    }
+
+    private func nextStepLine(_ step: NextStep, project: Project) -> some View {
+        HStack(alignment: .center, spacing: 12) {
+            Text(verbatim: step.text)
+                .font(Theme.mono(12))
+                .foregroundStyle(Theme.paperOnDark.opacity(0.85))
+                .lineSpacing(2)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
+            // „Weiterdrehen“ steht schon groß darunter
+            if case .double = step {} else {
+                Button {
+                    finishedProject = nil
+                    if step == .sound {
+                        OpenWork.pending = project.id
+                        NotificationCenter.default.post(name: .ffOpenWork, object: project.id)
+                    } else {
+                        targetProject = store.createProject(name: "")
+                    }
+                } label: {
+                    Text(verbatim: step.actionTitle)
+                        .font(Theme.caption(11)).tracking(1.2).textCase(.uppercase)
+                        .foregroundStyle(Theme.paperOnDark)
+                        .padding(.horizontal, 12)
+                        .frame(minHeight: 44)
+                        .overlay(Rectangle().stroke(Theme.paperOnDark.opacity(0.5), lineWidth: 1))
+                }
+                .buttonStyle(.plain)
+            }
+        }
+        .padding(.horizontal, 20)
+        .padding(.top, 14)
+        .padding(.bottom, 14)
     }
 
     /// Entfernt die Frames der letzten Session aus dem Werk (wandern in den

@@ -44,6 +44,8 @@
 		1FB1C66CF6AE801F7114AAA9 /* CameraMoveEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E61D7FD31DD14C4FD178DFF /* CameraMoveEditor.swift */; };
 		5C0A5C0A5C0A5C0A5C0A0002 /* MacCursor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C0A5C0A5C0A5C0A5C0A0001 /* MacCursor.swift */; };
 		51A1C0DE51A1C0DE51A1C002 /* SiriIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51A1C0DE51A1C0DE51A1C001 /* SiriIntents.swift */; };
+		C4A5B4E90000000000000002 /* CrashReport.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A5B4E90000000000000001 /* CrashReport.swift */; };
+		4E5857E90000000000000002 /* NextStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E5857E90000000000000001 /* NextStep.swift */; };
 		51A1C0DE51A1C0DE51A1C004 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 51A1C0DE51A1C0DE51A1C003 /* AppShortcuts.xcstrings */; };
 		320918D380AA48FFFE331C8D /* CameraMove.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFAC36CEF7EF184D8D1873D2 /* CameraMove.swift */; };
 		34E1DD2C18DC913C65DABB1E /* MusicLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = E40FA8D915709FBC84413973 /* MusicLibrary.swift */; };
@@ -153,6 +155,8 @@
 		1E61D7FD31DD14C4FD178DFF /* CameraMoveEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraMoveEditor.swift; sourceTree = "<group>"; };
 		5C0A5C0A5C0A5C0A5C0A0001 /* MacCursor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacCursor.swift; sourceTree = "<group>"; };
 		51A1C0DE51A1C0DE51A1C001 /* SiriIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiriIntents.swift; sourceTree = "<group>"; };
+		C4A5B4E90000000000000001 /* CrashReport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrashReport.swift; sourceTree = "<group>"; };
+		4E5857E90000000000000001 /* NextStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextStep.swift; sourceTree = "<group>"; };
 		51A1C0DE51A1C0DE51A1C003 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
 		CFAC36CEF7EF184D8D1873D2 /* CameraMove.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraMove.swift; sourceTree = "<group>"; };
 		E40FA8D915709FBC84413973 /* MusicLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicLibrary.swift; sourceTree = "<group>"; };
@@ -283,6 +287,8 @@
 				1E61D7FD31DD14C4FD178DFF /* CameraMoveEditor.swift */,
 				5C0A5C0A5C0A5C0A5C0A0001 /* MacCursor.swift */,
 				51A1C0DE51A1C0DE51A1C001 /* SiriIntents.swift */,
+				C4A5B4E90000000000000001 /* CrashReport.swift */,
+				4E5857E90000000000000001 /* NextStep.swift */,
 				51A1C0DE51A1C0DE51A1C003 /* AppShortcuts.xcstrings */,
 				CFAC36CEF7EF184D8D1873D2 /* CameraMove.swift */,
 				E40FA8D915709FBC84413973 /* MusicLibrary.swift */,
@@ -540,6 +546,8 @@
 				1FB1C66CF6AE801F7114AAA9 /* CameraMoveEditor.swift in Sources */,
 				5C0A5C0A5C0A5C0A5C0A0002 /* MacCursor.swift in Sources */,
 				51A1C0DE51A1C0DE51A1C002 /* SiriIntents.swift in Sources */,
+				C4A5B4E90000000000000002 /* CrashReport.swift in Sources */,
+				4E5857E90000000000000002 /* NextStep.swift in Sources */,
 				320918D380AA48FFFE331C8D /* CameraMove.swift in Sources */,
 				34E1DD2C18DC913C65DABB1E /* MusicLibrary.swift in Sources */,
 				857DAFE45094A7D6E3CB07DA /* WorkPackage.swift in Sources */,

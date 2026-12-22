@@ -239,6 +239,9 @@ struct FrameFoldApp: App {
     @AppStorage("didOnboard") private var didOnboard = false
     @ObservedObject private var studioHub = StudioHub.shared
     @State private var importError: String?
+    /// Bericht vom letzten Absturz, nach dem einmal gefragt wird
+    @ObservedObject private var crashReporter = CrashReporter.shared
+    @Environment(\.openURL) private var openURL
 
     private func importWork(_ url: URL) async {
         do {
@@ -248,6 +251,15 @@ struct FrameFoldApp: App {
             NotificationCenter.default.post(name: .ffOpenWork, object: project.id)
         } catch {
             importError = error.localizedDescription
+        }
+    }
+
+    private func sendCrashReport(_ report: String) {
+        let question = String(localized: "Was hast du gerade gemacht, als FrameFold beendet wurde?")
+        guard let mail = FeedbackButton.mailURL(subject: "FrameFold: Absturzbericht",
+                                                body: question + "\n\n\n\n" + report) else { return }
+        openURL(mail) { accepted in
+            if !accepted { openURL(FeedbackButton.supportPage) }
         }
     }
 
@@ -359,6 +371,17 @@ struct FrameFoldApp: App {
             } message: {
                 Text(importError ?? "")
             }
+            // Nach einem Absturz einmal fragen. Gesendet wird nur per Mail und
+            // nur, wenn man selbst auf „Senden“ tippt.
+            .alert("FrameFold wurde unerwartet beendet",
+                   isPresented: Binding(get: { didOnboard && crashReporter.pending != nil },
+                                        set: { if !$0 { crashReporter.clear() } }),
+                   presenting: crashReporter.pending) { report in
+                Button("Bericht per Mail schicken") { sendCrashReport(report) }
+                Button("Nicht jetzt", role: .cancel) {}
+            } message: { _ in
+                Text("Ein technischer Bericht hilft, den Fehler zu finden. Er enthält keine Bilder und keine Namen. Du siehst ihn in der Mail, bevor du sie abschickst.")
+            }
             // Externe Bildschirme (HDMI/AirPlay) zeigen den Studio-Monitor
             .task {
                 // Beispielwerk beim ersten Start – nicht in UI-Tests und
@@ -371,6 +394,7 @@ struct FrameFoldApp: App {
                 if !freshStart, !Platform.autostart {
                     await projectStore.createSampleIfNeeded()
                 }
+                CrashReporter.shared.start()
                 StudioMonitorHub.shared.activate()
                 WatchLink.shared.activate()   // Fernauslöser am Handgelenk
                 #if targetEnvironment(macCatalyst)

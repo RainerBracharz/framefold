@@ -170,13 +170,15 @@ struct FeedbackButton: View {
         return "FrameFold \(v) (\(b)) · \(machine) · \(os)"
     }
 
-    static var mailURL: URL? {
+    static var mailURL: URL? { mailURL(subject: "FrameFold", body: "\n\n\n" + deviceLine) }
+
+    static func mailURL(subject: String, body: String) -> URL? {
         var c = URLComponents()
         c.scheme = "mailto"
         c.path = address
         c.queryItems = [
-            URLQueryItem(name: "subject", value: "FrameFold"),
-            URLQueryItem(name: "body", value: "\n\n\n" + deviceLine),
+            URLQueryItem(name: "subject", value: subject),
+            URLQueryItem(name: "body", value: body),
         ]
         return c.url
     }

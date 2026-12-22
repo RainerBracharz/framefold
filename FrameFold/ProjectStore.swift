@@ -44,6 +44,11 @@ struct Project: Identifiable, Codable {
     /// Papierkorb: hinter welchem Bild ein entferntes Bild stand ("" = ganz
     /// vorn) – „Wiederherstellen“ setzt es dorthin zurück.
     var trashAfter: [String: String]? = nil
+    /// Wann zuletzt ein Bild dazukam (ISO, UTC) – für „Weiterdrehen“ auf der
+    /// Startseite. Ältere Werke haben keinen Eintrag, dort zählt das Anlegen.
+    var lastFrameAtISO: String? = nil
+    /// Mitgeliefertes Beispielwerk, an dem noch nicht selbst gedreht wurde
+    var isSample: Bool? = nil
 
     /// Alle Tonspuren – die einfache Musikspur aus der Werkansicht zählt
     /// als erste, mit Einsatz bei Bild 1.
@@ -375,6 +380,8 @@ final class ProjectStore: ObservableObject {
         json["createdAtISO"] = ISO8601DateFormatter().string(from: Date())
         json["trashFilenames"] = nil
         json["trashAfter"] = nil
+        json["isSample"] = nil
+        json["lastFrameAtISO"] = nil
         guard let project = try? JSONDecoder().decode(Project.self, from: JSONSerialization.data(withJSONObject: json)) else {
             throw WorkPackage.Failure.noManifest
         }
@@ -414,6 +421,8 @@ final class ProjectStore: ObservableObject {
             try jpegData.write(to: dir.appendingPathComponent(filename))
             updated.frameFilenames.append(filename)
             updated.nextFrameNumber = number + 1
+            updated.lastFrameAtISO = ISO8601DateFormatter().string(from: Date())
+            updated.isSample = nil   // Wer am Beispiel weiterdreht, macht es zu seinem Werk
             guard save(updated) else {
                 // Manifest ließ sich nicht schreiben: Das Bild wäre nach dem
                 // nächsten Start verschwunden. Zurücknehmen und es melden.
@@ -687,7 +696,25 @@ final class ProjectStore: ObservableObject {
             appendFrame(jpegData: data, to: current)
         }
         if let current = projects.first(where: { $0.id == project.id }) { project = current }
-        if project.frameCount == 0 { delete(project) }
+        if project.frameCount == 0 { delete(project); return }
+        project.isSample = true
+        project.lastFrameAtISO = nil
+        save(project)
+    }
+
+    /// Beispielwerk, auch aus Fassungen vor der Kennzeichnung: Name und
+    /// Bildzahl wie mitgeliefert, und seither kein eigenes Bild dazu.
+    private func isUntouchedSample(_ project: Project) -> Bool {
+        if project.isSample == true { return true }
+        return project.lastFrameAtISO == nil && project.frameCount == 22
+            && project.name == String(localized: "Beispiel: Faltung")
+    }
+
+    /// Das eigene Werk, an dem zuletzt gedreht wurde – für „Weiterdrehen“.
+    var continuableProject: Project? {
+        projects
+            .filter { $0.frameCount > 0 && !isUntouchedSample($0) }
+            .max { ($0.lastFrameAtISO ?? $0.createdAtISO) < ($1.lastFrameAtISO ?? $1.createdAtISO) }
     }
 
     // MARK: Text, Sprechblasen, Zeichnungen
