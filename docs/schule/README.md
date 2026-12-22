@@ -1,6 +1,6 @@
 # FrameFold in der Schule: Datenschutz-Steckbrief
 
-Eine Seite für Schulleitung, Schulträger und Datenschutzbeauftragte. Stand: Version 2.18 auf allen Geräten, Dezember 2026.
+Eine Seite für Schulleitung, Schulträger und Datenschutzbeauftragte. Stand: Version 2.19 auf iPhone und iPad, 2.18 auf dem Mac, Dezember 2026.
 
 ## Auf einen Blick
 
@@ -20,6 +20,7 @@ Eine Seite für Schulleitung, Schulträger und Datenschutzbeauftragte. Stand: Ve
 Alle Fotos, Tonaufnahmen und Filme bleiben im Speicher der App auf dem Gerät.
 Nichts wird hochgeladen, auch nicht an den Anbieter.
 Sie verlassen das Gerät nur, wenn jemand sie selbst teilt oder sichert, zum Beispiel über AirDrop, die Fotomediathek oder die Gerätesicherung.
+Nach einem unerwarteten Beenden fragt die App ab Version 2.19, ob jemand einen kurzen technischen Bericht per Mail an den Anbieter schicken möchte. Er enthält keine Bilder und keine Werknamen und geht nur nach Zustimmung über das eigene Mailprogramm hinaus.
 Ob Gerätesicherungen (etwa iCloud-Backup) aktiv sind, legt die Schule über ihre Geräteverwaltung fest.
 Wird die App gelöscht, sind auch alle Werke gelöscht.
 
