@@ -1,2 +1,4 @@
-Før din første eksport spørger FrameFold én gang, om der skal et kort slutkort med “Lavet med FrameFold” på. Du bestemmer, og du kan altid ændre det.
-Når du sender et værk som fil via mail eller besked, følger linket til appen med.
+Film videre: den store tavle på startsiden fører nu direkte til kameraet, til det værk du sidst filmede.
+Efter hver af dine første fire film foreslår FrameFold en lille næste opgave i tilstanden "Enkel". Tryk på X for at skjule den.
+Fjern holder: tag et billede uden figuren og støtten, og mal hen over holderen i "Tekst og tegning". Dér ses så den tomme baggrund.
+Hvis FrameFold lukker uventet, spørger appen ved næste start, om du vil sende en teknisk rapport på mail. Intet sendes uden dit ja.

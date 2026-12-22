@@ -1,2 +1,4 @@
-Voor je eerste export vraagt FrameFold één keer of er een korte eindkaart ‘Gemaakt met FrameFold’ bij moet. Jij beslist, en je kunt het altijd wijzigen.
-Stuur je een werk als bestand via mail of bericht, dan gaat de link naar de app mee.
+Verder filmen: het grote paneel op de startpagina brengt je nu direct naar de camera, bij het werk dat je het laatst hebt gefilmd.
+Na elk van je eerste vier films stelt FrameFold in de modus "Eenvoudig" een kleine volgende opdracht voor. Tik op de X om die te verbergen.
+Statief wegwerken: maak een beeld zonder figuur en steun en schilder in "Tekst en tekenen" over de steun. Daar verschijnt dan de lege achtergrond.
+Als FrameFold onverwacht stopt, vraagt de app bij de volgende start of je een technisch rapport per e-mail wilt sturen. Zonder jouw ja wordt niets verstuurd.

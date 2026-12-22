@@ -30,6 +30,9 @@ Export at 2 to 30 frames per second, up to 4K, as ProRes or as an image sequence
 VIDEO TO STOP-MOTION
 Pick an existing video. FrameFold finds the still moments, removes frames with hands in them and drops duplicates. You check every frame on the contact sheet first.
 
+FOR PARENTS
+FrameFold is a tool, not a feed. There is nothing to scroll, no ads, no account and no internet connection. The device stands on a tripod while hands are busy with clay, paper or bricks. The finished film stays on the device until you choose to share it. And every work can become a printable flip book.
+
 FOR SCHOOLS
 “Simple” mode shows only what you need. There is no account and no internet connection. A free two-lesson plan is available, and a short guide is built into the app.
 

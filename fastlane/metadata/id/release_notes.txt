@@ -1,2 +1,4 @@
-Sebelum ekspor pertamamu, FrameFold bertanya satu kali apakah ingin menambahkan kartu penutup singkat “Made with FrameFold”. Kamu yang memutuskan, dan bisa mengubahnya kapan saja.
-Saat kamu mengirim karya sebagai file lewat email atau pesan, tautan ke aplikasi ikut terkirim.
+Lanjut merekam: panel besar di halaman awal kini langsung membuka kamera, ke karya yang terakhir kamu rekam.
+Setelah masing-masing dari empat film pertamamu, FrameFold menyarankan tugas kecil berikutnya dalam mode sederhana. Ketuk X untuk menyembunyikannya.
+Hapus penyangga: ambil gambar tanpa figur dan penyangganya, lalu cat di atas penyangga. Latar kosong akan muncul di sana.
+Jika FrameFold tertutup tiba-tiba, saat dibuka lagi aplikasi menanyakan apakah kamu ingin mengirim laporan teknis lewat email. Tidak ada yang dikirim tanpa persetujuanmu.

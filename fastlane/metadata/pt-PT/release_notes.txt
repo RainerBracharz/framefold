@@ -1,2 +1,4 @@
-Antes da tua primeira exportação, o FrameFold pergunta uma vez se queres juntar um cartão final curto “Feito com FrameFold”. Tu decides e podes mudar quando quiseres.
-Ao enviares uma obra como ficheiro por e-mail ou mensagem, a ligação para a app vai junto.
+Continuar a filmar: o painel grande da página inicial leva agora diretamente à câmara, à última obra que filmaste.
+Depois de cada um dos teus quatro primeiros filmes, o FrameFold sugere uma pequena tarefa no modo simples. Toca no X para a esconder.
+Remover suporte: tira uma imagem sem a figura e o apoio e pinta por cima do suporte. O fundo vazio aparece nesse sítio.
+Se o FrameFold fechar inesperadamente, a app pergunta no arranque seguinte se queres enviar um relatório técnico por e-mail. Nada é enviado sem o teu sim.

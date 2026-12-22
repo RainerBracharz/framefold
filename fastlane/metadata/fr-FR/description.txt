@@ -1,7 +1,7 @@
 L'application de stop motion qui déclenche toute seule dès que tes mains quittent l'image. Gratuit, sans abonnement, sans publicité, sans compte et sans internet.
 
 TOUT GRATUIT, SANS FILIGRANE
-Toutes les fonctions sont gratuites, y compris le son, la musique, le fond vert, les titres, le dessin et l'exportation jusqu'en 4K. Aucun film ne porte de filigrane. FrameFold ne collecte aucune donnée. Les images, le son et les œuvres restent sur ton appareil.
+Toutes les fonctions sont gratuites, y compris le son, la musique, le fond vert, les titres, le dessin et l'exportation jusqu'en 4K. FrameFold ne collecte aucune donnée. Les images, le son et les œuvres restent sur ton appareil.
 
 CAMÉRA AUTOMATIQUE
 Place l'iPhone ou l'iPad sur le trépied et travaille. FrameFold déclenche dès que tes mains quittent l'image et que la scène est immobile. L'exposition et la balance des blancs restent fixes, la vitesse d'obturation se verrouille contre le scintillement de la lumière artificielle. S'y ajoutent pelure d’oignon, alerte si la caméra a bougé, intervallomètre et niveau à bulle.
@@ -16,22 +16,25 @@ LE FILM SE CONSTRUIT
 Dès la deuxième image, le film tourne en boucle dans le viseur. Un écran ou un projecteur connecté montre l'image de la caméra sans commandes.
 
 ÉDITION
-Duplique, maintiens, déplace ou reprends chaque image. Tout peut être annulé. Le texte, les bulles et les dessins s'ajoutent directement sur l'image, tu superposes tes propres images comme calques. Le fond vert remplace le vert ou le bleu par une image ou un film. À partir du mode Avancé, il y a des mouvements de caméra avec panoramique et zoom. Pour la rotoscopie, une vidéo devient une suite d'images sur lesquelles tu dessines. Et aussi carton de titre, générique et styles pour tout le film.
+Duplique, maintiens, déplace ou reprends chaque image. Tout peut être annulé. Le texte, les bulles et les dessins s'ajoutent directement sur l'image, tu superposes tes propres images comme calques. Le fond vert remplace le vert ou le bleu par une image ou un film. À partir du mode Avancé, il y a des mouvements de caméra avec panoramique et zoom. Pour la rotoscopie, une vidéo devient une suite d'images sur lesquelles tu dessines. Et aussi titre, générique et styles pour tout le film.
 
 SON
-Plusieurs pistes audio avec forme d'onde. La musique vient de tes fichiers ou de cinq morceaux intégrés allant de Joyeux à Rêve. Tu attaches dix bruitages allant de Plop à Tadaa à chaque image. Tu enregistres ta voix sur le film en cours, au choix en aigu, en grave ou comme un robot. Une voix sur l'appareil lit le texte tapé.
+Plusieurs pistes audio avec forme d'onde. Musique de tes fichiers ou cinq morceaux intégrés, de Joyeux à Rêve. Dix bruitages, de Plop à Tadaa, à attacher à chaque image. Tu enregistres ta voix sur le film, en aigu, en grave ou comme un robot. Une voix sur l'appareil lit le texte tapé.
 
 STUDIO
-À partir du mode Avancé, l'iPad devient un espace de travail de studio, l'iPhone aussi sur demande. Avec une chronologie, le basculement entre l'image en direct et l'enregistrement, la pelure d’oignon sur plusieurs images, des masques de format, une loupe, une image de référence avec incrustation chromatique et une feuille d’exposition pour les formes de bouche. Tu règles la lumière via DMX (Art-Net) et le contrôle de mouvement par Bluetooth pour chaque image.
+À partir du mode Avancé, l'iPad devient un espace de travail de studio, l'iPhone aussi sur demande. Avec chronologie, bascule entre direct et enregistrement, pelure d’oignon sur plusieurs images, masques de format, loupe, image de référence avec incrustation et feuille d’exposition pour les formes de bouche. Tu règles la lumière via DMX (Art-Net) et le contrôle de mouvement par Bluetooth pour chaque image.
 
 EXPORTATION ET FOLIOSCOPE
-Exportation de 2 à 30 images par seconde, jusqu'en 4K, en boucle, en boomerang ou à l'envers, aussi en GIF. Chaque œuvre devient sur demande un folioscope prêt à imprimer, avec des planches A4, des lignes de coupe et des pages numérotées. Une œuvre se transfère comme fichier par AirDrop vers un autre appareil.
+Exportation de 2 à 30 images par seconde, jusqu'en 4K, en boucle, en boomerang ou à l'envers, aussi en GIF. Chaque œuvre peut devenir un folioscope à imprimer, avec planches A4, lignes de coupe et pages numérotées. Une œuvre se transfère comme fichier par AirDrop vers un autre appareil.
 
 DE VIDÉO À STOP MOTION
 Choisis une vidéo existante. FrameFold détecte les moments calmes, retire les images avec des mains et élimine les doublons.
 
+POUR LES PARENTS
+Rien à faire défiler, pas de publicité, pas de compte. L'appareil est sur le trépied, les mains sont occupées avec la pâte à modeler, le papier ou les briques. Le film reste sur l'appareil jusqu'à ce que vous le partagiez.
+
 POUR L'ÉCOLE
-Le mode Simple montre seulement l'essentiel. Il n'y a pas de compte et pas de connexion à internet. Un plan de cours de deux heures est disponible gratuitement, une aide courte est dans l'app.
+Le mode Simple montre seulement l'essentiel. Un plan de cours de deux heures est gratuit, une aide courte est dans l'app.
 
 AUSSI SUR MAC
 La même application fonctionne sur le Mac, avec une caméra de documents ou un iPhone comme caméra et une exportation en ProRes ou en séquence d'images. FrameFold est disponible en 17 langues.

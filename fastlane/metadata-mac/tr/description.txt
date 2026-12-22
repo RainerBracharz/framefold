@@ -30,6 +30,9 @@ Saniyede 2 ila 30 kare ile 4K'ya kadar, ProRes veya görüntü dizisi olarak dı
 VİDEODAN STOP MOTION'A
 Mevcut bir videoyu seç. FrameFold sakin anları algılar, ellerin olduğu görüntüleri kaldırır ve kopyaları ayıklar. Öncesinde her görüntüyü kontakt sayfasında görürsün.
 
+EBEVEYNLER İÇİN
+Kaydırılacak bir akış, reklam veya hesap yok. Cihaz tripodda durur, eller oyun hamuru, kâğıt veya bloklarla meşguldür. Film, siz paylaşana kadar cihazda kalır.
+
 OKULLAR İÇİN
 "Basit" modu sadece en gereklileri gösterir. Hesap yoktur ve internet bağlantısı kurulmaz. İki saatlik bir ders planı mevcuttur, uygulamada kısa bir yardım bulunur.
 

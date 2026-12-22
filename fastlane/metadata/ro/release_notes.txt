@@ -1,2 +1,4 @@
-Înainte de primul export, FrameFold întreabă o singură dată dacă vrei un scurt cadru final „Made with FrameFold”. Tu decizi și poți schimba oricând.
-Când trimiți o lucrare ca fișier prin e-mail sau mesaj, linkul către aplicație pleacă împreună cu ea.
+Continuă filmarea: panoul mare de pe pagina de start duce acum direct la cameră, la ultima lucrare pe care ai filmat-o.
+După fiecare dintre primele patru filme, FrameFold propune în modul simplu o mică sarcină următoare. Atinge X pentru a o ascunde.
+Elimină suportul: fă o imagine fără figurină și fără suport, apoi pictează peste suport. Acolo apare fundalul gol.
+Dacă FrameFold se închide neașteptat, la următoarea pornire aplicația întreabă dacă vrei să trimiți un raport tehnic prin e-mail. Nu se trimite nimic fără acordul tău.

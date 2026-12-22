@@ -1,5 +1,5 @@
-Tvůj první film: při prvním spuštění tě FrameFold provede šesti snímky ke krátkému filmu. Dej něco do záběru, kousek to posuň, ruce pryč, hotovo.
-Novinka v nápovědě: „Nahlásit problém nebo poslat nápad“ otevře e-mail s verzí a zařízením.
-Před prvním exportem se FrameFold jednou zeptá, jestli má na konec přidat krátkou závěrečnou kartu „Vytvořeno ve FrameFoldu“. Rozhoduješ ty a kdykoli to můžeš změnit.
-Když pošleš dílo jako soubor e-mailem nebo zprávou, odkaz na aplikaci se pošle s ním.
-Ukazatel teď ukazuje, co jde: ruku nad snímky, které můžeš přetáhnout, zaměřovač při kreslení a u lupy, dvojitou šipku při procházení filmu.
+Natáčet dál: velký panel na úvodní stránce teď vede přímo do kamery, k dílu, na kterém se natáčelo naposledy.
+Po každém z prvních čtyř filmů navrhne FrameFold v režimu Jednoduchý malý další úkol. Klepnutím na X ho skryješ.
+Odstranit držák: vyfoť snímek bez figurky a podpěry a v nástroji „Text a kreslení“ přemaluj držák. Na tom místě se objeví prázdné pozadí.
+Náhled na druhém displeji: připojený monitor ukazuje živý obraz nebo vybraný snímek na celou obrazovku.
+Když se FrameFold neočekávaně ukončí, při dalším spuštění se zeptá, zda chceš poslat technickou zprávu e-mailem. Bez tvého souhlasu se nic neodešle.

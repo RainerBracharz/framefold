@@ -22,16 +22,19 @@ MODIFICA
 Puoi duplicare, trattenere, riordinare trascinando o scattare di nuovo singole immagini. Tutto può essere annullato. Testo, fumetti e disegni vanno direttamente nell'immagine, puoi sovrapporre le tue immagini come livelli. Il green screen sostituisce il verde o il blu con un'immagine o un video. Da "Avanzata" ci sono movimenti di macchina con panoramica e zoom. Per il rotoscopio un video diventa una serie di immagini su cui disegnare. Ci sono anche cartello del titolo, titoli di coda e stili per l'intero video.
 
 AUDIO
-Diverse tracce audio con forma d'onda. La musica proviene dai tuoi file o da cinque brani inclusi da "Allegro" a "Sogno". Puoi allegare dieci rumori da Pop a Tadà a ogni immagine. Registri la tua voce mentre il video scorre, se vuoi acuta, grave o come un robot. Una voce sul Mac legge il testo digitato. Nell'X-sheet assegni le forme della bocca alle immagini.
+Diverse tracce audio con forma d'onda. La musica proviene dai tuoi file o da cinque brani inclusi da "Allegro" a "Sogno". Puoi allegare dieci rumori da Pop a Tadà a ogni immagine. Registri la tua voce sul film, acuta, grave o come un robot. Una voce sul Mac legge il testo digitato. Nell'X-sheet assegni le forme della bocca alle immagini.
 
 ESPORTAZIONE E FLIPBOOK
-Esportazione da 2 a 30 fotogrammi al secondo, fino a 4K, come ProRes o come sequenza di immagini. Ogni Opera diventa su richiesta un flipbook pronto per la stampa, con fogli A4, linee di taglio e pagine numerate.
+Esportazione da 2 a 30 fotogrammi al secondo, fino a 4K, come ProRes o come sequenza di immagini. Ogni opera può diventare un flipbook da stampare, con fogli A4, linee di taglio e pagine numerate.
 
 DA VIDEO A STOP MOTION
 Scegli un video esistente. FrameFold riconosce i momenti fermi, rimuove le immagini con le mani e scarta i doppioni. Prima vedi ogni immagine sul provino a contatto.
 
+PER I GENITORI
+Niente da scorrere, niente pubblicità, nessun account. Il dispositivo sta sul treppiede, le mani sono occupate con plastilina, carta o mattoncini. Il film resta sul dispositivo finché non decidete di condividerlo.
+
 PER LA SCUOLA
-La modalità "Semplice" mostra solo il necessario. Non c'è alcun account e nessuna connessione a internet. Un piano di lezione di due ore è disponibile liberamente, un breve aiuto è nell'app.
+La modalità "Semplice" mostra solo il necessario. Un piano di lezione di due ore è disponibile liberamente, un breve aiuto è nell'app.
 
 ANCHE SU IPHONE E IPAD
 FrameFold è disponibile anche per iPhone e iPad, lì con treppiede, Apple Watch come telecomando e scatto battendo le mani. FrameFold è disponibile in 17 lingue.

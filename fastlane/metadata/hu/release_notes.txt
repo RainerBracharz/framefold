@@ -1,2 +1,4 @@
-Az első exportálás előtt a FrameFold egyszer megkérdezi, kerüljön-e a film végére egy rövid „Made with FrameFold” zárókártya. Te döntesz, és bármikor megváltoztathatod.
-Ha egy művet fájlként küldesz e-mailben vagy üzenetben, az app linkje is megy vele.
+Forgatás folytatása: a kezdőlap nagy táblája mostantól egyenesen a kamerához visz, a legutóbb forgatott művedhez.
+Az első négy film után a FrameFold egyszerű módban egy-egy kis következő feladatot javasol. Az X-re koppintva elrejtheted.
+Tartó eltüntetése: készíts egy képet a figura és a támasz nélkül, majd fesd át a tartót. Ott az üres háttér jelenik meg.
+Ha a FrameFold váratlanul leáll, a következő indításkor megkérdezi, küldesz-e műszaki jelentést e-mailben. A beleegyezésed nélkül semmit sem küld el.

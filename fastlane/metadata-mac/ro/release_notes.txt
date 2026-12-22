@@ -1,5 +1,5 @@
-Primul tău film: la prima pornire, FrameFold te ghidează prin șase cadre până la un mic film. Pune ceva în imagine, mută-l puțin, mâinile afară, gata.
-Nou în Ajutor: „Raportează o problemă sau trimite o idee” deschide un e-mail cu versiunea și dispozitivul.
-Înainte de primul export, FrameFold întreabă o singură dată dacă vrei un scurt cadru final „Made with FrameFold”. Tu decizi și poți schimba oricând.
-Când trimiți o lucrare ca fișier prin e-mail sau mesaj, linkul către aplicație pleacă împreună cu ea.
-Cursorul arată acum ce poți face: o mână peste cadrele pe care le poți trage, o cruce la desen și la lupă, o săgeată dublă când derulezi un film.
+Continuă filmarea: panoul mare de pe pagina de start duce acum direct la cameră, la ultima lucrare pe care ai filmat-o.
+După fiecare dintre primele patru filme, FrameFold propune în modul simplu o mică sarcină următoare. Atinge X pentru a o ascunde.
+Elimină suportul: fă o imagine fără figurină și fără suport, apoi pictează peste suport. Acolo apare fundalul gol.
+Previzualizare pe un al doilea ecran: un monitor conectat arată imaginea live sau imaginea aleasă pe tot ecranul.
+Dacă FrameFold se închide neașteptat, la următoarea pornire aplicația întreabă dacă vrei să trimiți un raport tehnic prin e-mail. Nu se trimite nimic fără acordul tău.

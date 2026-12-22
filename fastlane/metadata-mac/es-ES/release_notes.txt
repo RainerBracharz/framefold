@@ -1,5 +1,5 @@
-Tu primera película: al abrir FrameFold por primera vez, te guía en seis imágenes hasta una película corta. Pon algo en la imagen, muévelo un poco, saca las manos y listo.
-Novedad en la ayuda: «Informar de un problema o enviar una idea» abre un correo con la versión y el dispositivo.
-Antes de tu primera exportación, FrameFold pregunta una vez si quieres añadir una tarjeta final breve «Hecho con FrameFold». Tú decides, y puedes cambiarlo cuando quieras.
-Si envías una obra como archivo por correo o mensaje, el enlace a la app va incluido.
-El puntero ahora muestra lo que puedes hacer: una mano sobre las imágenes que puedes arrastrar, una cruz para dibujar y con la lupa, una doble flecha al recorrer una película.
+Seguir filmando: el panel grande de la página de inicio lleva ahora directamente a la cámara, a la última obra que filmaste.
+Después de cada una de tus cuatro primeras películas, FrameFold propone una pequeña tarea en el modo "Sencillo". Toca la X para ocultarla.
+Quitar soporte: toma una imagen sin la figura ni su soporte y pinta sobre el soporte en "Texto y dibujo". Ahí aparece el fondo vacío.
+Vista previa en una segunda pantalla: un monitor conectado muestra la imagen en vivo o la imagen elegida a pantalla completa.
+Si FrameFold se cierra de forma inesperada, la app pregunta en el siguiente inicio si quieres enviar un informe técnico por correo. No se envía nada sin tu permiso.

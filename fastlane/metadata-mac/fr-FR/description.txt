@@ -1,10 +1,10 @@
 L'application de stop motion pour le Mac qui déclenche toute seule dès que tes mains quittent l'image. Gratuit, sans abonnement, sans publicité, sans compte et sans internet.
 
 TOUT GRATUIT, SANS FILIGRANE
-Toutes les fonctions sont gratuites, y compris le son, la musique, le fond vert, les titres, le dessin et l'exportation jusqu'en 4K ou en ProRes. Aucun film ne porte de filigrane. FrameFold ne collecte aucune donnée. Les images, le son et les œuvres restent sur ton Mac.
+Toutes les fonctions sont gratuites, y compris le son, la musique, le fond vert, les titres, le dessin et l'exportation jusqu'en 4K ou en ProRes. FrameFold ne collecte aucune donnée. Les images, le son et les œuvres restent sur ton Mac.
 
 CAMÉRA AU-DESSUS DE LA TABLE
-Une caméra regarde la table par le haut, tu plies, dessines ou poses des objets. FrameFold déclenche dès que tes mains quittent l'image et que la scène est immobile. Idéal avec une caméra de documents, FrameFold choisit tout seul une caméra USB branchée. Un iPhone comme caméra ou la caméra intégrée fonctionnent aussi. La barre d'espace déclenche manuellement. S'y ajoutent pelure d’oignon, alerte si la caméra a bougé et intervallomètre.
+Une caméra regarde la table par le haut, tu plies, dessines ou poses des objets. FrameFold déclenche dès que tes mains quittent l'image et que la scène est immobile. Idéal avec une caméra de documents en USB. Un iPhone ou la caméra intégrée fonctionnent aussi. La barre d'espace déclenche manuellement. S'y ajoutent pelure d’oignon, alerte si la caméra a bougé et intervallomètre.
 
 IMAGES NETTES
 L'application mesure la netteté en continu. Une image floue n'entre pas dans l'œuvre. Si la caméra le permet, l'exposition et la balance des blancs restent fixes pour que rien ne scintille entre les images.
@@ -13,25 +13,28 @@ REFLEX ET HYBRIDES
 Via un dossier surveillé, chaque photo de ton appareil photo arrive dans l'œuvre en pleine résolution, même en RAW.
 
 STUDIO
-À partir du mode Avancé, la caméra devient un espace de travail de studio. Avec chronologie, bascule entre image en direct et enregistrement, la pelure d’oignon sur plusieurs images, une vue de différence et d'exposition, des masques de format, un cadre de sécurité, une grille, une image ou un film de référence avec incrustation chromatique, des notes par image, un moyennage anti-bruit, l'assombrissement lors du déclenchement, des prises de vue test et un time-lapse avec heure de début et de fin. Tout se pilote aussi au clavier. Tu règles la lumière via DMX (Art-Net) et le contrôle de mouvement par Bluetooth pour chaque image.
+À partir du mode Avancé, la caméra devient un espace de travail de studio. Avec chronologie, bascule entre image en direct et enregistrement, la pelure d’oignon sur plusieurs images, une vue de différence et d'exposition, des masques de format, un cadre de sécurité, une grille, une image ou un film de référence avec incrustation chromatique, des notes par image, un moyennage anti-bruit, l'assombrissement au déclenchement, des prises de vue test et un time-lapse avec heure de début et de fin. Tout se pilote aussi au clavier. Tu règles la lumière via DMX (Art-Net) et le contrôle de mouvement par Bluetooth pour chaque image.
 
 LE FILM SE CONSTRUIT
 Pendant que tu travailles, le stop motion tourne déjà en boucle à côté de l'image de la caméra.
 
 ÉDITION
-Duplique, maintiens, déplace ou reprends chaque image. Tout peut être annulé. Le texte, les bulles et les dessins s'ajoutent directement sur l'image, tu superposes tes propres images comme calques. Le fond vert remplace le vert ou le bleu par une image ou un film. À partir du mode Avancé, il y a des mouvements de caméra avec panoramique et zoom. Pour la rotoscopie, une vidéo devient une suite d'images sur lesquelles tu dessines. Et aussi carton de titre, générique et styles pour tout le film.
+Duplique, maintiens, déplace ou reprends chaque image. Tout peut être annulé. Le texte, les bulles et les dessins s'ajoutent directement sur l'image, tu superposes tes propres images comme calques. Le fond vert remplace le vert ou le bleu par une image ou un film. À partir du mode Avancé, il y a des mouvements de caméra avec panoramique et zoom. Pour la rotoscopie, une vidéo devient une suite d'images sur lesquelles tu dessines. Et aussi titre, générique et styles pour tout le film.
 
 SON
-Plusieurs pistes audio avec forme d'onde. La musique vient de tes fichiers ou de cinq morceaux intégrés allant de Joyeux à Rêve. Tu attaches dix bruitages allant de Plop à Tadaa à chaque image. Tu enregistres ta voix sur le film en cours, au choix en aigu, en grave ou comme un robot. Une voix sur le Mac lit le texte tapé. Dans la feuille d’exposition, tu associes des formes de bouche aux images.
+Plusieurs pistes audio avec forme d'onde. Musique de tes fichiers ou cinq morceaux intégrés, de Joyeux à Rêve. Dix bruitages, de Plop à Tadaa, à attacher à chaque image. Tu enregistres ta voix sur le film, en aigu, en grave ou comme un robot. Une voix sur le Mac lit le texte tapé. Dans la feuille d’exposition, tu associes des formes de bouche aux images.
 
 EXPORTATION ET FOLIOSCOPE
-Exportation de 2 à 30 images par seconde, jusqu'en 4K, en ProRes ou en séquence d'images. Chaque œuvre devient sur demande un folioscope prêt à imprimer, avec des planches A4, des lignes de coupe et des pages numérotées.
+Exportation de 2 à 30 images par seconde, jusqu'en 4K, en ProRes ou en séquence d'images. Chaque œuvre peut devenir un folioscope à imprimer, avec planches A4, lignes de coupe et pages numérotées.
 
 DE VIDÉO À STOP MOTION
-Choisis une vidéo existante. FrameFold détecte les moments calmes, retire les images avec des mains et élimine les doublons. Avant, tu vois chaque image sur la planche contact.
+Choisis une vidéo existante. FrameFold détecte les moments calmes, retire les images avec des mains et élimine les doublons. Tu vois d'abord chaque image sur la planche contact.
+
+POUR LES PARENTS
+Rien à faire défiler, pas de publicité, pas de compte. L'appareil est sur le trépied, les mains sont occupées avec la pâte à modeler, le papier ou les briques. Le film reste sur l'appareil jusqu'à ce que vous le partagiez.
 
 POUR L'ÉCOLE
-Le mode Simple montre seulement l'essentiel. Il n'y a pas de compte et pas de connexion à internet. Un plan de cours de deux heures est disponible gratuitement, une aide courte est dans l'app.
+Le mode Simple montre seulement l'essentiel. Un plan de cours de deux heures est disponible gratuitement, une aide courte est dans l'app.
 
 AUSSI SUR IPHONE ET IPAD
 FrameFold existe aussi pour iPhone et iPad, avec trépied, Apple Watch comme télécommande et déclenchement en tapant dans les mains. FrameFold est disponible en 17 langues.

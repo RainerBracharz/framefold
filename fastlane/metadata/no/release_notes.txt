@@ -1,2 +1,4 @@
-Før din første eksport spør FrameFold én gang om du vil ha et kort sluttkort med «Made with FrameFold». Du bestemmer, og du kan endre det når som helst.
-Når du sender et verk som fil på e-post eller melding, følger lenken til appen med.
+Fortsett å filme: den store tavlen på startsiden fører nå rett til kameraet, til verket du filmet sist.
+Etter hver av de fire første filmene foreslår FrameFold en liten neste oppgave i enkel modus. Trykk på X for å skjule den.
+Fjern stativ fra bildet: ta et bilde uten figuren og støtten, og mal over støtten. Der vises den tomme bakgrunnen.
+Hvis FrameFold avsluttes uventet, spør appen ved neste start om du vil sende en teknisk rapport på e-post. Ingenting sendes uten ditt ja.

@@ -1,5 +1,5 @@
-Your first film: on first launch, FrameFold guides you through six frames to a short film. Put something in the picture, move it a little, hands out, done.
-New in Help: “Report a problem or send an idea” opens an email with your version and device.
-Before your first export, FrameFold asks once whether to add a short end card saying “Made with FrameFold”. You decide, and you can change it at any time.
-When you send a work as a file by mail or message, the link to the app goes along with it.
-The pointer now shows what you can do: a hand over frames you can drag, a crosshair for drawing and the loupe, a double arrow when scrubbing through a film.
+Keep shooting: the large panel on the start page now takes you straight to the camera, back to the work you shot last.
+After each of your first four films, FrameFold suggests a small next task in “Simple” mode. Tap the X to hide it.
+Remove rig: capture a frame without the figure and its support, then paint over the rig in “Text & drawing”. The empty background shows there instead.
+Preview on a second display: a connected monitor shows the live view or the selected frame in full screen.
+If FrameFold ever quits unexpectedly, the app asks on the next launch whether you want to send a technical report by email. Nothing is sent unless you say yes.

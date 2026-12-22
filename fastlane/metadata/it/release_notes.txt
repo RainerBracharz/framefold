@@ -1,2 +1,4 @@
-Prima della tua prima esportazione, FrameFold chiede una volta se aggiungere un breve cartello finale «Creato con FrameFold». Decidi tu, e puoi cambiare idea in qualsiasi momento.
-Se invii un’opera come file via mail o messaggio, il link all’app parte insieme.
+Continua a girare: il grande pannello della pagina iniziale ora porta direttamente alla fotocamera, all'ultima opera che hai girato.
+Dopo ciascuno dei primi quattro film, FrameFold propone un piccolo compito successivo in modalità "Semplice". Tocca la X per nasconderlo.
+Rimuovi supporto: scatta un'immagine senza la figura e il suo sostegno, poi dipingi sul supporto in "Testo e disegno". Lì appare lo sfondo vuoto.
+Se FrameFold si chiude in modo imprevisto, all'avvio successivo l'app chiede se vuoi inviare un rapporto tecnico via email. Senza il tuo sì non viene inviato nulla.

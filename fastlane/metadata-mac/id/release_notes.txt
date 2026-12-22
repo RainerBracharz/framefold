@@ -1,5 +1,5 @@
-Film pertamamu: saat pertama kali dibuka, FrameFold memandumu lewat enam bingkai menuju film pendek. Taruh sesuatu di gambar, geser sedikit, tangan keluar, selesai.
-Baru di Bantuan: “Laporkan masalah atau kirim ide” membuka email berisi versi dan perangkat.
-Sebelum ekspor pertamamu, FrameFold bertanya satu kali apakah ingin menambahkan kartu penutup singkat “Made with FrameFold”. Kamu yang memutuskan, dan bisa mengubahnya kapan saja.
-Saat kamu mengirim karya sebagai file lewat email atau pesan, tautan ke aplikasi ikut terkirim.
-Penunjuk kini memperlihatkan apa yang bisa dilakukan: tangan di atas bingkai yang bisa diseret, bidik silang saat menggambar dan di kaca pembesar, panah ganda saat menggulir film.
+Lanjut merekam: panel besar di halaman awal kini langsung membuka kamera, ke karya yang terakhir kamu rekam.
+Setelah masing-masing dari empat film pertamamu, FrameFold menyarankan tugas kecil berikutnya dalam mode sederhana. Ketuk X untuk menyembunyikannya.
+Hapus penyangga: ambil gambar tanpa figur dan penyangganya, lalu cat di atas penyangga. Latar kosong akan muncul di sana.
+Pratinjau di layar kedua: monitor yang terhubung menampilkan gambar langsung atau gambar yang dipilih dalam layar penuh.
+Jika FrameFold tertutup tiba-tiba, saat dibuka lagi aplikasi menanyakan apakah kamu ingin mengirim laporan teknis lewat email. Tidak ada yang dikirim tanpa persetujuanmu.

@@ -30,6 +30,9 @@ Eksport od 2 do 30 klatek na sekundę, do 4K, jako ProRes lub jako sekwencja zdj
 WIDEO NA STOP MOTION
 Wybierz istniejące wideo. FrameFold rozpoznaje spokojne momenty, usuwa zdjęcia z rękami i odrzuca duplikaty. Wcześniej widzisz każde zdjęcie na stykówce.
 
+DLA RODZICÓW
+Nie ma tu nic do przewijania, reklam ani konta. Urządzenie stoi na statywie, a ręce zajmują się plasteliną, papierem lub klockami. Film zostaje na urządzeniu, dopóki sami go nie udostępnicie.
+
 DLA SZKOŁY
 Tryb „Prosty” pokazuje tylko to, co niezbędne. Nie ma konta i połączenia z internetem. Scenariusz lekcji na dwie godziny jest ogólnodostępny, krótka pomoc znajduje się w aplikacji.
 

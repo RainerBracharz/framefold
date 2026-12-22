@@ -1,2 +1,4 @@
-Przed pierwszym eksportem FrameFold pyta raz, czy dodać krótką planszę końcową „Zrobione w FrameFold”. Decydujesz ty i w każdej chwili możesz to zmienić.
-Gdy wysyłasz pracę jako plik mailem lub w wiadomości, link do aplikacji jest dołączany.
+Kręć dalej: duża plansza na stronie startowej prowadzi teraz prosto do kamery, do ostatnio kręconej pracy.
+Po każdym z pierwszych czterech filmów FrameFold proponuje w trybie „Prosty” małe następne zadanie. Dotknij X, aby je ukryć.
+Usuń statyw: zrób zdjęcie bez figurki i podpórki, a potem zamaluj podpórkę w „Tekst i rysowanie”. W tym miejscu pojawi się puste tło.
+Jeśli FrameFold nieoczekiwanie się zamknie, przy następnym uruchomieniu zapyta, czy chcesz wysłać raport techniczny e-mailem. Bez twojej zgody nic nie zostanie wysłane.

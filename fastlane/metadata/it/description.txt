@@ -30,8 +30,11 @@ Esportazione da 2 a 30 fotogrammi al secondo, fino a 4K, a ciclo continuo, boome
 DA VIDEO A STOP MOTION
 Scegli un video esistente. FrameFold riconosce i momenti fermi, rimuove le immagini con le mani e scarta i doppioni.
 
+PER I GENITORI
+Niente da scorrere, niente pubblicità, nessun account. Il dispositivo sta sul treppiede, le mani sono occupate con plastilina, carta o mattoncini. Il film resta sul dispositivo finché non decidete di condividerlo.
+
 PER LA SCUOLA
-La modalità "Semplice" mostra solo il necessario. Non c'è alcun account e nessuna connessione a internet. Un piano di lezione di due ore è disponibile liberamente, un breve aiuto è nell'app.
+La modalità "Semplice" mostra solo il necessario. Un piano di lezione di due ore è disponibile liberamente, un breve aiuto è nell'app.
 
 ANCHE SU MAC
 La stessa app funziona su Mac, con telecamera per documenti o iPhone come fotocamera ed esportazione come ProRes o sequenza di immagini. FrameFold è disponibile in 17 lingue.

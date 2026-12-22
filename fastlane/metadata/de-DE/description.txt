@@ -30,6 +30,9 @@ Export mit 2 bis 30 Bildern pro Sekunde, bis 4K, als Schleife, Boomerang oder r�
 VIDEO ZU STOP-MOTION
 Wähl ein vorhandenes Video. FrameFold erkennt die ruhigen Momente, entfernt Bilder mit Händen und sortiert Doppelte aus.
 
+FÜR ELTERN
+FrameFold ist ein Werkzeug, kein Feed. Es gibt nichts zu scrollen, keine Werbung, kein Konto und keine Verbindung ins Internet. Das Gerät steht auf dem Stativ, die Hände sind bei Knete, Papier oder Bausteinen. Der fertige Film bleibt auf dem Gerät, bis ihr ihn selbst teilt. Und jedes Werk wird auf Wunsch zum Daumenkino zum Ausdrucken.
+
 FÜR DIE SCHULE
 Der Modus „Einfach“ zeigt nur das Nötigste. Es gibt kein Konto und keine Verbindung ins Internet. Ein Unterrichtsentwurf für zwei Stunden ist frei verfügbar, eine kurze Hilfe ist in der App.
 

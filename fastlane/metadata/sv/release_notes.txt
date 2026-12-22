@@ -1,2 +1,4 @@
-Före din första export frågar FrameFold en gång om ett kort slutkort med ”Gjord med FrameFold” ska läggas till. Du bestämmer, och du kan ändra det när som helst.
-När du skickar ett verk som fil via mejl eller meddelande följer länken till appen med.
+Fortsätt filma: den stora tavlan på startsidan leder nu direkt till kameran, till det verk du filmade senast.
+Efter var och en av dina fyra första filmer föreslår FrameFold en liten nästa uppgift i läget "Enkel". Tryck på X för att dölja den.
+Ta bort hållare: ta en bild utan figuren och stödet och måla över hållaren i "Text och teckning". Där syns då den tomma bakgrunden.
+Om FrameFold avslutas oväntat frågar appen vid nästa start om du vill skicka en teknisk rapport via e-post. Inget skickas utan ditt ja.

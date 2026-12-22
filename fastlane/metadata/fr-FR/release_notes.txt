@@ -1,2 +1,4 @@
-Avant ton premier export, FrameFold demande une fois s’il faut ajouter un court carton de fin « Réalisé avec FrameFold ». C’est toi qui décides, et tu peux changer d’avis à tout moment.
-Quand tu envoies une œuvre en fichier par e-mail ou par message, le lien vers l’app part avec.
+Continuer à filmer : le grand panneau de la page d'accueil ouvre maintenant directement la caméra, sur la dernière œuvre que tu as filmée.
+Après chacun de tes quatre premiers films, FrameFold propose une petite tâche suivante en mode Simple. Touche le X pour la masquer.
+Retirer le support : prends une image sans la figurine ni son support, puis peins sur le support dans « Texte et dessin ». Le fond vide apparaît à cet endroit.
+Si FrameFold s'arrête de façon inattendue, l'app demande au prochain démarrage si tu veux envoyer un rapport technique par e-mail. Rien n'est envoyé sans ton accord.

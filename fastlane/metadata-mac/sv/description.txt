@@ -30,6 +30,9 @@ Export med 2 till 30 bilder per sekund, upp till 4K, som ProRes eller som bildse
 VIDEO TILL STOPMOTION
 Välj en befintlig video. FrameFold känner igen de lugna ögonblicken, tar bort bilder med händer och sorterar bort dubbletter. Innan dess ser du varje bild på kontaktkartan.
 
+FÖR FÖRÄLDRAR
+Det finns inget att scrolla, ingen reklam och inget konto. Enheten står på stativet och händerna är upptagna med lera, papper eller klossar. Filmen stannar på enheten tills ni själva delar den. Varje verk kan bli en bläddebok att skriva ut.
+
 FÖR SKOLAN
 Läget "Enkel" visar bara det nödvändigaste. Det finns inget konto och ingen anslutning till internet. Ett lektionsupplägg för två timmar är fritt tillgängligt, en kort hjälp finns i appen.
 

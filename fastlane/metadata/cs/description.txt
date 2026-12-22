@@ -30,6 +30,9 @@ Exportovat stop motion můžeš s 2 až 30 snímky za sekundu, až do 4K, jako s
 Z VIDEA NA STOP MOTION
 Vyber existující video. FrameFold rozpozná klidné momenty, odstraní snímky s rukama a vyřadí duplikáty.
 
+PRO RODIČE
+Není tu nic k procházení, žádná reklama ani účet. Zařízení stojí na stativu a ruce mají práci s modelínou, papírem nebo kostkami. Film zůstává v zařízení, dokud ho sami nesdílíte. Z každého díla může být flipbook k vytištění.
+
 PRO ŠKOLY
 Režim Jednoduchý ukazuje jen to nejnutnější. Neexistuje žádný účet a žádné připojení k internetu. Plán hodiny na dvě vyučovací hodiny je volně dostupný, krátká nápověda je v aplikaci.
 
