@@ -43,6 +43,31 @@ def export_options
   }
 end
 
+# Prüft, ob jedes Store-Bild aus `folder` wirklich bei Apple liegt (Vergleich
+# über die Prüfsumme). Anlass: Bei der Mac-2.19 fehlten nach Serverfehlern zwei
+# tschechische Bilder, obwohl deliver Erfolg meldete. Liest nur. Gibt die
+# fehlenden als „Sprache/Datei" zurück.
+def missing_store_screenshots(platform:, version:, folder:)
+  require "spaceship"
+  require "digest"
+  Spaceship::ConnectAPI.token = Spaceship::ConnectAPI::Token.create(
+    key_id: KEY_ID, issuer_id: ISSUER_ID, filepath: KEY_PATH)
+  store = Spaceship::ConnectAPI::App.find(APP_ID)
+                                    .get_app_store_versions(filter: { versionString: version, platform: platform }).first
+  UI.user_error!("Version #{version} (#{platform}) gibt es in App Store Connect nicht.") if store.nil?
+  locales = store.get_app_store_version_localizations.to_h { |l| [l.locale, l] }
+  dirs = Dir[File.join(File.expand_path(folder, __dir__), "*")].select { |d| File.directory?(d) }
+  UI.user_error!("Keine Bilder in #{folder} gefunden.") if dirs.empty?
+  dirs.sort.flat_map do |dir|
+    locale = File.basename(dir)
+    shots = locales[locale] ? locales[locale].get_app_screenshot_sets.flat_map { |s| s.app_screenshots || [] } : []
+    present = shots.reject { |s| (s.asset_delivery_state || {})["state"].to_s == "FAILED" }.map(&:source_file_checksum)
+    Dir[File.join(dir, "*.{png,jpg,jpeg}")].sort
+                                           .reject { |f| present.include?(Digest::MD5.file(f).hexdigest) }
+                                           .map { |f| "#{locale}/#{File.basename(f)}" }
+  end
+end
+
 platform :ios do
 
   # Meldet uns bei der App Store Connect API an. Der private Schlüssel bleibt
@@ -108,6 +133,17 @@ platform :ios do
     upload_to_testflight(api_key: api_key, app_platform: "osx", pkg: pkg, apple_id: ASC_APP_ID,
                          skip_waiting_for_build_processing: true)
     UI.success("Mac-Build ist in App Store Connect.")
+  end
+
+  desc "Prüfen, ob alle Mac-Screenshots im Store liegen (liest nur)"
+  lane :mac_screenshots_check do |options|
+    version = options[:version] || get_version_number(xcodeproj: PROJECT, target: SCHEME)
+    missing = missing_store_screenshots(platform: "MAC_OS", version: version, folder: "screenshots-mac")
+    unless missing.empty?
+      UI.user_error!("Mac #{version}: #{missing.size} Bilder fehlen im Store: #{missing.join(', ')}. " \
+                     "Noch nicht eingereicht? Dann `fastlane mac_metadata`, danach `fastlane mac_submit`.")
+    end
+    UI.success("Mac #{version}: alle Screenshots liegen im Store.")
   end
 
   # Texte und Screenshots der Mac-Version. Untertitel und Name teilt sich der
@@ -183,7 +219,7 @@ platform :ios do
     end
 
     # Legt die Mac-Version an, falls es sie noch nicht gibt, lädt Texte und
-    # Screenshots (ersetzt die alten) und reicht ein.
+    # Screenshots (ersetzt die alten). Eingereicht wird erst nach der Prüfung.
     upload_to_app_store(
       api_key: api_key,
       app_identifier: APP_ID,
@@ -197,14 +233,13 @@ platform :ios do
       force: true,
       precheck_include_in_app_purchases: false,
       automatic_release: true,
-      submit_for_review: true,
-      submission_information: {
-        add_id_info_uses_idfa: false,
-        export_compliance_uses_encryption: false,
-        content_rights_contains_third_party_content: false
-      }
+      submit_for_review: false
     )
-    UI.success("Mac #{version} (#{build.version}) eingereicht.")
+
+    # Fehlt ein Bild, bricht der Lauf hier ab, solange es sich noch
+    # nachladen lässt. Nach dem Einreichen ist die Version gesperrt.
+    mac_screenshots_check
+    mac_submit
   end
 
   desc "Mac-Version mit dem jüngsten gültigen Mac-Build einreichen"

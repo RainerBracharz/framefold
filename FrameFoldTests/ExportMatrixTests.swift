@@ -1022,8 +1022,8 @@ final class ExportMatrixTests: XCTestCase {
         report(problems, runs: runs)
     }
 
-    /// Foto-Import (ProjectsView.importPhotos wandelt jedes Foto mit
-    /// `UIImage(data:)?.jpegData` um – hier derselbe Schritt): JPEG mit jedem
+    /// Foto-Import (derselbe Schritt wie in ProjectsView.importPhotos,
+    /// `UIImage.importedPhoto`): JPEG mit jedem
     /// Vermerk, auch gespiegelt, und HEIC landen aufrecht im Werk.
     func testPhotoImportIntoWorkIsUpright() async throws {
         var inputs: [(String, Shot)] = []
@@ -1037,7 +1037,7 @@ final class ExportMatrixTests: XCTestCase {
         for (label, shot) in inputs {
             let (store, project) = try makeStore()
             let data = try Data(contentsOf: shot.url)
-            let jpeg = try XCTUnwrap(UIImage(data: data)?.jpegData(compressionQuality: 0.92), label)
+            let jpeg = try XCTUnwrap(UIImage.importedPhoto(data), label)
             XCTAssertNotNil(store.appendFrame(jpegData: jpeg, to: project), label)
             problems += await checkWork("Foto-Import \(label)", store: store, project: project, sizes: [shot.size])
         }
@@ -1045,7 +1045,7 @@ final class ExportMatrixTests: XCTestCase {
         let (store, project) = try makeStore()
         let together = inputs.filter { $0.1.size == size(of: "p34") }
         for (label, shot) in together {
-            let jpeg = try XCTUnwrap(UIImage(data: try Data(contentsOf: shot.url))?.jpegData(compressionQuality: 0.92), label)
+            let jpeg = try XCTUnwrap(UIImage.importedPhoto(try Data(contentsOf: shot.url)), label)
             let current = try XCTUnwrap(store.projects.first { $0.id == project.id })
             XCTAssertNotNil(store.appendFrame(jpegData: jpeg, to: current), label)
         }

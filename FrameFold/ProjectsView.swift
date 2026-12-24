@@ -750,10 +750,10 @@ struct ProjectDetailView: View {
         let projectID = currentProject.id
         Task {
             for item in items {
-                // HEIC, PNG, RAW … einheitlich als JPEG ins Werk
+                // JPEGs bleiben unverändert, HEIC, PNG, RAW … werden JPEG
                 if let data = try? await item.loadTransferable(type: Data.self),
                    let jpeg = await Task.detached(priority: .userInitiated, operation: {
-                       UIImage(data: data)?.jpegData(compressionQuality: 0.92)
+                       UIImage.importedPhoto(data)
                    }).value,
                    let current = store.projects.first(where: { $0.id == projectID }) {
                     store.appendFrame(jpegData: jpeg, to: current)

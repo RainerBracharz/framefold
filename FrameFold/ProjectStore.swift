@@ -1273,6 +1273,45 @@ extension UIImage {
         return thumbnail(from: source, maxPixelSize: maxPixelSize)
     }
 
+    /// Foto aus der Mediathek fürs Werk. Ein JPEG in passender Größe
+    /// behält seine Bilddaten unverändert: Neu zu kodieren machte die Datei rund ein
+    /// Drittel größer (Apple meldete 1,1 GB Schreibmenge bei einem langen
+    /// Import). Alles andere wird JPEG mit höchstens `maxPixelSize` an der
+    /// langen Kante. Aufnahmeort und übrige Angaben kommen nie mit ins Werk,
+    /// denn ein Werk lässt sich als Datei weitergeben.
+    nonisolated static func importedPhoto(_ data: Data, maxPixelSize: Int = 4096) -> Data? {
+        guard let source = CGImageSourceCreateWithData(data as CFData, nil) else { return nil }
+        if let kept = strippedJPEG(from: source, maxPixelSize: maxPixelSize) { return kept }
+        return thumbnail(from: source, maxPixelSize: maxPixelSize)?.jpegData(compressionQuality: 0.92)
+    }
+
+    /// Dieselben Bilddaten ohne Metadaten, nur die Drehung bleibt. nil, wenn
+    /// das Foto kein passendes RGB- oder Graustufen-JPEG ist.
+    nonisolated private static func strippedJPEG(from source: CGImageSource, maxPixelSize: Int) -> Data? {
+        guard CGImageSourceGetType(source) as String? == "public.jpeg",
+              CGImageSourceGetStatus(source) == .statusComplete,
+              let info = CGImageSourceCopyPropertiesAtIndex(source, 0, nil) as? [CFString: Any],
+              let width = info[kCGImagePropertyPixelWidth] as? Int,
+              let height = info[kCGImagePropertyPixelHeight] as? Int,
+              max(width, height) <= maxPixelSize,
+              let model = info[kCGImagePropertyColorModel] as? String,
+              model == kCGImagePropertyColorModelRGB as String || model == kCGImagePropertyColorModelGray as String
+        else { return nil }
+        let output = NSMutableData()
+        guard let target = CGImageDestinationCreateWithData(output, "public.jpeg" as CFString, 1, nil) else { return nil }
+        // Neue Angaben ersetzen die alten vollständig, daher steht hier nur die Drehung
+        let metadata = CGImageMetadataCreateMutable()
+        let orientation = info[kCGImagePropertyOrientation] as? Int ?? 1
+        guard CGImageMetadataSetValueMatchingImageProperty(metadata, kCGImagePropertyTIFFDictionary,
+                                                           kCGImagePropertyTIFFOrientation, orientation as CFNumber) else { return nil }
+        let options: [CFString: Any] = [
+            kCGImageDestinationMetadata: metadata,
+            kCGImageDestinationMergeMetadata: false,
+        ]
+        guard CGImageDestinationCopyImageSource(target, source, options as CFDictionary, nil), output.length > 0 else { return nil }
+        return output as Data
+    }
+
     /// Der JPEG-Decoder rechnet dabei gleich beim Dekodieren klein – viel
     /// schneller, als erst das ganze Foto zu entpacken.
     nonisolated private static func thumbnail(from source: CGImageSource, maxPixelSize: Int) -> UIImage? {
