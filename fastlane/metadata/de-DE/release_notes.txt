@@ -1,4 +1,2 @@
-Weiterdrehen: Die große Tafel auf der Startseite führt jetzt direkt in die Kamera, zu deinem zuletzt gedrehten Werk.
-Nach den ersten vier Filmen schlägt FrameFold im Modus „Einfach“ eine kleine nächste Aufgabe vor. Ein Tipp auf das X blendet sie aus.
-Halterung entfernen: Nimm ein Bild ohne Figur und Stütze auf und male in „Text & Zeichnen“ über die Halterung. Dort erscheint dann der leere Hintergrund.
-Wird FrameFold unerwartet beendet, fragt die App beim nächsten Start, ob du einen technischen Bericht per Mail schicken möchtest. Ohne dein Ja wird nichts verschickt.
+Fotos importieren: JPEG-Fotos kommen jetzt ohne erneutes Komprimieren ins Werk. Das erhält ihre Qualität und spart Speicherplatz.
+Sehr große Fotos verkleinert FrameFold beim Import auf 4096 Pixel an der langen Seite.

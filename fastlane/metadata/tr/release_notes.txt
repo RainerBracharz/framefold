@@ -1,4 +1,2 @@
-Çekime devam et: başlangıç sayfasındaki büyük pano artık doğrudan kameraya, en son çektiğin esere götürüyor.
-İlk dört filminin her birinden sonra FrameFold "Basit" modunda küçük bir sonraki görev önerir. Gizlemek için X'e dokun.
-Tutucuyu kaldır: figür ve destek olmadan bir kare çek, sonra "Metin ve çizim" içinde tutucunun üzerini boya. Orada boş arka plan görünür.
-FrameFold beklenmedik şekilde kapanırsa, uygulama bir sonraki açılışta e-postayla teknik rapor göndermek isteyip istemediğini sorar. Onayın olmadan hiçbir şey gönderilmez.
+Fotoğraf içe aktarma: JPEG fotoğraflar artık yeniden sıkıştırılmadan eserine ekleniyor. Kalitelerini koruyor ve daha az yer kaplıyorlar.
+FrameFold, çok büyük fotoğrafları içe aktarırken uzun kenarı 4096 piksel olacak şekilde küçültür.

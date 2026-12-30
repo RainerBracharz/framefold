@@ -1,5 +1,2 @@
-Lanjut merekam: panel besar di halaman awal kini langsung membuka kamera, ke karya yang terakhir kamu rekam.
-Setelah masing-masing dari empat film pertamamu, FrameFold menyarankan tugas kecil berikutnya dalam mode sederhana. Ketuk X untuk menyembunyikannya.
-Hapus penyangga: ambil gambar tanpa figur dan penyangganya, lalu cat di atas penyangga. Latar kosong akan muncul di sana.
-Pratinjau di layar kedua: monitor yang terhubung menampilkan gambar langsung atau gambar yang dipilih dalam layar penuh.
-Jika FrameFold tertutup tiba-tiba, saat dibuka lagi aplikasi menanyakan apakah kamu ingin mengirim laporan teknis lewat email. Tidak ada yang dikirim tanpa persetujuanmu.
+Impor foto: foto JPEG kini masuk ke karyamu tanpa dikompresi ulang. Kualitasnya terjaga dan ruang yang dipakai lebih sedikit.
+Saat mengimpor, FrameFold mengecilkan foto yang sangat besar menjadi 4096 piksel di sisi panjang.

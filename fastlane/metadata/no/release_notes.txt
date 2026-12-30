@@ -1,4 +1,2 @@
-Fortsett å filme: den store tavlen på startsiden fører nå rett til kameraet, til verket du filmet sist.
-Etter hver av de fire første filmene foreslår FrameFold en liten neste oppgave i enkel modus. Trykk på X for å skjule den.
-Fjern stativ fra bildet: ta et bilde uten figuren og støtten, og mal over støtten. Der vises den tomme bakgrunnen.
-Hvis FrameFold avsluttes uventet, spør appen ved neste start om du vil sende en teknisk rapport på e-post. Ingenting sendes uten ditt ja.
+Importere bilder: JPEG-bilder legges nå inn i verket ditt uten å komprimeres på nytt. De beholder kvaliteten og tar mindre plass.
+Ved import skalerer FrameFold svært store bilder ned til 4096 piksler på langsiden.

@@ -959,13 +959,6 @@ struct LiveCaptureView: View {
             ? CGSize(width: size.height * 0.75, height: size.height)
             : CGSize(width: size.width + trailingBleed, height: size.height)
         return AnyView(ZStack(alignment: .bottom) {
-            // Aufnahme-Blitz über dem Kamerabild, unter der Bedienung
-            if flashOpacity > 0 {
-                Color.white.opacity(flashOpacity)
-                    .frame(width: size.width, height: size.height)
-                    .allowsHitTesting(false)
-            }
-
             stageControls(project: project, width: size.width)
         }
         // Unten ausrichten: Seit das Kamerabild nicht mehr im Stapel liegt,
@@ -979,6 +972,13 @@ struct LiveCaptureView: View {
         .background(alignment: landscapePage ? .center : .leading) {
             cameraLayer
                 .frame(width: cameraSize.width, height: cameraSize.height)
+                // Aufnahme-Blitz über dem ganzen Kamerabild, auch unter der
+                // Seitenleiste des zugeklappten iPhone Duo
+                .overlay {
+                    if flashOpacity > 0 {
+                        Color.white.opacity(flashOpacity).allowsHitTesting(false)
+                    }
+                }
                 .clipped()
                 // Kopfhörer-/AirPods-Tasten und BT-Fernbedienungen lösen aus,
                 // ohne das Stativ zu berühren.

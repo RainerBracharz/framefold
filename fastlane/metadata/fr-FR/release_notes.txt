@@ -1,4 +1,2 @@
-Continuer à filmer : le grand panneau de la page d'accueil ouvre maintenant directement la caméra, sur la dernière œuvre que tu as filmée.
-Après chacun de tes quatre premiers films, FrameFold propose une petite tâche suivante en mode Simple. Touche le X pour la masquer.
-Retirer le support : prends une image sans la figurine ni son support, puis peins sur le support dans « Texte et dessin ». Le fond vide apparaît à cet endroit.
-Si FrameFold s'arrête de façon inattendue, l'app demande au prochain démarrage si tu veux envoyer un rapport technique par e-mail. Rien n'est envoyé sans ton accord.
+Importer des photos : les photos JPEG arrivent maintenant dans ton œuvre sans nouvelle compression. Leur qualité est conservée et elles prennent moins de place.
+À l'import, FrameFold réduit les très grandes photos à 4096 pixels sur le côté long.

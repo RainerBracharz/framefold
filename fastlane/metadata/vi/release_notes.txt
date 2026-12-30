@@ -1,4 +1,2 @@
-Quay tiếp: bảng lớn trên trang đầu giờ mở thẳng máy ảnh, đến tác phẩm bạn quay gần nhất.
-Sau mỗi phim trong bốn phim đầu tiên, FrameFold gợi ý một nhiệm vụ nhỏ tiếp theo ở chế độ đơn giản. Chạm vào X để ẩn.
-Xóa giá đỡ: chụp một hình không có nhân vật và giá đỡ, rồi tô lên giá đỡ. Phông nền trống sẽ hiện ra ở đó.
-Nếu FrameFold đóng đột ngột, lần mở sau ứng dụng sẽ hỏi bạn có muốn gửi báo cáo kỹ thuật qua email không. Không có gì được gửi nếu bạn chưa đồng ý.
+Nhập ảnh: ảnh JPEG giờ được đưa vào tác phẩm mà không bị nén lại. Ảnh giữ nguyên chất lượng và tốn ít dung lượng hơn.
+Khi nhập, FrameFold thu nhỏ ảnh rất lớn xuống 4096 pixel ở cạnh dài.

@@ -8,9 +8,8 @@
 #
 # Bilder: fastlane/screenshots-duo/{innen,aussen}/<locale>/duo-*.png
 #   innen   2853 × 2007 (aufgeklappt, Querformat)
-#   aussen  1398 × 2034 (zugeklappt, Hochformat; duo-aussen-4 ist der Film auf dem
-#           Außendisplay bei aufgeklapptem Gerät)
-# Erzeugt mit dem UI-Test `testWalkthrough` im Duo-Simulator (Xcode 27.1).
+#   aussen  1398 × 2034 (zugeklappt, Hochformat)
+# Aufgenommen im Duo-Simulator, je Sprache drei Motive.
 #
 # fastlane deliver kennt den Gerätetyp APP_IPHONE_DUO noch nicht – deshalb
 # dieser Weg über die API, wie bei scripts/app_preview.rb. Apple nimmt
@@ -85,12 +84,10 @@ def localizations(version_id)
 end
 
 DUO_TYPE = "APP_IPHONE_DUO"
-# Reihenfolge im Store: zuerst das, was es nur auf dem Duo gibt – der
-# geteilte Sucher und der Film auf dem Außendisplay –, dann der Rest innen,
-# dann das zugeklappte Gerät.
-ORDER = %w[innen/%s/duo-innen-2.png aussen/%s/duo-aussen-4.png
-           innen/%s/duo-innen-1.png innen/%s/duo-innen-3.png
-           aussen/%s/duo-aussen-2.png aussen/%s/duo-aussen-1.png aussen/%s/duo-aussen-3.png].freeze
+# Reihenfolge im Store: zuerst das, was es nur auf dem Duo gibt (aufgeklappt
+# Kamera und „Der Film bisher“ nebeneinander), dann zugeklappt Kamera und
+# Kontaktbogen.
+ORDER = %w[innen/%s/duo-innen-1.png aussen/%s/duo-aussen-1.png aussen/%s/duo-aussen-2.png].freeze
 
 def files_for(locale)
   ORDER.map { |p| File.join(ROOT, "fastlane/screenshots-duo", format(p, locale)) }

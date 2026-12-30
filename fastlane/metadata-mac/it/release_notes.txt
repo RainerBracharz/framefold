@@ -1,5 +1,2 @@
-Continua a girare: il grande pannello della pagina iniziale ora porta direttamente alla fotocamera, all'ultima opera che hai girato.
-Dopo ciascuno dei primi quattro film, FrameFold propone un piccolo compito successivo in modalità "Semplice". Tocca la X per nasconderlo.
-Rimuovi supporto: scatta un'immagine senza la figura e il suo sostegno, poi dipingi sul supporto in "Testo e disegno". Lì appare lo sfondo vuoto.
-Anteprima su un secondo schermo: un monitor collegato mostra l'immagine dal vivo o quella scelta a schermo intero.
-Se FrameFold si chiude in modo imprevisto, all'avvio successivo l'app chiede se vuoi inviare un rapporto tecnico via email. Senza il tuo sì non viene inviato nulla.
+Importare foto: le foto JPEG entrano ora nell'opera senza essere compresse di nuovo. Così mantengono la qualità e occupano meno spazio.
+Durante l'importazione FrameFold riduce le foto molto grandi a 4096 pixel sul lato lungo.

@@ -1,4 +1,2 @@
-Keep shooting: the large panel on the start page now takes you straight to the camera, back to the work you shot last.
-After each of your first four films, FrameFold suggests a small next task in “Simple” mode. Tap the X to hide it.
-Remove rig: capture a frame without the figure and its support, then paint over the rig in “Text & drawing”. The empty background shows there instead.
-If FrameFold ever quits unexpectedly, the app asks on the next launch whether you want to send a technical report by email. Nothing is sent unless you say yes.
+Importing photos: JPEG photos now go into your work without being compressed again. This keeps their quality and saves storage.
+FrameFold scales very large photos down to 4096 pixels on the long side when you import them.

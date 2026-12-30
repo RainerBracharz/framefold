@@ -1,5 +1,2 @@
-Continuar a filmar: o painel grande da página inicial leva agora diretamente à câmara, à última obra que filmaste.
-Depois de cada um dos teus quatro primeiros filmes, o FrameFold sugere uma pequena tarefa no modo simples. Toca no X para a esconder.
-Remover suporte: tira uma imagem sem a figura e o apoio e pinta por cima do suporte. O fundo vazio aparece nesse sítio.
-Pré-visualização num segundo ecrã: um monitor ligado mostra a imagem em direto ou a imagem escolhida em ecrã inteiro.
-Se o FrameFold fechar inesperadamente, a app pergunta no arranque seguinte se queres enviar um relatório técnico por e-mail. Nada é enviado sem o teu sim.
+Importar fotografias: as fotografias JPEG entram agora na tua obra sem nova compressão. Assim mantêm a qualidade e ocupam menos espaço.
+Ao importar, o FrameFold reduz fotografias muito grandes para 4096 píxeis no lado maior.

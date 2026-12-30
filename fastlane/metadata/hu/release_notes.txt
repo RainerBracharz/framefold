@@ -1,4 +1,2 @@
-Forgatás folytatása: a kezdőlap nagy táblája mostantól egyenesen a kamerához visz, a legutóbb forgatott művedhez.
-Az első négy film után a FrameFold egyszerű módban egy-egy kis következő feladatot javasol. Az X-re koppintva elrejtheted.
-Tartó eltüntetése: készíts egy képet a figura és a támasz nélkül, majd fesd át a tartót. Ott az üres háttér jelenik meg.
-Ha a FrameFold váratlanul leáll, a következő indításkor megkérdezi, küldesz-e műszaki jelentést e-mailben. A beleegyezésed nélkül semmit sem küld el.
+Fotók importálása: a JPEG fotók mostantól újabb tömörítés nélkül kerülnek a művedbe. Megőrzik a minőségüket, és kevesebb helyet foglalnak.
+A nagyon nagy fotókat a FrameFold importáláskor 4096 képpontra kicsinyíti a hosszabb oldalon.

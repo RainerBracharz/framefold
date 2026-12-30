@@ -1,5 +1,2 @@
-Jatka kuvaamista: aloitussivun suuri taulu vie nyt suoraan kameraan, viimeksi kuvaamaasi työhön.
-Jokaisen neljän ensimmäisen elokuvan jälkeen FrameFold ehdottaa yksinkertaisessa tilassa pientä seuraavaa tehtävää. Piilota se napauttamalla X:ää.
-Poista tuki kuvasta: ota kuva ilman hahmoa ja tukea ja maalaa tuen päälle. Siihen tulee näkyviin tyhjä tausta.
-Esikatselu toisella näytöllä: liitetty näyttö näyttää live-kuvan tai valitun kuvan koko näytössä.
-Jos FrameFold sulkeutuu odottamatta, sovellus kysyy seuraavalla käynnistyksellä, haluatko lähettää teknisen raportin sähköpostilla. Mitään ei lähetetä ilman lupaasi.
+Kuvien tuonti: JPEG-kuvat tulevat nyt työhösi ilman uutta pakkausta. Ne säilyttävät laatunsa ja vievät vähemmän tilaa.
+Tuonnin yhteydessä FrameFold pienentää hyvin suuret kuvat niin, että pitkä sivu on 4096 pikseliä.
